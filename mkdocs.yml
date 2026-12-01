@@ -77,5 +77,11 @@ nav:
       - pi-subagents/modes.md
       - pi-subagents/workflows.md
       - pi-subagents/security.md
+  - React + Pi Agent:
+      - react-pi-agents/index.md
+      - react-pi-agents/setup.md
+      - react-pi-agents/backend.md
+      - react-pi-agents/frontend.md
+      - react-pi-agents/full-example.md
 
 copyright: Copyright &copy; 2026 Sawangpong muadphet <sawangpong@itbakery.net> 
