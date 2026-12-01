@@ -63,6 +63,8 @@ extra:
 nav:
   - หน้าหลัก: index.md
   - ความหมายของ Project: project-scope.md
+  - Pi Core:
+      - pi-cores/pi-core.md
   - Pi Skills:
       - skills/index.md
       - skills/global.md
