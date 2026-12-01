@@ -70,8 +70,11 @@ extra:
   generator: false
 
 nav:
-  - หน้าหลัก: index.md
-  - ความหมายของ Project: project-scope.md
+  - หน้าหลัก: 
+    - index.md
+    - project-scope.md
+    - license.md
+
   - Pi Core:
       - pi-cores/pi-core.md
       - pi-cores/memory-session.md
@@ -93,6 +96,10 @@ nav:
       - pi-subagents/workflows.md
       - pi-subagents/security.md
       - pi-subagents/cheat-sheet.md
+
+  - Pi to Pi comminication:
+      - pi-to-pi/pi-to-pi.md 
+
   - Pi Extensions:
       - pi-extensions/index.md
       - pi-extensions/top-10-extensions.md
