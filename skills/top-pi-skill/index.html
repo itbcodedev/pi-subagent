@@ -1,0 +1,3766 @@
+
+<!doctype html>
+<html lang="th" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="รวบรวม Pi Agent Skills ยอดนิยมจาก composio.dev พร้อมคำอธิบายและวิธีติดตั้ง">
+      
+      
+        <meta name="author" content="Pi Dev Community">
+      
+      
+        <link rel="canonical" href="https://itbcodedev.github.io/pi-subagent/skills/top-pi-skill/">
+      
+      
+        <link rel="prev" href="../usage/">
+      
+      
+        <link rel="next" href="../cheat-sheet/">
+      
+      
+        
+      
+      
+      
+      
+        
+        
+        
+          <link rel="icon" href="../../assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.3">
+    
+    
+      
+        <title>Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก - Pi Dev Manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.de7f2082.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.a45159b5.min.css">
+      
+    
+    
+
+    
+
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sarabun:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Sarabun";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#top-11-pi-agent-skills" class="md-skip">
+          ข้ามไปที่เนื้อหา
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="หัวข้อ">
+    <a href="../.." title="Pi Dev Manual" class="md-header__button md-logo" aria-label="Pi Dev Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Pi Dev Manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="สลับไปธีมมืด"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="สลับไปธีมมืด" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="สลับไปธีมสว่าง"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="สลับไปธีมสว่าง" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="ค้นหา" placeholder="ค้นหา" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="ค้นหา">
+        
+        <button type="reset" class="md-search__icon md-icon" title="ล้าง" aria-label="ล้าง" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result md-search-result--pagefind" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            กำลังเริ่มต้นการค้นหา
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/itbcodedev/pi-subagent" title="ไปที่พื้นที่เก็บข้อมูล" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    pi-subagent
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="แท็บ" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../.." class="md-tabs__link">
+          
+  
+  
+  หน้าหลัก
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../pi-cores/pi-core/" class="md-tabs__link">
+          
+  
+  
+  Pi Core
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  Pi Skills
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../pi-subagents/" class="md-tabs__link">
+          
+  
+  
+  Pi Subagents
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../pi-to-pi/pi-to-pi/" class="md-tabs__link">
+          
+  
+  
+  Pi to Pi comminication
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../pi-extensions/" class="md-tabs__link">
+          
+  
+  
+  Pi Extensions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../openai-response-api/" class="md-tabs__link">
+          
+  
+  
+  OpenAI Responses API
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../react-pi-agents/" class="md-tabs__link">
+          
+  
+  
+  React + Pi Agent
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="ตัวนำทาง" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Pi Dev Manual" class="md-nav__button md-logo" aria-label="Pi Dev Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Pi Dev Manual
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/itbcodedev/pi-subagent" title="ไปที่พื้นที่เก็บข้อมูล" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    pi-subagent
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list">
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    หน้าหลัก
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    หน้าหลัก
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน Pi Dev ฉบับสมบูรณ์ (2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../project-scope/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ความหมายของ Project และ Working Directory ใน Pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คำประกาศสัญญาอนุญาต (License)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Core
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Core
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-cores/pi-core/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    โครงสร้าง pi-core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-cores/memory-session/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-cores/pi-gitworkflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi gitworkflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Skills
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Skills
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Skills ใน Pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../global/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Global Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Project Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../creating/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Pi Skill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="สารบัญ">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      สารบัญ
+    </label>
+    <ul class="md-nav__list" data-md-component="toc">
+      
+        <li class="md-nav__item">
+  <a href="#top-11-pi-agent-skills-every-developer-must-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Top 11 Pi Agent Skills Every Developer Must Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TLDR
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-pi-agent-skills-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Pi Agent Skills Work?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-superpowers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. superpowers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. superpowers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-impeccable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Impeccable
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Impeccable">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-anthropic-agent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Anthropic Agent Skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Anthropic Agent Skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-mattpocockskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. mattpocock/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. mattpocock/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-ponytail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. ponytail
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. ponytail">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-addyosmaniagent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. addyosmani/agent-skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. addyosmani/agent-skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-caveman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. caveman
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. caveman">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-graphify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. graphify
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. graphify">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-vercel-labsagent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. vercel-labs/agent-skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. vercel-labs/agent-skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-trailofbitsskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. trailofbits/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. trailofbits/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-remotion-devskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. remotion-dev/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. remotion-dev/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wrap Up!
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cheat-sheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Commands Cheat Sheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Subagents
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Subagents
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Pi Subagents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Subagent Extension
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Agent Definitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/custom-agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Custom Subagents ของตัวเอง
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/modes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    โหมดการทำงานของ Subagent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow Prompts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ความปลอดภัยของ Subagents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-subagents/cheat-sheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Commands Reference Cheat Sheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi to Pi comminication
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi to Pi comminication
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-to-pi/pi-to-pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi to Pi: Two-Way Agent Orchestration with the Pi Coding Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Extensions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Extensions
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน Pi Extensions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-extensions/top-10-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Top 10 Pi Extensions ที่น่าใช้
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pi-extensions/creating-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Pi Extension ของตัวเอง
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OpenAI Responses API
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Responses API Quickstart
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/text-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Text Inputs and Outputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/image-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Image Inputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/structured-outputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Structured Outputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/function-calling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Calling ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/advance-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Calling Advanced Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/agent-sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Agents SDK แทนการเรียก Responses API แบบ Manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/agent-sdk-advance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Patterns ใน OpenAI Agents SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/conversation-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversation State ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../openai-response-api/tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend Models with Tools ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    React + Pi Agent
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../react-pi-agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Pi Agent ใน React + TypeScript App
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../react-pi-agents/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ตั้งค่าโปรเจกต์ React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../react-pi-agents/backend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    สร้าง Backend ด้วย Pi SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../react-pi-agents/frontend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    สร้าง React Frontend
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../react-pi-agents/full-example/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ตัวอย่างโค้ดเต็ม React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="สารบัญ">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      สารบัญ
+    </label>
+    <ul class="md-nav__list" data-md-component="toc">
+      
+        <li class="md-nav__item">
+  <a href="#top-11-pi-agent-skills-every-developer-must-use" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Top 11 Pi Agent Skills Every Developer Must Use
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TLDR
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#how-pi-agent-skills-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Pi Agent Skills Work?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-superpowers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. superpowers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. superpowers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-impeccable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Impeccable
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Impeccable">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-anthropic-agent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Anthropic Agent Skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Anthropic Agent Skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-mattpocockskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. mattpocock/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. mattpocock/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-ponytail" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. ponytail
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. ponytail">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-addyosmaniagent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. addyosmani/agent-skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. addyosmani/agent-skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-caveman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. caveman
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. caveman">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-graphify" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. graphify
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. graphify">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-vercel-labsagent-skills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. vercel-labs/agent-skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. vercel-labs/agent-skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-trailofbitsskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. trailofbits/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. trailofbits/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-remotion-devskills" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. remotion-dev/skills
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. remotion-dev/skills">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-it-does_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What it does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#install_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#wrap-up" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wrap Up!
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body>
+                
+                  
+  
+  
+
+
+<h1 id="top-11-pi-agent-skills">Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก<a class="headerlink" href="#top-11-pi-agent-skills" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>เอกสารนี้สรุปจากบทความ <a href="https://composio.dev/content/top-pi-agent-skills">Top 11 Pi Agent Skills Every Developer Must Use</a> โดย Composio</p>
+<p><strong>หมายเหตุ:</strong> Skills คือคำสั่ง/วิธีการทำงานที่สอน agent ให้ทำงานตามรูปแบบที่กำหนด ต่างจาก extensions ที่เพิ่มเครื่องมือใหม่ให้ agent</p>
+</blockquote>
+<h2 id="top-11-pi-agent-skills-every-developer-must-use"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> Top 11 Pi Agent Skills Every Developer Must Use<a class="headerlink" href="#top-11-pi-agent-skills-every-developer-must-use" title="Permanent link">&para;</a></h2>
+<p>A few days ago, I wrote a full post on the <a href="https://composio.dev/content/top-pi-extensions">top 10 Pi Agent extensions</a>, so this is the follow-up.</p>
+<p>Just like pretty much every other coding agent now, Pi supports <strong>skills</strong>. But skills and extensions do very different jobs.</p>
+<p>An extension can give Pi a new tool, a slash command, a custom UI, or something like MCP support. A skill is mostly instructions stored in the <code>SKILL.md</code> file, which is sort of universal across coding agents.</p>
+<p><strong>Skills teach the agent. Extensions extend the agent.</strong></p>
+<p>And just like extensions, there are tons of skills that you can use for your workflow.</p>
+<blockquote>
+<p>⚠️ <strong>NOTE:</strong>This list is strictly about Pi <strong>skills</strong> or skills in general. A few packages here also include a tiny bootstrap extension, but the skill content is still clearly the main focus.</p>
+</blockquote>
+<p>Most of these are my personal favourites and are genuinely among the best skills I use with Pi Agent. They’re not just random picks. I found most of them through Reddit, tried them myself, and they turned out to be really, really good.</p>
+<p>Let's get into it.</p>
+<h2 id="tldr">TLDR<a class="headerlink" href="#tldr" title="Permanent link">&para;</a></h2>
+<p>If you just want the list, here you go.</p>
+<ul>
+<li>
+<p><strong>Superpowers</strong> gives the agent a complete development methodology covering planning, TDD, debugging, reviews, and execution.</p>
+</li>
+<li>
+<p><strong>impeccable</strong> provides Pi with a proper frontend design workflow, including commands for everything.</p>
+</li>
+<li>
+<p><strong>Anthropic Agent Skills</strong> is the official skills repo with useful picks like <code>mcp-builder</code>, <code>webapp-testing</code>, and <code>skill-creator</code>.</p>
+</li>
+<li>
+<p><strong>mattpocock/skills</strong> includes developer-focused skills like Grill Me and TDD for challenging assumptions and building test-first.</p>
+</li>
+<li>
+<p><strong>ponytail</strong> pushes the agent toward smaller diffs and simpler implementations instead of generating unnecessary code.</p>
+</li>
+<li>
+<p><strong>addyosmani/agent-skills</strong> provides 24 engineering skills that cover pretty much the entire software development lifecycle.</p>
+</li>
+<li>
+<p><strong>caveman</strong> cuts down verbose agent responses while keeping code and technical details intact.</p>
+</li>
+<li>
+<p><strong>graphify</strong> turns your codebase into a knowledge graph so the agent can understand it without constantly rereading files.</p>
+</li>
+<li>
+<p><strong>vercel-labs/agent-skills</strong> gives agents React best practices and web design guidelines straight from Vercel.</p>
+</li>
+<li>
+<p><strong>trailofbits/skills</strong> adds security-auditing workflows from the Trail of Bits security team.</p>
+</li>
+<li>
+<p><strong>remotion-dev/skills</strong> teaches the agent how to build programmatic videos with React and Remotion.</p>
+</li>
+</ul>
+<p>One thing before you start installing stuff.</p>
+<p>You definitely do not need all of these. Pick the general-purpose ones that fit how you work, then add the stack-specific stuff when you actually need it.</p>
+<h2 id="how-pi-agent-skills-work"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> How Pi Agent Skills Work?<a class="headerlink" href="#how-pi-agent-skills-work" title="Permanent link">&para;</a></h2>
+<p>Pi follows the Agent Skills format used across other coding agents. A skill is basically a folder containing a <code>SKILL.md</code> file with its name, description, and instructions.</p>
+<p>Pi does not put every installed skill into your context window either.</p>
+<p>At startup, it only provides the model with the name and description of each skill, then loads the full instructions when the skill is relevant.</p>
+<p>You can also invoke one manually with</p>
+<p><code>/skill:&lt;skill-name&gt;</code></p>
+<p>Global Pi skills can live in</p>
+<p><code>~/.pi/agent/skills/</code></p>
+<p>Project-specific ones can live in</p>
+<p><code>.pi/skills/</code></p>
+<p>Pi also works well with shared agent directories such as <code>~/.agents/skills/</code> and <code>.agents/skills/</code>, which makes it easier to reuse skills across other coding agents as well.</p>
+<p>Most packaged skills can simply be installed with</p>
+<p><code>pi install npm:&lt;package-name&gt;</code></p>
+<p>Or from GitHub with</p>
+<p><code>pi install git:github.com/&lt;user&gt;/&lt;repo&gt;</code></p>
+<p>Enough setup. Here are the ones worth checking out.</p>
+<p>I also did a complete architecture, pricing, efficiency, and UX comparison with Claude Code: <a href="https://composio.dev/content/pi-agent-vs-claude-code">Pi Agent vs Claude Code</a></p>
+<h2 id="1-superpowers">1. superpowers<a class="headerlink" href="#1-superpowers" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ A complete SDE workflow covering planning, TDD, debugging, reviews, and execution.</p>
+</blockquote>
+<p><img alt="Image 1" src="https://framerusercontent.com/images/j7JT42XjtyoRw22jPLH0BShcU4.png" /></p>
+<p><code>superpowers</code> is probably the biggest name in the agent skills ecosystem right now. Created by Jesse Vincent, it turns common software engineering practices into actual workflows the agent can follow.</p>
+<p>Instead of simply telling Pi to "plan first", it gives it dedicated skills for brainstorming, implementation planning, Git worktrees, TDD, systematic debugging, code review, and properly finishing work.</p>
+<h3 id="what-it-does">What it does<a class="headerlink" href="#what-it-does" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Makes the agent understand the problem before coding</p>
+</li>
+<li>
+<p>Creates concrete implementation plans</p>
+</li>
+<li>
+<p>Adds TDD and systematic debugging workflows</p>
+</li>
+<li>
+<p>Supports isolated work through Git worktrees</p>
+</li>
+<li>
+<p>Adds code review and branch completion workflows</p>
+</li>
+</ul>
+<p>It has around <strong>217K stars</strong>, making it the largest methodology-style repo on this list.</p>
+<blockquote>
+<p>💡 If you want one opinionated skill pack to shape how your agent approaches software development, this is probably the first one to look at.</p>
+</blockquote>
+<h3 id="install"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install" title="Permanent link">&para;</a></h3>
+<p>Superpowers has native Pi support, so installation is just one command.</p>
+<p><code>pi install git:github.com/obra/superpowers</code></p>
+<p>It also includes a small bootstrap extension that keeps the Superpowers workflow available after session startup and compaction.</p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>
+<p>GitHub <a href="https://github.com/obra/superpowers">obra/superpowers</a></p>
+</li>
+<li>
+<p>Author <a href="https://blog.fsck.com/">blog.fsck.com</a></p>
+</li>
+</ul>
+<h2 id="2-impeccable">2. Impeccable<a class="headerlink" href="#2-impeccable" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Gives Pi an actual frontend design system instead of a prompt telling it to make things look better.</p>
+</blockquote>
+<p><img alt="Image 2" src="https://framerusercontent.com/images/VLhn3hU0eheaSFDuMpUOv1cckI.png" /></p>
+<p><code>impeccable</code> is probably one of the best skills here if you use Pi for frontend work.</p>
+<p>Most coding agents can now build a working UI. The problem is that they often fall back to the same fonts, the same cards, the same gradients (you know how AI sites have that specific gradient-heavy look), and the same layouts. Impeccable is basically built to fight that.</p>
+<p>Instead of simply telling Pi to "make it look better", it gives the agent a proper design vocabulary with 23 commands for things like <code>critique</code>, <code>audit</code>, <code>polish</code>, <code>layout</code>, <code>typeset</code>, <code>bolder</code>, <code>quieter</code>, <code>animate</code>, and more.</p>
+<h3 id="what-it-does_1">What it does<a class="headerlink" href="#what-it-does_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Gives Pi structured frontend design guidance</p>
+</li>
+<li>
+<p>Adds commands for polish, layout, typography, and motion</p>
+</li>
+<li>
+<p>Helps catch generic AI-looking design patterns</p>
+</li>
+<li>
+<p>Improves existing UI</p>
+</li>
+<li>
+<p>Has a dedicated Pi version</p>
+</li>
+</ul>
+<p>The repo is sitting around <strong>60K stars</strong>.</p>
+<p>This one feels less like a single prompt and more like giving the agent a proper design brain.</p>
+<blockquote>
+<p>💡 I really like this one right after superpowers. Superpowers changes how the agent approaches logic. Impeccable changes how the frontend it ships actually looks.</p>
+</blockquote>
+<h3 id="install_1"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_1" title="Permanent link">&para;</a></h3>
+<p>Impeccable has its own installer and supports Pi directly.</p>
+<p><code>npx impeccable install</code></p>
+<p>Then start the skill in Pi with</p>
+<p><code>/skill:impeccable init</code></p>
+<p>After that, you can use the individual workflows as needed.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>/skill:impeccable audit
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>/skill:impeccable polish
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>/skill:impeccable bolder
+</code></pre></div>
+<p><strong>Resources</strong></p>
+<ul>
+<li>
+<p>GitHub <a href="https://github.com/pbakaus/impeccable">pbakaus/impeccable</a></p>
+</li>
+<li>
+<p>Website <a href="https://impeccable.style/">impeccable.style</a></p>
+</li>
+</ul>
+<h2 id="3-anthropic-agent-skills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 3. Anthropic Agent Skills<a class="headerlink" href="#3-anthropic-agent-skills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Official skills for MCP development, web app testing, frontend work, skill creation, and more.</p>
+</blockquote>
+<p><img alt="Image 3" src="https://framerusercontent.com/images/cj8XzP3zwpngmZSTNomgyrtFjw.png" /></p>
+<p>Anthropic maintains the official public Agent Skills repository, which contains some really useful developer skills.</p>
+<p><code>mcp-builder</code> Helps with building MCP servers, <code>webapp-testing</code> gives the agent a proper web testing workflow, and <code>skill-creator</code> teaches the agent how to create new skills. There are also skills for frontend work, the Claude API, and other common workflows.</p>
+<h3 id="what-it-does_2">What it does<a class="headerlink" href="#what-it-does_2" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Adds MCP server development guidance</p>
+</li>
+<li>
+<p>Adds web app testing workflows</p>
+</li>
+<li>
+<p>Helps create new agent skills</p>
+</li>
+<li>
+<p>Includes frontend development guidance</p>
+</li>
+<li>
+<p>Comes directly from Anthropic</p>
+</li>
+</ul>
+<p>The repository has around <strong>170K stars</strong>.</p>
+<blockquote>
+<p>💡 You do not need the whole repo either. Just install the individual skills that are actually useful to you.</p>
+</blockquote>
+<h3 id="install_2"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_2" title="Permanent link">&para;</a></h3>
+<p>The easiest way to install Anthropic's skills for Pi is with the open skills installer.</p>
+<p><code>npx skills add anthropics/skills -a pi -g</code></p>
+<p>That lets you choose which skills you want.</p>
+<p>If you only want something like <code>mcp-builder</code>, you can install it directly.</p>
+<p><code>npx skills add anthropics/skills --skill mcp-builder -a pi -g</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>
+<p>GitHub <a href="https://github.com/anthropics/skills">anthropics/skills</a></p>
+</li>
+<li>
+<p>Agent Skills standard <a href="https://agentskills.io/">agentskills.io</a></p>
+</li>
+</ul>
+<h2 id="4-mattpocockskills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 4. mattpocock/skills<a class="headerlink" href="#4-mattpocockskills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Developer-focused skills for things like TDD from the TypeScript guy.</p>
+</blockquote>
+<p><img alt="Image 4" src="https://framerusercontent.com/images/9jqzYVn7e3jyCia4ujIrW9JRTmo.png" /></p>
+<p>Matt Pocock's skills repo has grown ridiculously fast, and the two skills I like the most here are <strong>Grill Me</strong> and <strong>TDD</strong>.</p>
+<p>Grill Me challenges the agent to think instead of immediately agreeing with whatever you say. The TDD skill does what the name suggests and pushes the agent into a proper test-first development workflow.</p>
+<h3 id="what-it-does_3">What it does<a class="headerlink" href="#what-it-does_3" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Adds a proper TDD workflow</p>
+</li>
+<li>
+<p>Makes the agent challenge weak assumptions</p>
+</li>
+<li>
+<p>Encourages better reasoning before implementation</p>
+</li>
+<li>
+<p>Keeps the workflows small and composable</p>
+</li>
+</ul>
+<p>The repo is sitting around <strong>116K stars</strong>, with roughly 101K of those coming in under 90 days.</p>
+<p>That is some insane growth.</p>
+<h3 id="install_3"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_3" title="Permanent link">&para;</a></h3>
+<p>Install the repo and select the skills you want for Pi.</p>
+<p><code>npx skills@latest add mattpocock/skills -a pi -g</code></p>
+<p>If you only want one specific skill</p>
+<p><code>npx skills@latest add mattpocock/skills --skill &lt;skill-name&gt; -a pi -g</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/mattpocock/skills">mattpocock/skills</a></li>
+</ul>
+<h2 id="5-ponytail">5. ponytail<a class="headerlink" href="#5-ponytail" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Makes the agent look for the smallest valid solution before writing more code.</p>
+</blockquote>
+<p><img alt="Image 5" src="https://framerusercontent.com/images/h6O4mGF6ypxS8dSBgt2Mhi0tzk.png" /></p>
+<p>Before writing anything, the agent checks whether a solution already exists, whether the standard library can handle it, whether the platform has a native feature, or whether an existing dependency already solves the problem.</p>
+<p>Basically, more code becomes the last resort rather than the first.</p>
+<h3 id="what-it-does_4">What it does<a class="headerlink" href="#what-it-does_4" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Pushes the agent toward smaller implementations</p>
+</li>
+<li>
+<p>Reuses existing code before creating abstractions</p>
+</li>
+<li>
+<p>Prefers standard library and native features</p>
+</li>
+<li>
+<p>Avoids unnecessary dependencies</p>
+</li>
+<li>
+<p>Keeps validation, security, and error handling intact</p>
+</li>
+</ul>
+<p>It also has different intensity levels.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>/ponytail lite
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>/ponytail full
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>/ponytail ultra
+</code></pre></div>
+<blockquote>
+<p>💡 The project's own benchmark reported 54 percent fewer lines of code, 22 percent fewer tokens, 20 percent lower cost, and 27 percent less time.</p>
+</blockquote>
+<p>It has around <strong>100K stars</strong>, and this is one of the skills here with proper Pi packaging.</p>
+<h3 id="install_4"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_4" title="Permanent link">&para;</a></h3>
+<p><code>pi install npm:@dietrichgebert/ponytail</code></p>
+<p>Or</p>
+<p><code>pi install git:github.com/DietrichGebert/ponytail</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>
+<p>GitHub <a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></p>
+</li>
+<li>
+<p>Package <a href="https://pi.dev/packages/@dietrichgebert/ponytail">pi.dev ponytail</a></p>
+</li>
+<li>
+<p>Website <a href="https://ponytail.dev/">ponytail.dev</a></p>
+</li>
+</ul>
+<h2 id="6-addyosmaniagent-skills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 6. addyosmani/agent-skills<a class="headerlink" href="#6-addyosmaniagent-skills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Twenty-four engineering skills covering pretty much the whole software development lifecycle.</p>
+</blockquote>
+<p><img alt="Image 6" src="https://framerusercontent.com/images/Ixh71h4GwP3bNnSnQlWpuwHVOE.png" /></p>
+<p>This one comes from Addy Osmani and gives you <strong>24 standalone engineering skills</strong> covering planning, specs, implementation, testing, debugging, code review, security, Git, performance, architecture, observability, APIs, databases, and more.</p>
+<p>The nice part is that you can use individual skills instead.</p>
+<h3 id="what-it-does_5">What it does<a class="headerlink" href="#what-it-does_5" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Covers planning and implementation</p>
+</li>
+<li>
+<p>Adds testing and debugging workflows</p>
+</li>
+<li>
+<p>Includes review and security skills</p>
+</li>
+<li>
+<p>Covers performance, architecture, and observability</p>
+</li>
+<li>
+<p>Lets you install only the skills you need</p>
+</li>
+</ul>
+<p>The repo has around 8<strong>7K stars</strong>.</p>
+<p>If something like Superpowers feels too opinionated, I really like this approach. Just pick the workflows you need and leave the rest.</p>
+<h3 id="install_5"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_5" title="Permanent link">&para;</a></h3>
+<p>Install the collection for Pi with</p>
+<p><code>npx skills add addyosmani/agent-skills -a pi -g</code></p>
+<p>You can also browse the available skills before installing anything.</p>
+<p><code>npx skills add addyosmani/agent-skills --list</code></p>
+<p>Or install one directly.</p>
+<p><code>npx skills add addyosmani/agent-skills --skill test-driven-development -a pi -g</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a></li>
+</ul>
+<h2 id="7-caveman">7. caveman<a class="headerlink" href="#7-caveman" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Makes your agent say the same useful stuff with way fewer tokens.</p>
+</blockquote>
+<p><img alt="Image 7" src="https://framerusercontent.com/images/yMWClWm0H8OHc4CpglP1okQaI.png" /></p>
+<p>This one is mostly about stopping coding agents from talking so damn much.</p>
+<p><code>caveman</code> strips out filler, pleasantries, hedging, and unnecessary wording while keeping the actual technical information intact. Code blocks, commands, URLs, paths, and error messages are meant to stay untouched.</p>
+<p>The project claims around <strong>65 per cent token reduction</strong> across its benchmarks.</p>
+<h3 id="what-it-does_6">What it does<a class="headerlink" href="#what-it-does_6" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Compresses verbose agent responses</p>
+</li>
+<li>
+<p>Keeps technical information intact</p>
+</li>
+<li>
+<p>Leaves code blocks untouched</p>
+</li>
+<li>
+<p>Supports different compression levels</p>
+</li>
+<li>
+<p>Reduces unnecessary output tokens</p>
+</li>
+</ul>
+<p>It has around <strong>68K stars</strong>.</p>
+<p>You also get different modes.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>/caveman lite
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>/caveman
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>/caveman ultra
+</code></pre></div>
+<blockquote>
+<p>💡 If you constantly tell your coding agent to "be concise", you can probably stop doing that after installing this.</p>
+</blockquote>
+<h3 id="install_6"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_6" title="Permanent link">&para;</a></h3>
+<p>Install Caveman directly for Pi with</p>
+<p><code>npx skills add JuliusBrussee/caveman -a pi -g</code></p>
+<p>Then activate it with</p>
+<p><code>/caveman</code></p>
+<p>Caveman also has its own multi-agent installer if you want it installed across everything on your machine.</p>
+<p><code>curl -fsSL https://raw.githubusercontent.com/JuliusBrussee/caveman/main/install.sh | bash</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/JuliusBrussee/caveman">JuliusBrussee/caveman</a></li>
+</ul>
+<h2 id="8-graphify">8. graphify<a class="headerlink" href="#8-graphify" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Turns your codebase into a knowledge graph so the agent does not have to keep rereading everything.</p>
+</blockquote>
+<p><img alt="Image 8" src="https://framerusercontent.com/images/DcxBVMz38rXDWcTN1qRgfXliXio.png" /></p>
+<p>Most coding agents understand a repository by searching files, reading them, and then repeating the same thing whenever they need context again.</p>
+<p><code>graphify</code> Turns your codebase, docs, schemas, configs, and other project information into a queryable knowledge graph instead. The agent can then ask questions about relationships and architecture without repeatedly pulling the same raw code into context.</p>
+<p>The project claims up to <strong>71.5x fewer tokens per query</strong> for some graph-based queries.</p>
+<h3 id="what-it-does_7">What it does<a class="headerlink" href="#what-it-does_7" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Turns a codebase into a knowledge graph</p>
+</li>
+<li>
+<p>Maps relationships across the repository</p>
+</li>
+<li>
+<p>Reduces repeated file reading</p>
+</li>
+<li>
+<p>Helps with architecture and dependency questions</p>
+</li>
+<li>
+<p>Works particularly well with larger codebases</p>
+</li>
+</ul>
+<p>It has around <strong>59K stars</strong>.</p>
+<blockquote>
+<p>💡 This one gets way more interesting once your repo becomes large enough that the agent spends half its time searching around for context.</p>
+</blockquote>
+<h3 id="install_7"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_7" title="Permanent link">&para;</a></h3>
+<p>Graphify has its own CLI, so install it first.</p>
+<p><code>uv tool install graphifyy</code></p>
+<p>Then install its skill specifically for Pi.</p>
+<p><code>graphify install --platform pi</code></p>
+<p>If you only want it for the current project</p>
+<p><code>graphify install --platform pi --project</code></p>
+<p>Then you can start using Graphify from the agent.</p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/Graphify-Labs/graphify">Graphify-Labs/graphify</a></li>
+</ul>
+<h2 id="9-vercel-labsagent-skills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 9. vercel-labs/agent-skills<a class="headerlink" href="#9-vercel-labsagent-skills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ React best practices and web design guidelines straight from Vercel.</p>
+</blockquote>
+<p><img alt="Image 9" src="https://framerusercontent.com/images/eKihPoOUiekH6EzIwHtIRHmGKh0.png" /></p>
+<p>If you build React or frontend apps, this one is pretty easy to recommend.</p>
+<p>Vercel's agent skills include <strong>React Best Practices</strong> and <strong>Web Design Guidelines</strong>, giving the agent concrete frontend rules to follow rather than relying entirely on whatever patterns the base model remembers.</p>
+<h3 id="what-it-does_8">What it does<a class="headerlink" href="#what-it-does_8" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Adds React and Next.js best practices</p>
+</li>
+<li>
+<p>Gives the agent web design guidelines</p>
+</li>
+<li>
+<p>Improves frontend implementation choices</p>
+</li>
+<li>
+<p>Helps review accessibility and UX</p>
+</li>
+<li>
+<p>Adds performance-focused React guidance</p>
+</li>
+</ul>
+<p>The repo has around <strong>27.5K stars</strong>.</p>
+<blockquote>
+<p>💡 Framework and vendor skills are probably the easiest ones to choose. If you use the stack, install them. If you do not, skip them.</p>
+</blockquote>
+<h3 id="install_8"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_8" title="Permanent link">&para;</a></h3>
+<p>Install the Vercel skill collection for Pi with</p>
+<p><code>npx skills add vercel-labs/agent-skills -a pi -g</code></p>
+<p>If you only want the React skill</p>
+<p><code>npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices -a pi -g</code></p>
+<p>Or just the web design guidelines</p>
+<p><code>npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a pi -g</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/vercel-labs/agent-skills">vercel-labs/agent-skills</a></li>
+</ul>
+<h2 id="10-trailofbitsskills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 10. trailofbits/skills<a class="headerlink" href="#10-trailofbitsskills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Security auditing skills from an actual security firm.</p>
+</blockquote>
+<p><img alt="Image 10" src="https://framerusercontent.com/images/yH9CRCLYRMvu6sx9NArDROvBH3Q.png" /></p>
+<p>There are a lot of random security prompts and skills floating around GitHub. This is a little different because it comes from Trail of Bits.</p>
+<p>The repo includes skills for code auditing, building security context, reviewing GitHub Actions, analyzing C and C++ code, differential reviews, Semgrep rules, smart contracts, insecure defaults, and more.</p>
+<h3 id="what-it-does_9">What it does<a class="headerlink" href="#what-it-does_9" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Adds structured security auditing workflows</p>
+</li>
+<li>
+<p>Helps identify risky implementation patterns</p>
+</li>
+<li>
+<p>Includes code and differential review skills</p>
+</li>
+<li>
+<p>Covers smart contract security</p>
+</li>
+<li>
+<p>Comes from an actual security engineering team</p>
+</li>
+</ul>
+<p>The repo has around <strong>5.5K stars</strong>.</p>
+<p>That number is obviously smaller than some of the massive repos above, but for something security-related, I care a lot more about who made it than how many stars it has.</p>
+<blockquote>
+<p>⚠️ Security skills can still miss things. Treat them as another review layer, not a replacement for an actual security audit.</p>
+</blockquote>
+<h3 id="install_9"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_9" title="Permanent link">&para;</a></h3>
+<p>There are a lot of skills in this repo, so first see what is available.</p>
+<p><code>npx skills add trailofbits/skills --list</code></p>
+<p>Then install the one you want for Pi.</p>
+<p><code>npx skills add trailofbits/skills --skill &lt;skill-name&gt; -a pi -g</code></p>
+<p>For example</p>
+<p><code>npx skills add trailofbits/skills --skill audit-context-building -a pi -g</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/trailofbits/skills">trailofbits/skills</a></li>
+</ul>
+<h2 id="11-remotion-devskills"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 2.38 1.19 4.47 3 5.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26c1.81-1.27 3-3.36 3-5.74a7 7 0 0 0-7-7M9 21a1 1 0 0 0 1 1h4a1 1 0 0 0 1-1v-1H9z"/></svg></span> 11. remotion-dev/skills<a class="headerlink" href="#11-remotion-devskills" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>ℹ️ Teaches the agent how to build programmatic videos using React and Remotion.</p>
+</blockquote>
+<p><img alt="Image 11" src="https://framerusercontent.com/images/5FnJgxTpui2Fe9Sto7m3XdXP1s.png" /></p>
+<p>This is probably the most niche one on the list, but it is also a really fun one.</p>
+<p>Remotion lets you create videos programmatically using React. <code>remotion-dev/skills</code> gives the agent Remotion-specific best practices for animations, timing, compositions, media, transitions, rendering, and other video workflows.</p>
+<h3 id="what-it-does_10">What it does<a class="headerlink" href="#what-it-does_10" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>Teaches Remotion development patterns</p>
+</li>
+<li>
+<p>Helps build video compositions with React</p>
+</li>
+<li>
+<p>Adds guidance for animations and transitions</p>
+</li>
+<li>
+<p>Covers media and rendering workflows</p>
+</li>
+<li>
+<p>Makes programmatic video generation much easier</p>
+</li>
+</ul>
+<p>The repo has around <strong>3.4K stars</strong>.</p>
+<p>If you never touch video, obviously skip it. But if you make demos, product videos, social clips, or automated video pipelines, it is genuinely useful.</p>
+<h3 id="install_10"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 20h14v-2H5m14-9h-4V3H9v6H5l7 7z"/></svg></span> Install<a class="headerlink" href="#install_10" title="Permanent link">&para;</a></h3>
+<p>Install the Remotion skills directly for Pi with</p>
+<p><code>npx skills add remotion-dev/skills -a pi -g</code></p>
+<p>If you only want them for the current project, remove the <code>-g</code>.</p>
+<p><code>npx skills add remotion-dev/skills -a pi</code></p>
+<p><strong>Resources</strong></p>
+<ul>
+<li>GitHub <a href="https://github.com/remotion-dev/skills">remotion-dev/skills</a></li>
+</ul>
+<h2 id="wrap-up">Wrap Up!<a class="headerlink" href="#wrap-up" title="Permanent link">&para;</a></h2>
+<p>The nice thing about skills is that you can shape Pi around the way you work instead of stuffing everything in.</p>
+<p>For most developers, <strong>ponytail</strong> plus either <strong>superpowers</strong> or <strong>bigpowers</strong> is already a rock-solid starting point. From there, add framework-specific or smaller skills only when you really need them.</p>
+<p>And if you want to extend what Pi can actually <strong>do</strong>, check out the previous post on the <a href="https://app.notion.com/p/Top-10-Pi-Agent-Skills-Every-Developer-Must-Use-3bef261a6dfe806b9d89e6b8caad39d7?pvs=21">top 10 Pi Agent extensions</a>.</p>
+<blockquote>
+<p>⚠️ One last thing. Skills are still instructions being handed to an agent with access to your machine, and some can include scripts that the agent may execute. Check the source and understand what you are installing.</p>
+</blockquote>
+<p>These are the 11 I would look at first.</p>
+<p>Let me know if I missed an obvious one. ✌️</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>กลับไปด้านบนสุด</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Sawangpong muadphet <sawangpong@itbakery.net>
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/itbcodedev/pi-subagent" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+          
+          
+        
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "code": null, "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": {"options": {"baseUrl": "../..", "bundleUrl": "../../search/", "highlight": true, "searchOptions": {}}, "provider": "pagefind"}, "tags": null, "translations": {"clipboard.copied": "\u0e04\u0e31\u0e14\u0e25\u0e2d\u0e01\u0e41\u0e25\u0e49\u0e27", "clipboard.copy": "\u0e04\u0e31\u0e14\u0e25\u0e2d\u0e01", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.offline": "Switch to Lunr for offline search", "search.result.more.one": "\u0e2d\u0e35\u0e01\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49", "search.result.more.other": "# \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e15\u0e34\u0e21\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49", "search.result.none": "\u0e44\u0e21\u0e48\u0e1e\u0e1a\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.one": "\u0e1e\u0e1a\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.other": "\u0e1e\u0e1a # \u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.placeholder": "\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e23\u0e34\u0e48\u0e21\u0e04\u0e49\u0e19\u0e2b\u0e32", "search.result.term.missing": "\u0e44\u0e21\u0e48\u0e1e\u0e1a", "select.version": "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.50eacf89.min.js"></script>
+      
+    
+  </body>
+</html>

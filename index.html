@@ -1,0 +1,5474 @@
+
+<!doctype html>
+<html lang="th" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="คู่มือ Pi Dev ภาษาไทยสำหรับนักพัฒนา ครอบคลุมการติดตั้ง คำสั่ง CLI การใช้งาน interactive การตั้งค่า เวิร์กโฟลว์สำหรับผู้เริ่มต้น และการแก้ปัญหาเบื้องต้น">
+      
+      
+        <meta name="author" content="Pi Dev Community">
+      
+      
+        <link rel="canonical" href="https://itbcodedev.github.io/pi-subagent/">
+      
+      
+      
+        <link rel="next" href="project-scope/">
+      
+      
+        
+      
+      
+      
+      
+        
+        
+        
+          <link rel="icon" href="assets/images/favicon.png">
+        
+      
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-materialx-10.2.3">
+    
+    
+      
+        <title>คู่มือการใช้งาน Pi Dev ฉบับสมบูรณ์ (2026) - Pi Dev Manual</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.de7f2082.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.a45159b5.min.css">
+      
+    
+    
+
+    
+
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sarabun:300,300i,400,400i,700,700i%7CFira+Code:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Sarabun";--md-code-font:"Fira Code"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" data-mx-topbar="glass">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="toc" type="checkbox" id="__toc" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__toc"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#pi-dev" class="md-skip">
+          ข้ามไปที่เนื้อหา
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="หัวข้อ">
+    <a href="." title="Pi Dev Manual" class="md-header__button md-logo" aria-label="Pi Dev Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Pi Dev Manual
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              คู่มือการใช้งาน Pi Dev ฉบับสมบูรณ์ (2026)
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="สลับไปธีมมืด"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="สลับไปธีมมืด" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="สลับไปธีมสว่าง"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="สลับไปธีมสว่าง" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="ค้นหา" placeholder="ค้นหา" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10.25 2a8.25 8.25 0 0 1 6.34 13.53l5.69 5.69a.749.749 0 0 1-.326 1.275.75.75 0 0 1-.734-.215l-5.69-5.69A8.25 8.25 0 1 1 10.25 2M3.5 10.25a6.75 6.75 0 1 0 13.5 0 6.75 6.75 0 0 0-13.5 0"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="ค้นหา">
+        
+        <button type="reset" class="md-search__icon md-icon" title="ล้าง" aria-label="ล้าง" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0">
+        <div class="md-search-result md-search-result--pagefind" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            กำลังเริ่มต้นการค้นหา
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/itbcodedev/pi-subagent" title="ไปที่พื้นที่เก็บข้อมูล" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    pi-subagent
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="แท็บ" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="." class="md-tabs__link">
+          
+  
+  
+  หน้าหลัก
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="pi-cores/pi-core/" class="md-tabs__link">
+          
+  
+  
+  Pi Core
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="skills/" class="md-tabs__link">
+          
+  
+  
+  Pi Skills
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="pi-subagents/" class="md-tabs__link">
+          
+  
+  
+  Pi Subagents
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="pi-to-pi/pi-to-pi/" class="md-tabs__link">
+          
+  
+  
+  Pi to Pi comminication
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="pi-extensions/" class="md-tabs__link">
+          
+  
+  
+  Pi Extensions
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="openai-response-api/" class="md-tabs__link">
+          
+  
+  
+  OpenAI Responses API
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="react-pi-agents/" class="md-tabs__link">
+          
+  
+  
+  React + Pi Agent
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="ตัวนำทาง" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="." title="Pi Dev Manual" class="md-nav__button md-logo" aria-label="Pi Dev Manual" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Pi Dev Manual
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/itbcodedev/pi-subagent" title="ไปที่พื้นที่เก็บข้อมูล" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    pi-subagent
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list">
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_1" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_1" id="__nav_1_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    หน้าหลัก
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_1_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    หน้าหลัก
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน Pi Dev ฉบับสมบูรณ์ (2026)
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน Pi Dev ฉบับสมบูรณ์ (2026)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="สารบัญ">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      สารบัญ
+    </label>
+    <ul class="md-nav__list" data-md-component="toc">
+      
+        <li class="md-nav__item">
+  <a href="#1-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Pi คืออะไร
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Pi คืออะไร">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-pi-coding-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 ใครควรใช้ Pi Coding Agent?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-pi-vs-claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Pi vs Claude Code: เลือกตัวไหนดี?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. ความต้องการของระบบ (Prerequisites)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. การติดตั้ง Pi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. การติดตั้ง Pi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 ติดตั้งด้วยตัวติดตั้งจากเว็บ (แนะนำ)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-npm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 ติดตั้งผ่าน npm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-nix-macos-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 ติดตั้งด้วย Nix (macOS / Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 ตรวจสอบการติดตั้ง
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. เริ่มต้นใช้งานอย่างรวดเร็ว
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. เริ่มต้นใช้งานอย่างรวดเร็ว">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 เปิด Pi ในโฟลเดอร์โปรเจกต์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 เข้าสู่ระบบ / เลือกโมเดล
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-freemodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search Freemodel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Search Freemodel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#43-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 สั่งงาน Pi และการอ้างอิงไฟล์ (@)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-sessions-branching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 กลับมาทำต่อ (Sessions &amp; Branching)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. เวิร์กโฟลว์สำหรับผู้เริ่มต้น &amp; แนวทางปฏิบัติที่ดี
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. เวิร์กโฟลว์สำหรับผู้เริ่มต้น &amp; แนวทางปฏิบัติที่ดี">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 เวิร์กโฟลว์การใช้งานบนโปรเจกต์ใหม่อย่างปลอดภัย (6 ขั้นตอน)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-best-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 แนวทางปฏิบัติที่ดีที่สุด (Best Practices)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-agentsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create AGENTS.md
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="create AGENTS.md">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pi-loads-context-files-at-startup-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pi loads context files at startup from:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-command-line-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. คำสั่งบน Command Line (CLI)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. คำสั่งบน Command Line (CLI)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 รูปแบบการเรียกใช้
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 โหมดการทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 ตัวเลือกด้านโมเดล
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 ตัวเลือกด้าน Session
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 ตัวเลือกด้าน Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#66" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.6 ตัวเลือกทรัพยากรเสริม
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#67-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.7 คำสั่งจัดการ Package
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#68" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.8 คำสั่งจัดการข้อมูลรับรอง
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#69-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.9 คำสั่ง MCP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-interactive-tui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. การใช้งาน Interactive (TUI)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. การใช้งาน Interactive (TUI)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 องค์ประกอบหน้าจอ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 การพิมพ์และส่งข้อความ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 ส่งข้อความขณะ Pi กำลังทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 รันคำสั่งเทอร์มินัลภายใน Pi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5 คัดลอก/ส่งออก/แชร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-slash-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Slash Commands
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Slash Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 โมเดลและการตั้งค่า
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-session-context-compaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Session และ Context (Compaction)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 ส่งออกและแชร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-runtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 Runtime และโปรเจกต์
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-keybindings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Keybindings (แป้นพิมพ์ลัด)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Keybindings (แป้นพิมพ์ลัด)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 การเคลื่อนที่เคอร์เซอร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 การแก้ไขข้อความ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 การส่งข้อความและเลือก
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.4 การควบคุมแอป
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#95-thinking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.5 โมเดลและ Thinking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#96-sessions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.6 Sessions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#97" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.7 การแสดงผล
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. การตั้งค่า (Configuration)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. การตั้งค่า (Configuration)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-agent-directory-global" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Agent Directory (Global)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-project-pi-directory-local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Project .pi Directory (Local)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#103-context-files-agentsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3 Context Files (AGENTS.md)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. การเลือกโมเดลและ Provider
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. การเลือกโมเดลและ Provider">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 วิธียืนยันตัวตน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-modelsjson-ollama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 ตัวอย่างการตั้งค่า models.json สำหรับ Ollama
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-credentials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.3 ลำดับการเลือก credentials
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Settings สำคัญ
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Settings สำคัญ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 Settings ที่ใช้บ่อย
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Environment Variables ที่สำคัญ
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Environment Variables ที่สำคัญ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1 ตั้งค่าการทำงานของ Pi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-provider-api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2 Provider API Keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133-session-environment-shell-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.3 Session Environment สำหรับ shell tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. การปรับแต่ง Pi และความปลอดภัย
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. การปรับแต่ง Pi และความปลอดภัย">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1 การปรับแต่งกลไกการทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2 ความปลอดภัย
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. การแก้ไขปัญหาเบื้องต้น (Troubleshooting)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. การถอนการติดตั้ง
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. ตัวอย่างการใช้งานทั่วไป
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. ทรัพยากรเพิ่มเติม
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="project-scope/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ความหมายของ Project และ Working Directory ใน Pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="license/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คำประกาศสัญญาอนุญาต (License)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Core
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Core
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-cores/pi-core/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    โครงสร้าง pi-core
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-cores/memory-session/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Memory session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-cores/pi-gitworkflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi gitworkflow
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Skills
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Skills
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Skills ใน Pi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/global/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Global Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/project/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Project Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/creating/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Pi Skill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/usage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Skills
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/top-pi-skill/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Top 11 Pi Agent Skills ที่นักพัฒนาควรรู้จัก
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="skills/cheat-sheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Commands Cheat Sheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Subagents
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Subagents
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Pi Subagents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/installation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การติดตั้ง Subagent Extension
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Agent Definitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/custom-agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Custom Subagents ของตัวเอง
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/modes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    โหมดการทำงานของ Subagent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/workflows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workflow Prompts
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ความปลอดภัยของ Subagents
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-subagents/cheat-sheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Commands Reference Cheat Sheet
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi to Pi comminication
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi to Pi comminication
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-to-pi/pi-to-pi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi to Pi: Two-Way Agent Orchestration with the Pi Coding Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pi Extensions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Pi Extensions
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน Pi Extensions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-extensions/top-10-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Top 10 Pi Extensions ที่น่าใช้
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pi-extensions/creating-extensions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การสร้าง Pi Extension ของตัวเอง
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OpenAI Responses API
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    คู่มือการใช้งาน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/quickstart/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Responses API Quickstart
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/text-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Text Inputs and Outputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/image-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Image Inputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/structured-outputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Structured Outputs ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/function-calling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Calling ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/advance-patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Calling Advanced Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/agent-sdk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenAI Agents SDK แทนการเรียก Responses API แบบ Manual
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/agent-sdk-advance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Advanced Patterns ใน OpenAI Agents SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/conversation-state/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Conversation State ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="openai-response-api/tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extend Models with Tools ใน OpenAI Responses API
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    React + Pi Agent
+  
+
+          </label>
+          <ul class="md-nav__list">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="react-pi-agents/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    การใช้งาน Pi Agent ใน React + TypeScript App
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="react-pi-agents/setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ตั้งค่าโปรเจกต์ React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="react-pi-agents/backend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    สร้าง Backend ด้วย Pi SDK
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="react-pi-agents/frontend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    สร้าง React Frontend
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="react-pi-agents/full-example/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ตัวอย่างโค้ดเต็ม React + Pi Agent
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="สารบัญ">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      สารบัญ
+    </label>
+    <ul class="md-nav__list" data-md-component="toc">
+      
+        <li class="md-nav__item">
+  <a href="#1-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Pi คืออะไร
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Pi คืออะไร">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-pi-coding-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 ใครควรใช้ Pi Coding Agent?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-pi-vs-claude-code" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Pi vs Claude Code: เลือกตัวไหนดี?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-prerequisites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. ความต้องการของระบบ (Prerequisites)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. การติดตั้ง Pi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. การติดตั้ง Pi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 ติดตั้งด้วยตัวติดตั้งจากเว็บ (แนะนำ)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-npm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 ติดตั้งผ่าน npm
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-nix-macos-linux" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 ติดตั้งด้วย Nix (macOS / Linux)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 ตรวจสอบการติดตั้ง
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. เริ่มต้นใช้งานอย่างรวดเร็ว
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. เริ่มต้นใช้งานอย่างรวดเร็ว">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 เปิด Pi ในโฟลเดอร์โปรเจกต์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 เข้าสู่ระบบ / เลือกโมเดล
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#search-freemodel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Search Freemodel
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Search Freemodel">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#43-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 สั่งงาน Pi และการอ้างอิงไฟล์ (@)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-sessions-branching" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 กลับมาทำต่อ (Sessions &amp; Branching)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. เวิร์กโฟลว์สำหรับผู้เริ่มต้น &amp; แนวทางปฏิบัติที่ดี
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. เวิร์กโฟลว์สำหรับผู้เริ่มต้น &amp; แนวทางปฏิบัติที่ดี">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 เวิร์กโฟลว์การใช้งานบนโปรเจกต์ใหม่อย่างปลอดภัย (6 ขั้นตอน)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-best-practices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 แนวทางปฏิบัติที่ดีที่สุด (Best Practices)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#create-agentsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        create AGENTS.md
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="create AGENTS.md">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#pi-loads-context-files-at-startup-from" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pi loads context files at startup from:
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-command-line-cli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. คำสั่งบน Command Line (CLI)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. คำสั่งบน Command Line (CLI)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 รูปแบบการเรียกใช้
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 โหมดการทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 ตัวเลือกด้านโมเดล
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#64-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 ตัวเลือกด้าน Session
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#65-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 ตัวเลือกด้าน Tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#66" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.6 ตัวเลือกทรัพยากรเสริม
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#67-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.7 คำสั่งจัดการ Package
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#68" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.8 คำสั่งจัดการข้อมูลรับรอง
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#69-mcp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.9 คำสั่ง MCP
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-interactive-tui" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. การใช้งาน Interactive (TUI)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. การใช้งาน Interactive (TUI)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 องค์ประกอบหน้าจอ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 การพิมพ์และส่งข้อความ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 ส่งข้อความขณะ Pi กำลังทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 รันคำสั่งเทอร์มินัลภายใน Pi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#75" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5 คัดลอก/ส่งออก/แชร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-slash-commands" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Slash Commands
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Slash Commands">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 โมเดลและการตั้งค่า
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-session-context-compaction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 Session และ Context (Compaction)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 ส่งออกและแชร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#84-runtime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.4 Runtime และโปรเจกต์
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-keybindings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Keybindings (แป้นพิมพ์ลัด)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Keybindings (แป้นพิมพ์ลัด)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#91" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.1 การเคลื่อนที่เคอร์เซอร์
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#92" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.2 การแก้ไขข้อความ
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#93" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.3 การส่งข้อความและเลือก
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#94" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.4 การควบคุมแอป
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#95-thinking" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.5 โมเดลและ Thinking
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#96-sessions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.6 Sessions
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#97" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9.7 การแสดงผล
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-configuration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. การตั้งค่า (Configuration)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. การตั้งค่า (Configuration)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#101-agent-directory-global" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.1 Agent Directory (Global)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#102-project-pi-directory-local" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.2 Project .pi Directory (Local)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#103-context-files-agentsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10.3 Context Files (AGENTS.md)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-provider" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. การเลือกโมเดลและ Provider
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. การเลือกโมเดลและ Provider">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 วิธียืนยันตัวตน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#112-modelsjson-ollama" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.2 ตัวอย่างการตั้งค่า models.json สำหรับ Ollama
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#113-credentials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.3 ลำดับการเลือก credentials
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Settings สำคัญ
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="12. Settings สำคัญ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#121-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12.1 Settings ที่ใช้บ่อย
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-environment-variables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Environment Variables ที่สำคัญ
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="13. Environment Variables ที่สำคัญ">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#131-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.1 ตั้งค่าการทำงานของ Pi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#132-provider-api-keys" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.2 Provider API Keys
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#133-session-environment-shell-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13.3 Session Environment สำหรับ shell tools
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-pi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. การปรับแต่ง Pi และความปลอดภัย
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. การปรับแต่ง Pi และความปลอดภัย">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#141" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.1 การปรับแต่งกลไกการทำงาน
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#142" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14.2 ความปลอดภัย
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. การแก้ไขปัญหาเบื้องต้น (Troubleshooting)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. การถอนการติดตั้ง
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17. ตัวอย่างการใช้งานทั่วไป
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#18" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18. ทรัพยากรเพิ่มเติม
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body>
+                
+                  
+  
+  
+
+
+<p><img alt="" src="images/pidev.png" /></p>
+<h1 id="pi-dev">คู่มือการใช้งาน Pi Dev<a class="headerlink" href="#pi-dev" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>เอกสารนี้รวบรวมและเรียบเรียงคำสั่ง วิธีติดตั้ง และแนวทางการใช้งาน Pi Coding Agent สำหรับนักพัฒนา โดยผสานเนื้อหาจากเอกสารหลักของ Pi และคู่มือการติดตั้ง/ใช้งานจริง</p>
+</blockquote>
+<hr />
+<p><img alt="" src="images/pi-opencode.avif" /></p>
+<h2 id="1-pi">1. Pi คืออะไร<a class="headerlink" href="#1-pi" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://pi.dev/">https://pi.dev/</a></li>
+<li><a href="https://docs.pi.dev/latest">https://docs.pi.dev/latest</a></li>
+</ul>
+<p><img alt="" src="images/how-pi-coding-agent-works.webp" /></p>
+<p>Pi คือ <strong>AI coding agent harness</strong> แบบโอเพนซอร์สที่ทำงานบนเทอร์มินัล (Terminal-first) แทนที่จะทำงานเป็นเพียงเครื่องมือเติมโค้ดอัตโนมัติ (Autocomplete) ใน Editor แต่ Pi จะทำงานภายในโฟลเดอร์โปรเจกต์ของคุณโดยตรง ช่วยตรวจสอบไฟล์ รันคำสั่ง Shell แก้ไขโค้ด ตรวจสอบการเปลี่ยนแปลง และทำงานหลายขั้นตอนต่อเนื่องข้ามเซสชันที่บันทึกไว้ได้</p>
+<p><strong>จุดเด่นของ Pi:</strong>
+- ทำงานแบบ interactive บน terminal (TUI)
+- รองรับหลายโมเดล/ผู้ให้บริการ (Provider) และโมเดลรันในเครื่อง (เช่น Ollama / llama.cpp)
+- สามารถขยายความสามารถด้วย extensions, skills, prompt templates, MCP และ themes
+- รองรับโหมด automation เช่น <code>--print</code>, <code>--mode json</code>, และ RPC
+- บันทึก session อัตโนมัติ พร้อมระบบแตกแขนง (Branching) และบีบอัดบริบท (Compaction)</p>
+<h3 id="11-pi-coding-agent">1.1 ใครควรใช้ Pi Coding Agent?<a class="headerlink" href="#11-pi-coding-agent" title="Permanent link">&para;</a></h3>
+<p>Pi เหมาะสำหรับนักพัฒนาที่ต้องการ AI coding agent แบบโอเพนซอร์สที่เน้น CLI ควบคุมการตั้งค่าและคำสั่งโปรเจกต์ผ่าน <code>AGENTS.md</code> ได้อย่างอิสระ และต้องการความยืดหยุ่นในการสลับโมเดล (อาจไม่เหมาะหากคุณต้องการเพียงระบบ autocomplete ใน Editor หรือ Visual AI IDE แบบกราฟิก)</p>
+<h3 id="12-pi-vs-claude-code">1.2 Pi vs Claude Code: เลือกตัวไหนดี?<a class="headerlink" href="#12-pi-vs-claude-code" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>เลือก Pi Coding Agent หากคุณต้องการ...</th>
+<th>เลือก Claude Code หากคุณต้องการ...</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI coding agent แบบโอเพนซอร์สบน Terminal</td>
+<td>Coding agent อย่างเป็นทางการจาก Anthropic</td>
+</tr>
+<tr>
+<td>รองรับผู้ให้บริการโมเดลหลายราย (OpenAI, Claude, Gemini, Ollama ฯลฯ)</td>
+<td>เวิร์กโฟลว์ที่เน้นระบบนิเวศของ Claude เป็นหลัก</td>
+</tr>
+<tr>
+<td>ควบคุมการตั้งค่าและคำสั่งโปรเจกต์ได้ละเอียด</td>
+<td>เครื่องมือที่มีแนวทางการทำงานสำเร็จรูปชัดเจน</td>
+</tr>
+<tr>
+<td>มีระบบ Session, Branching และ Compaction ใน CLI</td>
+<td>การผสานรวมกับโมเดลตระกูล Claude อย่างแน่นหนา</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="2-prerequisites">2. ความต้องการของระบบ (Prerequisites)<a class="headerlink" href="#2-prerequisites" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Node.js 22.19 หรือใหม่กว่า</strong> และ <strong>npm</strong></li>
+<li>สภาพแวดล้อม Terminal (รองรับ macOS, Linux, Windows)</li>
+<li>โฟลเดอร์โปรเจกต์ที่ต้องการให้ Pi ทำงานด้วย</li>
+<li>บัญชี Subscription หรือ API key ของผู้ให้บริการโมเดลที่รองรับ</li>
+</ul>
+<p>ตรวจสอบเวอร์ชัน Node.js และ npm ในเครื่อง:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>node<span class="w"> </span>--version
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>npm<span class="w"> </span>--version
+</code></pre></div></p>
+<hr />
+<h2 id="3-pi">3. การติดตั้ง Pi<a class="headerlink" href="#3-pi" title="Permanent link">&para;</a></h2>
+<h3 id="31">3.1 ติดตั้งด้วยตัวติดตั้งจากเว็บ (แนะนำ)<a class="headerlink" href="#31" title="Permanent link">&para;</a></h3>
+<p><strong>macOS / Linux:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="o">[</span>https://pi.dev/install.sh<span class="o">](</span>https://pi.dev/install.sh<span class="o">)</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+</code></pre></div></p>
+<p><strong>Windows (PowerShell):</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="n">powershell</span> <span class="n">-c</span> <span class="s2">"irm [https://pi.dev/install.ps1](https://pi.dev/install.ps1) | iex"</span>
+</code></pre></div></p>
+<p>ตัวติดตั้งจะ:
+- ล็อก dependency ทั้งหมด
+- รองรับการอัปเดต Pi ด้วยคำสั่ง <code>pi update</code>
+- ติดตั้ง Node.js ให้อัตโนมัติหากยังไม่มี</p>
+<h3 id="32-npm">3.2 ติดตั้งผ่าน npm<a class="headerlink" href="#32-npm" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>npm<span class="w"> </span>install<span class="w"> </span>-g<span class="w"> </span>--ignore-scripts<span class="w"> </span>@earendil-works/pi-coding-agent
+</code></pre></div>
+<blockquote>
+<p>Flag <code>--ignore-scripts</code> จะปิดการทำงานของ lifecycle scripts ระหว่างติดตั้ง (Pi ไม่จำเป็นต้องใช้ install scripts) วิธีนี้ไม่ได้ล็อก transitive dependencies และต้องมี Node.js 22.19+</p>
+</blockquote>
+<h3 id="33-nix-macos-linux">3.3 ติดตั้งด้วย Nix (macOS / Linux)<a class="headerlink" href="#33-nix-macos-linux" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>nix<span class="w"> </span>profile<span class="w"> </span>add<span class="w"> </span>github:earendil-works/pi/stable
+</code></pre></div>
+<p>หากใช้ Nix รุ่นเก่า:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>nix<span class="w"> </span>profile<span class="w"> </span>install<span class="w"> </span>github:earendil-works/pi/stable
+</code></pre></div></p>
+<p>อัปเดตด้วย:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>nix<span class="w"> </span>profile<span class="w"> </span>upgrade<span class="w"> </span>pi
+</code></pre></div></p>
+<h3 id="34">3.4 ตรวจสอบการติดตั้ง<a class="headerlink" href="#34" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>pi<span class="w"> </span>--version
+</code></pre></div>
+<hr />
+<h2 id="4"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m13.13 22.19-1.63-3.83c1.57-.58 3.04-1.36 4.4-2.27zM5.64 12.5l-3.83-1.63 6.1-2.77C7 9.46 6.22 10.93 5.64 12.5M21.61 2.39S16.66.269 11 5.93c-2.19 2.19-3.5 4.6-4.35 6.71-.28.75-.09 1.57.46 2.13l2.13 2.12c.55.56 1.37.74 2.12.46A19.1 19.1 0 0 0 18.07 13c5.66-5.66 3.54-10.61 3.54-10.61m-7.07 7.07c-.78-.78-.78-2.05 0-2.83s2.05-.78 2.83 0c.77.78.78 2.05 0 2.83s-2.05.78-2.83 0m-5.66 7.07-1.41-1.41zM6.24 22l3.64-3.64c-.34-.09-.67-.24-.97-.45L4.83 22zM2 22h1.41l4.77-4.76-1.42-1.41L2 20.59zm0-2.83 4.09-4.08c-.21-.3-.36-.62-.45-.97L2 17.76z"/></svg></span> 4. เริ่มต้นใช้งานอย่างรวดเร็ว<a class="headerlink" href="#4" title="Permanent link">&para;</a></h2>
+<h3 id="41-pi">4.1 เปิด Pi ในโฟลเดอร์โปรเจกต์<a class="headerlink" href="#41-pi" title="Permanent link">&para;</a></h3>
+<p><img alt="" src="images/start-pi-in-your-project.webp" /></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nb">cd</span><span class="w"> </span>/path/to/project
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>pi
+</code></pre></div>
+<p>Pi จะใช้โฟลเดอร์นี้เป็น working directory สำหรับ:
+- ค้นหาไฟล์และคำสั่ง
+- โหลดการตั้งค่าโปรเจกต์ (<code>.pi/</code> และ <code>AGENTS.md</code>)
+- จัดกลุ่ม session ที่บันทึกไว้</p>
+<h3 id="42">4.2 เข้าสู่ระบบ / เลือกโมเดล<a class="headerlink" href="#42" title="Permanent link">&para;</a></h3>
+<p>Pi รองรับการยืนยันตัวตน 2 รูปแบบหลัก:
+1. <strong>Subscription Login:</strong> พิมพ์ <code>/login</code> ภายใน Pi เพื่อล็อกอินด้วยบัญชีที่รองรับ เช่น ChatGPT Plus/Pro (ผ่าน Codex), Claude Pro/Max หรือ GitHub Copilot
+2. <strong>API Key Setup:</strong> ตั้งค่าผ่าน Environment Variable หรือใช้ <code>/login</code> เพื่อบันทึก API key ลงใน <code>auth.json</code></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="c1"># ตัวอย่างการตั้งค่า API Key ก่อนเปิด Pi</span>
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a><span class="nb">export</span><span class="w"> </span><span class="nv">OPENAI_API_KEY</span><span class="o">=</span>sk-...
+<a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a><span class="nb">export</span><span class="w"> </span><span class="nv">ANTHROPIC_API_KEY</span><span class="o">=</span>sk-ant-...
+<a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>pi
+</code></pre></div>
+<blockquote>
+<p>⚠️ <strong>ความปลอดภัย:</strong> ห้ามเปิดเผย API Key ในภาพหน้าจอ ล็อกไฟล์ หรือเอกสารสาธารณะโดยเด็ดขาด</p>
+</blockquote>
+<p>จากนั้นเลือกโมเดลที่ต้องการด้วยคำสั่ง:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>/model
+</code></pre></div></p>
+<ul>
+<li>
+<p>สามารถ เริ่มด้วย model การระบุ provider และ model
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>pi --provider openai --model gpt-4o
+</code></pre></div></p>
+</li>
+<li>
+<p>หรือ การกำหนด แบบ ย่อ
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>pi --model openai/gpt-4o
+</code></pre></div></p>
+</li>
+</ul>
+<p><img alt="" src="images/openrouter.png" />
+<a href="https://openrouter.ai/">https://openrouter.ai/</a></p>
+<h2 id="search-freemodel">Search Freemodel<a class="headerlink" href="#search-freemodel" title="Permanent link">&para;</a></h2>
+<p><img alt="" src="images/freemodel1.png" />
+<a href="https://openrouter.ai/models?q=free">https://openrouter.ai/models?q=free</a></p>
+<ul>
+<li>เลือก Nvidia
+<img alt="" src="images/freemodel2.png" /></li>
+</ul>
+<h3 id="43-pi">4.3 สั่งงาน Pi และการอ้างอิงไฟล์ (<code>@</code>)<a class="headerlink" href="#43-pi" title="Permanent link">&para;</a></h3>
+<p>ตัวอย่างคำสั่ง:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>Summarize @meeting-notes.md and save the action items to action-items.md
+</code></pre></div></p>
+<p>สัญลักษณ์ <strong><code>@</code></strong> ในคำสั่งของ AI Coding Agent (เช่น Pi, Claude Code, Cursor) ทำหน้าที่เป็น <strong>File Reference / Context Inclusion (การอ้างอิงและแนบไฟล์เข้าสู่บริบททันที)</strong> แบ่งการทำงานออกเป็น 3 ส่วนหลัก:</p>
+<ul>
+<li><strong>Auto-complete / Fuzzy File Search:</strong> เมื่อพิมพ์ <code>@</code> ตามด้วยชื่อไฟล์ ระบบจะค้นหาไฟล์ใน Working Directory ปัจจุบันขึ้นมาให้เลือกอย่างรวดเร็วโดยไม่ต้องพิมพ์ Path เต็มด้วยตัวเอง</li>
+<li><strong>Direct Context Injection (ดึงเนื้อหาแนบเข้า Prompt ทันที):</strong> ก่อนส่งคำสั่งไปยัง LLM ตัว Agent จะอ่านเนื้อหาทั้งหมดของ <code>meeting-notes.md</code> แล้วแทรกเข้าไปใน Prompt รอบแรกเลย ทำให้โมเดลเห็นข้อมูลทันทีโดย <strong>ไม่ต้องเสียรอบ (Turn) เรียกใช้ Tool <code>read</code> เอง</strong></li>
+<li><strong>แยกแยะไฟล์อินพุตกับเอาต์พุต:</strong></li>
+<li><code>@meeting-notes.md</code> = <strong>ไฟล์ต้นทางที่มีอยู่แล้ว</strong> (สั่งให้อ่านและแนบเนื้อหามาทันที)</li>
+<li><code>action-items.md</code> (ไม่มี <code>@</code>) = <strong>ชื่อไฟล์ปลายทางที่ยังไม่มีอยู่</strong> (ระบุเป็นข้อความปกติเพื่อให้ Agent ใช้ Tool <code>write</code> สร้างไฟล์ใหม่ขึ้นมาภายหลัง)</li>
+</ul>
+<p>ตัวอย่างคำสั่งเพิ่มเติม:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>Explain how this repository is structured and how to run its checks
+</code></pre></div></p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a>Compare @previous.csv with @current.csv and summarize the important changes
+</code></pre></div>
+<ul>
+<li>พิมพ์ <code>@</code> เพื่อค้นหาไฟล์</li>
+<li>กด <code>Tab</code> เพื่อ auto-complete path</li>
+<li>ลากรูปภาพหรือ paste รูปภาพลง terminal ได้</li>
+</ul>
+<h3 id="44-sessions-branching">4.4 กลับมาทำต่อ (Sessions &amp; Branching)<a class="headerlink" href="#44-sessions-branching" title="Permanent link">&para;</a></h3>
+<p><img alt="" src="images/sessions-and-branching.webp" /></p>
+<p>Pi บันทึก session อัตโนมัติไว้ที่ <code>~/.pi/agent/sessions/</code> ออกจาก Pi แล้วกลับมาทำต่อได้ด้วย:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>pi<span class="w"> </span>--continue
+<a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a><span class="c1"># หรือแบบย่อ</span>
+<a id="__codelineno-16-3" name="__codelineno-16-3" href="#__codelineno-16-3"></a>pi<span class="w"> </span>-c
+</code></pre></div>
+<p>หรือเลือก session อื่นด้วย <code>pi -r</code> หรือพิมพ์ <code>/resume</code> ขณะอยู่ใน Pi</p>
+<hr />
+<h2 id="5">5. เวิร์กโฟลว์สำหรับผู้เริ่มต้น &amp; แนวทางปฏิบัติที่ดี<a class="headerlink" href="#5" title="Permanent link">&para;</a></h2>
+<h3 id="51-6">5.1 เวิร์กโฟลว์การใช้งานบนโปรเจกต์ใหม่อย่างปลอดภัย (6 ขั้นตอน)<a class="headerlink" href="#51-6" title="Permanent link">&para;</a></h3>
+<p>หากเพิ่งเริ่มใช้ Pi อย่าเพิ่งสั่งแก้ไขโค้ดส่วนใหญ่อย่างรวดเร็ว ให้ทำตามขั้นตอนนี้เพื่อให้ควบคุมงานได้:</p>
+<ol>
+<li><strong>เปิด Pi ในโปรเจกต์:</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a><span class="nb">cd</span><span class="w"> </span>/path/to/project<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>pi
+</code></pre></div></li>
+<li><strong>ให้ Pi ทำความเข้าใจ Repository (อ่านอย่างเดียว):</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>Summarize this repository and explain the main folders, languages, and build tools.
+</code></pre></div></li>
+<li><strong>ค้นหาคำสั่งพื้นฐานของโปรเจกต์:</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>Find the commands for development, testing, linting, and building. Do not edit files.
+</code></pre></div></li>
+<li><strong>ขอแผนการแก้ไขก่อนลงมือทำจริง:</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>I want to fix the failing tests. First explain the likely cause and propose a small plan. Do not edit files yet.
+</code></pre></div></li>
+<li><strong>อนุมัติการแก้ไขขนาดเล็กที่ตรวจสอบได้ง่าย:</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>Make the smallest safe fix for the failing test and explain what you changed.
+</code></pre></div></li>
+<li><strong>รันคำสั่งตรวจสอบผลลัพธ์:</strong>
+   <div class="highlight"><pre><span></span><code><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>Run the relevant test command for the files you changed and summarize the result.
+</code></pre></div></li>
+</ol>
+<h3 id="52-best-practices">5.2 แนวทางปฏิบัติที่ดีที่สุด (Best Practices)<a class="headerlink" href="#52-best-practices" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>เริ่มต้นด้วยคำสั่งแบบ Read-Only:</strong> ให้ Pi อธิบายโครงสร้างและตรวจสอบความเสี่ยงก่อนสั่งแก้ไขไฟล์เสมอ</li>
+<li><strong>ใช้ Git Commit ทำ Checkpoint ก่อนเริ่มงาน:</strong>
+  <div class="highlight"><pre><span></span><code><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>git<span class="w"> </span>status
+<a id="__codelineno-23-2" name="__codelineno-23-2" href="#__codelineno-23-2"></a>git<span class="w"> </span>add<span class="w"> </span>.
+<a id="__codelineno-23-3" name="__codelineno-23-3" href="#__codelineno-23-3"></a>git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Checkpoint before using Pi"</span>
+</code></pre></div></li>
+<li><strong>แบ่งงานให้มีขนาดเล็ก:</strong> หลีกเลี่ยงคำสั่งกว้าง ๆ อย่าง <em>"Refactor the whole app"</em> ให้ระบุเจาะจงเป็นส่วน ๆ แทน</li>
+<li><strong>เพิ่มคำสั่งเฉพาะโปรเจกต์ใน <code>AGENTS.md</code>:</strong> ระบุคำสั่ง test, lint, กฎการจัดรูปแบบโค้ด โฟลเดอร์ที่ห้ามยุ่ง และข้อควรระวังในการ deploy</li>
+<li><strong>ให้ Pi อธิบายความเสี่ยงก่อนแก้ไฟล์สำคัญ:</strong> เช่น ระบบ Authentication, Database Migrations, Payment Flows หรือ Production Config</li>
+</ul>
+<hr />
+<h2 id="create-agentsmd">create AGENTS.md<a class="headerlink" href="#create-agentsmd" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a># Project Instructions
+<a id="__codelineno-24-2" name="__codelineno-24-2" href="#__codelineno-24-2"></a>
+<a id="__codelineno-24-3" name="__codelineno-24-3" href="#__codelineno-24-3"></a>- Run `npm run check` after code changes.
+<a id="__codelineno-24-4" name="__codelineno-24-4" href="#__codelineno-24-4"></a>- Do not run production migrations locally.
+<a id="__codelineno-24-5" name="__codelineno-24-5" href="#__codelineno-24-5"></a>- Keep changes small and reviewable.
+<a id="__codelineno-24-6" name="__codelineno-24-6" href="#__codelineno-24-6"></a>- Explain risky changes before editing files.
+</code></pre></div>
+<h3 id="pi-loads-context-files-at-startup-from">Pi loads context files at startup from:<a class="headerlink" href="#pi-loads-context-files-at-startup-from" title="Permanent link">&para;</a></h3>
+<ul>
+<li>~/.pi/agent/AGENTS.md for global instructions</li>
+<li>AGENTS.md or CLAUDE.md in parent directories</li>
+<li>AGENTS.md or CLAUDE.md in the current directory</li>
+</ul>
+<p>หลังจาก เพิ่ม AGENTS.md  ให้ reload</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>/reload
+</code></pre></div>
+<p><img alt="" src="images/add-project-instructions.webp" /></p>
+<h2 id="6-command-line-cli">6. คำสั่งบน Command Line (CLI)<a class="headerlink" href="#6-command-line-cli" title="Permanent link">&para;</a></h2>
+<h3 id="61">6.1 รูปแบบการเรียกใช้<a class="headerlink" href="#61" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>pi<span class="w"> </span><span class="o">[</span>options<span class="o">]</span><span class="w"> </span><span class="o">[</span>--<span class="o">]</span><span class="w"> </span><span class="o">[</span>@files...<span class="o">]</span><span class="w"> </span><span class="o">[</span>messages...<span class="o">]</span>
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>pi<span class="w"> </span>install<span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-2" name="__codelineno-27-2" href="#__codelineno-27-2"></a>pi<span class="w"> </span>remove<span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-3" name="__codelineno-27-3" href="#__codelineno-27-3"></a>pi<span class="w"> </span>uninstall<span class="w"> </span>&lt;source&gt;<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-4" name="__codelineno-27-4" href="#__codelineno-27-4"></a>pi<span class="w"> </span>update<span class="w"> </span><span class="o">[</span>target<span class="o">]</span><span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-5" name="__codelineno-27-5" href="#__codelineno-27-5"></a>pi<span class="w"> </span>list
+<a id="__codelineno-27-6" name="__codelineno-27-6" href="#__codelineno-27-6"></a>pi<span class="w"> </span>config<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-7" name="__codelineno-27-7" href="#__codelineno-27-7"></a>pi<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>&lt;provider&gt;<span class="w"> </span><span class="o">[</span>--api-key<span class="o">]</span><span class="w"> </span><span class="o">[</span>--no-browser<span class="o">]</span>
+<a id="__codelineno-27-8" name="__codelineno-27-8" href="#__codelineno-27-8"></a>pi<span class="w"> </span>auth<span class="w"> </span><span class="nb">logout</span><span class="w"> </span>&lt;provider&gt;
+<a id="__codelineno-27-9" name="__codelineno-27-9" href="#__codelineno-27-9"></a>pi<span class="w"> </span>auth<span class="w"> </span>&lt;check<span class="p">|</span>print-api-key<span class="p">|</span>print-bearer-token&gt;<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+<a id="__codelineno-27-10" name="__codelineno-27-10" href="#__codelineno-27-10"></a>pi<span class="w"> </span>mcp<span class="w"> </span>&lt;add<span class="p">|</span>remove<span class="p">|</span>list<span class="p">|</span>login<span class="p">|</span>logout&gt;<span class="w"> </span><span class="o">[</span>options<span class="o">]</span>
+</code></pre></div>
+<h3 id="62">6.2 โหมดการทำงาน<a class="headerlink" href="#62" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pi</code></td>
+<td>เปิด interactive TUI</td>
+</tr>
+<tr>
+<td><code>pi --print "คำสั่ง"</code></td>
+<td>รันครั้งเดียว แสดงผลทาง stdout แล้วออก</td>
+</tr>
+<tr>
+<td><code>git diff \| pi --print "Review this change"</code></td>
+<td>ส่งข้อมูลผ่าน pipe</td>
+</tr>
+<tr>
+<td><code>pi --mode json "คำสั่ง"</code></td>
+<td>รันครั้งเดียว ส่งออกเป็น JSONL</td>
+</tr>
+<tr>
+<td><code>pi --mode rpc</code></td>
+<td>โหมด RPC อ่านคำสั่งจาก stdin</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><code>--print</code> และ <code>--mode json/rpc</code> จะไม่เปิด TUI</p>
+</blockquote>
+<h3 id="63">6.3 ตัวเลือกด้านโมเดล<a class="headerlink" href="#63" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ตัวเลือก</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--provider &lt;name&gt;</code></td>
+<td>จำกัดการค้นหาโมเดลเฉพาะ provider</td>
+</tr>
+<tr>
+<td><code>--model &lt;pattern&gt;</code></td>
+<td>เลือกโมเดลตาม ID หรือชื่อ (เช่น <code>openai/gpt-4o</code> หรือ <code>sonnet:high</code>)</td>
+</tr>
+<tr>
+<td><code>--api-key &lt;key&gt;</code></td>
+<td>ใช้ API key ชั่วคราว</td>
+</tr>
+<tr>
+<td><code>--thinking &lt;level&gt;</code></td>
+<td>ตั้งระดับ reasoning</td>
+</tr>
+<tr>
+<td><code>--models &lt;patterns&gt;</code></td>
+<td>กำหนดขอบเขตโมเดลสำหรับ cycling</td>
+</tr>
+<tr>
+<td><code>--list-models [search]</code></td>
+<td>แสดงรายการโมเดลที่ใช้ได้</td>
+</tr>
+</tbody>
+</table>
+<p>ระดับ thinking: <code>off</code>, <code>minimal</code>, <code>low</code>, <code>medium</code>, <code>high</code>, <code>xhigh</code>, <code>max</code>
+<em>(คำแนะนำ: ใช้ระดับต่ำสำหรับคำถามทั่วไป และใช้ระดับสูงสำหรับการดีบัก รีแฟกเตอร์ หรือการวิเคราะห์ที่ซับซ้อน)</em></p>
+<h3 id="64-session">6.4 ตัวเลือกด้าน Session<a class="headerlink" href="#64-session" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ตัวเลือก</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-c</code>, <code>--continue</code></td>
+<td>ทำต่อ session ล่าสุดในโฟลเดอร์นี้</td>
+</tr>
+<tr>
+<td><code>-r</code>, <code>--resume</code></td>
+<td>เปิดตัวเลือก session ที่บันทึกไว้</td>
+</tr>
+<tr>
+<td><code>--session &lt;path\|id&gt;</code></td>
+<td>เปิด session ตาม path หรือ ID</td>
+</tr>
+<tr>
+<td><code>--session-id &lt;id&gt;</code></td>
+<td>เปิด/สร้าง session ด้วย ID ที่กำหนด</td>
+</tr>
+<tr>
+<td><code>--fork &lt;path\|id&gt;</code></td>
+<td>แตก session ใหม่จาก session ที่มีอยู่</td>
+</tr>
+<tr>
+<td><code>--session-dir &lt;dir&gt;</code></td>
+<td>กำหนดโฟลเดอร์เก็บ session</td>
+</tr>
+<tr>
+<td><code>--no-session</code></td>
+<td>ใช้ session ใน memory ไม่บันทึกลงดิสก์</td>
+</tr>
+<tr>
+<td><code>-n</code>, <code>--name &lt;name&gt;</code></td>
+<td>ตั้งชื่อ session</td>
+</tr>
+</tbody>
+</table>
+<h3 id="65-tools">6.5 ตัวเลือกด้าน Tools<a class="headerlink" href="#65-tools" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ตัวเลือก</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-t</code>, <code>--tools &lt;list&gt;</code></td>
+<td>กำหนด tools ที่เปิดใช้</td>
+</tr>
+<tr>
+<td><code>-xt</code>, <code>--exclude-tools &lt;list&gt;</code></td>
+<td>ปิด tools ที่ระบุ</td>
+</tr>
+<tr>
+<td><code>-nbt</code>, <code>--no-builtin-tools</code></td>
+<td>ปิด built-in tools</td>
+</tr>
+<tr>
+<td><code>-nt</code>, <code>--no-tools</code></td>
+<td>ปิดทุก tool</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Tools ที่มีในตัว (built-in):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>หน้าที่</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>read</code></td>
+<td>อ่านไฟล์ข้อความและรูปภาพ</td>
+</tr>
+<tr>
+<td><code>bash</code></td>
+<td>รันคำสั่ง shell</td>
+</tr>
+<tr>
+<td><code>powershell</code></td>
+<td>รันคำสั่ง PowerShell บน Windows</td>
+</tr>
+<tr>
+<td><code>edit</code></td>
+<td>แก้ไขข้อความในไฟล์ (Patch)</td>
+</tr>
+<tr>
+<td><code>write</code></td>
+<td>สร้างหรือเขียนทับไฟล์</td>
+</tr>
+<tr>
+<td><code>grep</code></td>
+<td>ค้นหาข้อความในไฟล์</td>
+</tr>
+<tr>
+<td><code>find</code></td>
+<td>ค้นหา path ด้วย glob</td>
+</tr>
+<tr>
+<td><code>ls</code></td>
+<td>แสดงรายการไฟล์ใน directory</td>
+</tr>
+</tbody>
+</table>
+<p><strong>ตัวอย่าง:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="c1"># เปิดเฉพาะ read, bash, edit</span>
+<a id="__codelineno-28-2" name="__codelineno-28-2" href="#__codelineno-28-2"></a>pi<span class="w"> </span>--tools<span class="w"> </span>read,bash,edit
+<a id="__codelineno-28-3" name="__codelineno-28-3" href="#__codelineno-28-3"></a>
+<a id="__codelineno-28-4" name="__codelineno-28-4" href="#__codelineno-28-4"></a><span class="c1"># เพิ่ม codemode เข้าไปในชุด default</span>
+<a id="__codelineno-28-5" name="__codelineno-28-5" href="#__codelineno-28-5"></a>pi<span class="w"> </span>--tools<span class="w"> </span>+codemode
+</code></pre></div></p>
+<h3 id="66">6.6 ตัวเลือกทรัพยากรเสริม<a class="headerlink" href="#66" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ตัวเลือก</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-e</code>, <code>--extension &lt;path&gt;</code></td>
+<td>โหลด extension</td>
+</tr>
+<tr>
+<td><code>-ne</code>, <code>--no-extensions</code></td>
+<td>ปิด extensions ที่ค้นพบ</td>
+</tr>
+<tr>
+<td><code>--no-mcp</code></td>
+<td>ปิด built-in MCP support</td>
+</tr>
+<tr>
+<td><code>--skill &lt;path&gt;</code></td>
+<td>โหลด skill</td>
+</tr>
+<tr>
+<td><code>-ns</code>, <code>--no-skills</code></td>
+<td>ปิด skills</td>
+</tr>
+<tr>
+<td><code>--prompt-template &lt;path&gt;</code></td>
+<td>โหลด prompt template</td>
+</tr>
+<tr>
+<td><code>-np</code>, <code>--no-prompt-templates</code></td>
+<td>ปิด prompt templates</td>
+</tr>
+<tr>
+<td><code>--theme &lt;path&gt;</code></td>
+<td>โหลด theme</td>
+</tr>
+<tr>
+<td><code>--use-theme &lt;name&gt;</code></td>
+<td>เลือก theme เริ่มต้น</td>
+</tr>
+<tr>
+<td><code>-nc</code>, <code>--no-context-files</code></td>
+<td>ปิดการโหลด AGENTS.md / CLAUDE.md</td>
+</tr>
+</tbody>
+</table>
+<h3 id="67-package">6.7 คำสั่งจัดการ Package<a class="headerlink" href="#67-package" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>งาน</th>
+<th>คำสั่ง</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ติดตั้ง package</td>
+<td><code>pi install &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>ถอนการติดตั้ง</td>
+<td><code>pi remove &lt;source&gt;</code> หรือ <code>pi uninstall &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>แสดงรายการ package</td>
+<td><code>pi list</code></td>
+</tr>
+<tr>
+<td>ตั้งค่า package</td>
+<td><code>pi config</code></td>
+</tr>
+<tr>
+<td>อัปเดต Pi</td>
+<td><code>pi update</code></td>
+</tr>
+<tr>
+<td>อัปเดตทุก package</td>
+<td><code>pi update --extensions</code></td>
+</tr>
+<tr>
+<td>อัปเดต package เดียว</td>
+<td><code>pi update &lt;source&gt;</code></td>
+</tr>
+<tr>
+<td>รีเฟรช model catalog</td>
+<td><code>pi update --models</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>เพิ่ม <code>-l</code> หรือ <code>--local</code> เพื่อใช้ project settings แทน global</p>
+</blockquote>
+<h3 id="68">6.8 คำสั่งจัดการข้อมูลรับรอง<a class="headerlink" href="#68" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a><span class="c1"># เข้าสู่ระบบ provider</span>
+<a id="__codelineno-29-2" name="__codelineno-29-2" href="#__codelineno-29-2"></a>pi<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>&lt;provider&gt;
+<a id="__codelineno-29-3" name="__codelineno-29-3" href="#__codelineno-29-3"></a>
+<a id="__codelineno-29-4" name="__codelineno-29-4" href="#__codelineno-29-4"></a><span class="c1"># ใช้ API key แทน sign-in</span>
+<a id="__codelineno-29-5" name="__codelineno-29-5" href="#__codelineno-29-5"></a>pi<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>&lt;provider&gt;<span class="w"> </span>--api-key
+<a id="__codelineno-29-6" name="__codelineno-29-6" href="#__codelineno-29-6"></a>
+<a id="__codelineno-29-7" name="__codelineno-29-7" href="#__codelineno-29-7"></a><span class="c1"># ไม่เปิด browser</span>
+<a id="__codelineno-29-8" name="__codelineno-29-8" href="#__codelineno-29-8"></a>pi<span class="w"> </span>auth<span class="w"> </span>login<span class="w"> </span>&lt;provider&gt;<span class="w"> </span>--no-browser
+<a id="__codelineno-29-9" name="__codelineno-29-9" href="#__codelineno-29-9"></a>
+<a id="__codelineno-29-10" name="__codelineno-29-10" href="#__codelineno-29-10"></a><span class="c1"># ออกจากระบบ provider</span>
+<a id="__codelineno-29-11" name="__codelineno-29-11" href="#__codelineno-29-11"></a>pi<span class="w"> </span>auth<span class="w"> </span><span class="nb">logout</span><span class="w"> </span>&lt;provider&gt;
+<a id="__codelineno-29-12" name="__codelineno-29-12" href="#__codelineno-29-12"></a>
+<a id="__codelineno-29-13" name="__codelineno-29-13" href="#__codelineno-29-13"></a><span class="c1"># ตรวจสอบสถานะการเข้าสู่ระบบ</span>
+<a id="__codelineno-29-14" name="__codelineno-29-14" href="#__codelineno-29-14"></a>pi<span class="w"> </span>auth<span class="w"> </span>check<span class="w"> </span>--provider<span class="w"> </span>&lt;provider&gt;
+</code></pre></div>
+<h3 id="69-mcp">6.9 คำสั่ง MCP<a class="headerlink" href="#69-mcp" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>pi mcp add &lt;server&gt; -- &lt;command&gt; [args...]</code></td>
+<td>เพิ่ม MCP stdio server</td>
+</tr>
+<tr>
+<td><code>pi mcp add &lt;server&gt; --url &lt;url&gt;</code></td>
+<td>เพิ่ม MCP HTTP server</td>
+</tr>
+<tr>
+<td><code>pi mcp remove &lt;server&gt;</code></td>
+<td>ลบ MCP server</td>
+</tr>
+<tr>
+<td><code>pi mcp list [--json]</code></td>
+<td>แสดงสถานะ MCP servers</td>
+</tr>
+<tr>
+<td><code>pi mcp login &lt;server&gt;</code></td>
+<td>Sign in กับ OAuth MCP server</td>
+</tr>
+<tr>
+<td><code>pi mcp logout &lt;server&gt;</code></td>
+<td>ลบ OAuth credentials</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="7-interactive-tui">7. การใช้งาน Interactive (TUI)<a class="headerlink" href="#7-interactive-tui" title="Permanent link">&para;</a></h2>
+<h3 id="71">7.1 องค์ประกอบหน้าจอ<a class="headerlink" href="#71" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Transcript:</strong> แสดงบทสนทนา การเรียก tool ผลลัพธ์ และ error</li>
+<li><strong>Editor:</strong> พื้นที่พิมพ์คำสั่งและ prompt</li>
+<li><strong>Footer:</strong> แสดงโฟลเดอร์ปัจจุบัน session โมเดล การใช้ context และค่าใช้จ่าย</li>
+</ul>
+<h3 id="72">7.2 การพิมพ์และส่งข้อความ<a class="headerlink" href="#72" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>การกระทำ</th>
+<th>ผลลัพธ์</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Enter</code></td>
+<td>ส่งข้อความ</td>
+</tr>
+<tr>
+<td><code>Shift+Enter</code></td>
+<td>ขึ้นบรรทัดใหม่</td>
+</tr>
+<tr>
+<td><code>Ctrl+G</code></td>
+<td>เปิด external editor</td>
+</tr>
+<tr>
+<td><code>@</code></td>
+<td>ค้นหาไฟล์</td>
+</tr>
+<tr>
+<td><code>Tab</code></td>
+<td>auto-complete path</td>
+</tr>
+</tbody>
+</table>
+<h3 id="73-pi">7.3 ส่งข้อความขณะ Pi กำลังทำงาน<a class="headerlink" href="#73-pi" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>สิ่งที่ต้องการ</th>
+<th>วิธี</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>แก้ไขงานปัจจุบัน</td>
+<td>พิมพ์แล้วกด <code>Enter</code></td>
+</tr>
+<tr>
+<td>เพิ่มงานหลังจากงานปัจจุบัน</td>
+<td>พิมพ์แล้วกด <code>Alt+Enter</code></td>
+</tr>
+<tr>
+<td>ดึงข้อความในคิวกลับมา</td>
+<td><code>Alt+Up</code></td>
+</tr>
+<tr>
+<td>หยุดงานปัจจุบัน</td>
+<td><code>Escape</code></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>บน Windows/WSL อาจใช้ <code>Ctrl+Q</code> แทน <code>Alt+Enter</code> และ <code>Alt+Q</code> แทน <code>Alt+Up</code></p>
+</blockquote>
+<h3 id="74-pi"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 10h-2V8h2m0 5h-2v-2h2m-3-1h-2V8h2m0 5h-2v-2h2m0 6H8v-2h8m-9-5H5V8h2m0 5H5v-2h2m1 0h2v2H8m0-5h2v2H8m3 1h2v2h-2m0-5h2v2h-2m9-5H4c-1.11 0-2 .89-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2"/></svg></span> 7.4 รันคำสั่งเทอร์มินัลภายใน Pi<a class="headerlink" href="#74-pi" title="Permanent link">&para;</a></h3>
+<p>รันคำสั่ง Shell และส่ง output ให้โมเดล:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>!git status
+</code></pre></div></p>
+<p>รันคำสั่ง Shell โดยไม่ส่ง output เข้าบริบทของโมเดล (ลดข้อมูลรบกวน):
+<div class="highlight"><pre><span></span><code><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>!!git status
+</code></pre></div></p>
+<h3 id="75">7.5 คัดลอก/ส่งออก/แชร์<a class="headerlink" href="#75" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/copy</code> หรือ <code>Ctrl+X</code></td>
+<td>คัดลอกข้อความตอบกลับล่าสุด</td>
+</tr>
+<tr>
+<td><code>/export [path]</code></td>
+<td>ส่งออก session เป็น HTML หรือ JSONL</td>
+</tr>
+<tr>
+<td><code>/share</code></td>
+<td>อัปโหลด session แล้วรับลิงก์</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="8-slash-commands">8. Slash Commands<a class="headerlink" href="#8-slash-commands" title="Permanent link">&para;</a></h2>
+<p>พิมพ์ <code>/</code> ใน editor เพื่อค้นหาคำสั่ง</p>
+<h3 id="81">8.1 โมเดลและการตั้งค่า<a class="headerlink" href="#81" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/settings</code></td>
+<td>เปิดหน้าต่างการตั้งค่าแบบโต้ตอบ</td>
+</tr>
+<tr>
+<td><code>/model [provider/model]</code></td>
+<td>เลือกโมเดล</td>
+</tr>
+<tr>
+<td><code>/thinking [level]</code></td>
+<td>ตั้งระดับ thinking</td>
+</tr>
+<tr>
+<td><code>/scoped-models</code></td>
+<td>ตั้งค่าโมเดลสำหรับ cycling</td>
+</tr>
+<tr>
+<td><code>/login [provider]</code></td>
+<td>เพิ่มการยืนยันตัวตน</td>
+</tr>
+<tr>
+<td><code>/logout</code></td>
+<td>ลบการยืนยันตัวตน</td>
+</tr>
+<tr>
+<td><code>/llama</code></td>
+<td>จัดการโมเดล llama.cpp</td>
+</tr>
+</tbody>
+</table>
+<h3 id="82-session-context-compaction">8.2 Session และ Context (Compaction)<a class="headerlink" href="#82-session-context-compaction" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/new</code></td>
+<td>เริ่ม session ใหม่</td>
+</tr>
+<tr>
+<td><code>/resume</code></td>
+<td>เปิด session ที่บันทึกไว้</td>
+</tr>
+<tr>
+<td><code>/name [name]</code></td>
+<td>ตั้ง/แสดงชื่อ session</td>
+</tr>
+<tr>
+<td><code>/session</code></td>
+<td>แสดงข้อมูล session</td>
+</tr>
+<tr>
+<td><code>/tree</code></td>
+<td>นำทาง session tree</td>
+</tr>
+<tr>
+<td><code>/fork</code></td>
+<td>สร้าง session ใหม่จากข้อความเก่า</td>
+</tr>
+<tr>
+<td><code>/clone</code></td>
+<td>ทำสำเนา session ปัจจุบัน</td>
+</tr>
+<tr>
+<td><code>/compact [instructions]</code></td>
+<td>บีบอัดประวัติการสนทนาเก่าเพื่อประหยัด context window (เช่น <code>/compact Focus on changed files and next steps.</code>)</td>
+</tr>
+<tr>
+<td><code>/import &lt;path&gt;</code></td>
+<td>นำเข้า session JSONL</td>
+</tr>
+</tbody>
+</table>
+<h3 id="83">8.3 ส่งออกและแชร์<a class="headerlink" href="#83" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/copy</code></td>
+<td>คัดลอกข้อความล่าสุด</td>
+</tr>
+<tr>
+<td><code>/export [path]</code></td>
+<td>ส่งออก session</td>
+</tr>
+<tr>
+<td><code>/share</code></td>
+<td>แชร์ session</td>
+</tr>
+<tr>
+<td><code>/bug [description]</code></td>
+<td>เตรียมรายงานบั๊ก</td>
+</tr>
+</tbody>
+</table>
+<h3 id="84-runtime">8.4 Runtime และโปรเจกต์<a class="headerlink" href="#84-runtime" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>คำสั่ง</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/trust</code></td>
+<td>บันทึกการตัดสินใจ trust โปรเจกต์</td>
+</tr>
+<tr>
+<td><code>/mcp</code></td>
+<td>จัดการ MCP servers</td>
+</tr>
+<tr>
+<td><code>/reload</code></td>
+<td>โหลด keybindings, extensions, skills และ <code>AGENTS.md</code> ใหม่</td>
+</tr>
+<tr>
+<td><code>/hotkeys</code></td>
+<td>แสดง keyboard shortcuts</td>
+</tr>
+<tr>
+<td><code>/changelog</code></td>
+<td>แสดง changelog</td>
+</tr>
+<tr>
+<td><code>/quit</code></td>
+<td>ออกจาก Pi</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="9-keybindings">9. Keybindings (แป้นพิมพ์ลัด)<a class="headerlink" href="#9-keybindings" title="Permanent link">&para;</a></h2>
+<p>กด <code>/hotkeys</code> เพื่อดู shortcuts ที่ใช้ได้</p>
+<h3 id="91">9.1 การเคลื่อนที่เคอร์เซอร์<a class="headerlink" href="#91" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>↑ / ↓</code></td>
+<td>เลื่อนเคอร์เซอร์ขึ้น/ลง</td>
+</tr>
+<tr>
+<td><code>← / →</code> หรือ <code>Ctrl+B / Ctrl+F</code></td>
+<td>เลื่อนซ้าย/ขวา</td>
+</tr>
+<tr>
+<td><code>Alt+← / Alt+→</code></td>
+<td>เลื่อนทีละคำ</td>
+</tr>
+<tr>
+<td><code>Home / Ctrl+A</code></td>
+<td>ไปต้นบรรทัด</td>
+</tr>
+<tr>
+<td><code>End / Ctrl+E</code></td>
+<td>ไปท้ายบรรทัด</td>
+</tr>
+<tr>
+<td><code>PageUp / PageDown</code></td>
+<td>เลื่อนขึ้น/ลงทีละหน้า</td>
+</tr>
+</tbody>
+</table>
+<h3 id="92">9.2 การแก้ไขข้อความ<a class="headerlink" href="#92" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Backspace</code></td>
+<td>ลบตัวอักษรก่อนหน้า</td>
+</tr>
+<tr>
+<td><code>Delete / Ctrl+D</code></td>
+<td>ลบตัวอักษรถัดไป</td>
+</tr>
+<tr>
+<td><code>Ctrl+W / Alt+Backspace</code></td>
+<td>ลบทีละคำย้อนหลัง</td>
+</tr>
+<tr>
+<td><code>Ctrl+U</code></td>
+<td>ลบจากตำแหน่งเคอร์เซอร์ถึงต้นบรรทัด</td>
+</tr>
+<tr>
+<td><code>Ctrl+K</code></td>
+<td>ลบจากตำแหน่งเคอร์เซอร์ถึงท้ายบรรทัด</td>
+</tr>
+<tr>
+<td><code>Ctrl+Y</code></td>
+<td>วางข้อความที่ลบล่าสุด</td>
+</tr>
+<tr>
+<td><code>Ctrl+Z</code> (Windows: <code>Ctrl+-</code>)</td>
+<td>Undo</td>
+</tr>
+</tbody>
+</table>
+<h3 id="93">9.3 การส่งข้อความและเลือก<a class="headerlink" href="#93" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Enter</code></td>
+<td>ส่งข้อความ</td>
+</tr>
+<tr>
+<td><code>Shift+Enter / Ctrl+J</code></td>
+<td>ขึ้นบรรทัดใหม่</td>
+</tr>
+<tr>
+<td><code>Tab</code></td>
+<td>Tab / autocomplete</td>
+</tr>
+<tr>
+<td><code>Escape / Ctrl+C</code></td>
+<td>ยกเลิก</td>
+</tr>
+</tbody>
+</table>
+<h3 id="94">9.4 การควบคุมแอป<a class="headerlink" href="#94" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Escape</code></td>
+<td>ยกเลิก/หยุดงาน</td>
+</tr>
+<tr>
+<td><code>Ctrl+C</code></td>
+<td>ล้าง editor (ครั้งแรก) / ออก (ครั้งที่สอง)</td>
+</tr>
+<tr>
+<td><code>Ctrl+D</code></td>
+<td>ออก (เมื่อ editor ว่าง)</td>
+</tr>
+<tr>
+<td><code>Ctrl+G</code></td>
+<td>เปิด external editor</td>
+</tr>
+<tr>
+<td><code>Ctrl+V</code> (Windows: <code>Alt+V / Ctrl+V</code>)</td>
+<td>วาง clipboard</td>
+</tr>
+</tbody>
+</table>
+<h3 id="95-thinking">9.5 โมเดลและ Thinking<a class="headerlink" href="#95-thinking" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl+L</code></td>
+<td>เปิด model selector</td>
+</tr>
+<tr>
+<td><code>Ctrl+P</code></td>
+<td>cycle ไปโมเดลถัดไป</td>
+</tr>
+<tr>
+<td><code>Shift+Ctrl+P</code> (Windows: <code>Alt+P</code>)</td>
+<td>cycle ไปโมเดลก่อนหน้า</td>
+</tr>
+<tr>
+<td><code>Shift+Tab</code></td>
+<td>cycle ระดับ thinking</td>
+</tr>
+<tr>
+<td><code>Ctrl+T</code></td>
+<td>ซ่อน/แสดง thinking blocks</td>
+</tr>
+</tbody>
+</table>
+<h3 id="96-sessions"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"/></svg></span> 9.6 Sessions<a class="headerlink" href="#96-sessions" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl+P</code></td>
+<td>สลับการแสดง path</td>
+</tr>
+<tr>
+<td><code>Ctrl+S</code></td>
+<td>สลับ sort mode</td>
+</tr>
+<tr>
+<td><code>Ctrl+N</code></td>
+<td>toggle named-only filter</td>
+</tr>
+<tr>
+<td><code>Ctrl+R</code></td>
+<td>เปลี่ยนชื่อ session</td>
+</tr>
+<tr>
+<td><code>Ctrl+D</code></td>
+<td>ลบ session</td>
+</tr>
+</tbody>
+</table>
+<h3 id="97">9.7 การแสดงผล<a class="headerlink" href="#97" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ปุ่ม</th>
+<th>การทำงาน</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Ctrl+O</code></td>
+<td>ย่อ/ขยาย tool output</td>
+</tr>
+<tr>
+<td><code>Ctrl+X</code></td>
+<td>คัดลอกข้อความ</td>
+</tr>
+<tr>
+<td><code>Alt+Enter</code> (Windows: <code>Ctrl+Q</code>)</td>
+<td>queue follow-up</td>
+</tr>
+<tr>
+<td><code>Alt+Up</code> (Windows: <code>Alt+Q</code>)</td>
+<td>ดึง queued messages กลับ editor</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="10-configuration">10. การตั้งค่า (Configuration)<a class="headerlink" href="#10-configuration" title="Permanent link">&para;</a></h2>
+<h3 id="101-agent-directory-global">10.1 Agent Directory (Global)<a class="headerlink" href="#101-agent-directory-global" title="Permanent link">&para;</a></h3>
+<p>ค่าเริ่มต้น: <code>~/.pi/agent</code> (ตั้งค่าตำแหน่งใหม่ด้วย <code>export PI_CODING_AGENT_DIR=/path/to/agent</code>)</p>
+<table>
+<thead>
+<tr>
+<th>ไฟล์/โฟลเดอร์</th>
+<th>หน้าที่</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>settings.json</code></td>
+<td>การตั้งค่าทั่วไป</td>
+</tr>
+<tr>
+<td><code>keybindings.json</code></td>
+<td>กำหนด keyboard shortcuts</td>
+</tr>
+<tr>
+<td><code>mcp.json</code></td>
+<td>MCP servers ระดับ global</td>
+</tr>
+<tr>
+<td><code>models.json</code></td>
+<td>endpoint/model ที่กำหนดเอง</td>
+</tr>
+<tr>
+<td><code>auth.json</code></td>
+<td>credentials ที่บันทึกไว้</td>
+</tr>
+<tr>
+<td><code>AGENTS.md</code> / <code>CLAUDE.md</code></td>
+<td>คำสั่งที่นำไปใช้กับทุกโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>SYSTEM.md</code></td>
+<td>แทนที่ system prompt เริ่มต้น</td>
+</tr>
+<tr>
+<td><code>APPEND_SYSTEM.md</code></td>
+<td>เพิ่มคำสั่งใน system prompt</td>
+</tr>
+<tr>
+<td><code>extensions/</code></td>
+<td>extensions ของผู้ใช้</td>
+</tr>
+<tr>
+<td><code>skills/</code></td>
+<td>skills ของผู้ใช้</td>
+</tr>
+<tr>
+<td><code>prompts/</code></td>
+<td>prompt templates</td>
+</tr>
+<tr>
+<td><code>themes/</code></td>
+<td>theme files</td>
+</tr>
+</tbody>
+</table>
+<h3 id="102-project-pi-directory-local">10.2 Project <code>.pi</code> Directory (Local)<a class="headerlink" href="#102-project-pi-directory-local" title="Permanent link">&para;</a></h3>
+<p>วางใน root ของโปรเจกต์ (จะเขียนทับค่าใน Global):</p>
+<table>
+<thead>
+<tr>
+<th>ไฟล์/โฟลเดอร์</th>
+<th>หน้าที่</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.pi/settings.json</code></td>
+<td>การตั้งค่าระดับโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/mcp.json</code></td>
+<td>MCP servers ระดับโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/SYSTEM.md</code></td>
+<td>system prompt เฉพาะโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/APPEND_SYSTEM.md</code></td>
+<td>เพิ่มคำสั่งเฉพาะโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/extensions/</code></td>
+<td>extensions ระดับโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/skills/</code></td>
+<td>skills ระดับโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/prompts/</code></td>
+<td>prompt templates ระดับโปรเจกต์</td>
+</tr>
+<tr>
+<td><code>.pi/themes/</code></td>
+<td>themes ระดับโปรเจกต์</td>
+</tr>
+</tbody>
+</table>
+<h3 id="103-context-files-agentsmd">10.3 Context Files (<code>AGENTS.md</code>)<a class="headerlink" href="#103-context-files-agentsmd" title="Permanent link">&para;</a></h3>
+<p>ตัวอย่างไฟล์ <code>AGENTS.md</code> ใน root ของโปรเจกต์:
+<div class="highlight"><pre><span></span><code><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a><span class="gh"># Project Instructions</span>
+<a id="__codelineno-32-2" name="__codelineno-32-2" href="#__codelineno-32-2"></a><span class="k">-</span><span class="w"> </span>Run <span class="sb">`npm run check`</span> after code changes.
+<a id="__codelineno-32-3" name="__codelineno-32-3" href="#__codelineno-32-3"></a><span class="k">-</span><span class="w"> </span>Do not run production migrations locally.
+<a id="__codelineno-32-4" name="__codelineno-32-4" href="#__codelineno-32-4"></a><span class="k">-</span><span class="w"> </span>Keep changes small and reviewable.
+<a id="__codelineno-32-5" name="__codelineno-32-5" href="#__codelineno-32-5"></a><span class="k">-</span><span class="w"> </span>Explain risky changes before editing files.
+</code></pre></div></p>
+<p>Pi จะค้นหา <code>AGENTS.md</code> หรือ <code>CLAUDE.md</code> จาก agent directory, working directory และ parent directories (หากมี <code>AGENTS.override.md</code> จะใช้แทนที่ใน directory เดียวกัน) หลังแก้ไขให้รัน <code>/reload</code></p>
+<hr />
+<h2 id="11-provider"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"/></svg></span> 11. การเลือกโมเดลและ Provider<a class="headerlink" href="#11-provider" title="Permanent link">&para;</a></h2>
+<h3 id="111">11.1 วิธียืนยันตัวตน<a class="headerlink" href="#111" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>สิ่งที่มี</th>
+<th>วิธีใช้</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Subscription ที่รองรับ</td>
+<td><code>/login</code> แล้ว sign in</td>
+</tr>
+<tr>
+<td>API key</td>
+<td><code>/login</code> หรือตั้ง environment variable</td>
+</tr>
+<tr>
+<td>โมเดล GGUF ในเครื่อง</td>
+<td>เชื่อมต่อ llama.cpp router</td>
+</tr>
+<tr>
+<td>Endpoint ที่เข้ากันได้</td>
+<td>ตั้งค่าใน <code>models.json</code></td>
+</tr>
+<tr>
+<td>Provider ที่ไม่รองรับ</td>
+<td>สร้าง provider extension</td>
+</tr>
+</tbody>
+</table>
+<h3 id="112-modelsjson-ollama"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z"/></svg></span> 11.2 ตัวอย่างการตั้งค่า <code>models.json</code> สำหรับ Ollama<a class="headerlink" href="#112-modelsjson-ollama" title="Permanent link">&para;</a></h3>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="p">{</span>
+<a id="__codelineno-33-2" name="__codelineno-33-2" href="#__codelineno-33-2"></a><span class="w">  </span><span class="nt">"$schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"[https://pi.dev/schemas/models.schema.json](https://pi.dev/schemas/models.schema.json)"</span><span class="p">,</span>
+<a id="__codelineno-33-3" name="__codelineno-33-3" href="#__codelineno-33-3"></a><span class="w">  </span><span class="nt">"providers"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-33-4" name="__codelineno-33-4" href="#__codelineno-33-4"></a><span class="w">    </span><span class="nt">"ollama"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-33-5" name="__codelineno-33-5" href="#__codelineno-33-5"></a><span class="w">      </span><span class="nt">"baseUrl"</span><span class="p">:</span><span class="w"> </span><span class="s2">"http://localhost:11434/v1"</span><span class="p">,</span>
+<a id="__codelineno-33-6" name="__codelineno-33-6" href="#__codelineno-33-6"></a><span class="w">      </span><span class="nt">"api"</span><span class="p">:</span><span class="w"> </span><span class="s2">"openai-completions"</span><span class="p">,</span>
+<a id="__codelineno-33-7" name="__codelineno-33-7" href="#__codelineno-33-7"></a><span class="w">      </span><span class="nt">"apiKey"</span><span class="p">:</span><span class="w"> </span><span class="s2">"ollama"</span><span class="p">,</span>
+<a id="__codelineno-33-8" name="__codelineno-33-8" href="#__codelineno-33-8"></a><span class="w">      </span><span class="nt">"models"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span>
+<a id="__codelineno-33-9" name="__codelineno-33-9" href="#__codelineno-33-9"></a><span class="w">        </span><span class="p">{</span><span class="w"> </span><span class="nt">"id"</span><span class="p">:</span><span class="w"> </span><span class="s2">"qwen2.5-coder:7b"</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-33-10" name="__codelineno-33-10" href="#__codelineno-33-10"></a><span class="w">      </span><span class="p">]</span>
+<a id="__codelineno-33-11" name="__codelineno-33-11" href="#__codelineno-33-11"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-33-12" name="__codelineno-33-12" href="#__codelineno-33-12"></a><span class="w">  </span><span class="p">}</span>
+<a id="__codelineno-33-13" name="__codelineno-33-13" href="#__codelineno-33-13"></a><span class="p">}</span>
+</code></pre></div>
+<h3 id="113-credentials">11.3 ลำดับการเลือก credentials<a class="headerlink" href="#113-credentials" title="Permanent link">&para;</a></h3>
+<p>Pi ใช้ credentials ตามลำดับนี้:
+1. Runtime <code>--api-key</code>
+2. ที่บันทึกใน <code>auth.json</code>
+3. <code>apiKey</code> ใน <code>models.json</code>
+4. Environment variables หรือ ambient cloud credentials</p>
+<hr />
+<h2 id="12-settings">12. Settings สำคัญ<a class="headerlink" href="#12-settings" title="Permanent link">&para;</a></h2>
+<p>ตัวอย่าง <code>~/.pi/agent/settings.json</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="p">{</span>
+<a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a><span class="w">  </span><span class="nt">"$schema"</span><span class="p">:</span><span class="w"> </span><span class="s2">"[https://pi.dev/schemas/settings.schema.json](https://pi.dev/schemas/settings.schema.json)"</span><span class="p">,</span>
+<a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a><span class="w">  </span><span class="nt">"defaultProvider"</span><span class="p">:</span><span class="w"> </span><span class="s2">"anthropic"</span><span class="p">,</span>
+<a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a><span class="w">  </span><span class="nt">"defaultModel"</span><span class="p">:</span><span class="w"> </span><span class="s2">"sonnet:high"</span><span class="p">,</span>
+<a id="__codelineno-34-5" name="__codelineno-34-5" href="#__codelineno-34-5"></a><span class="w">  </span><span class="nt">"defaultThinkingLevel"</span><span class="p">:</span><span class="w"> </span><span class="s2">"medium"</span><span class="p">,</span>
+<a id="__codelineno-34-6" name="__codelineno-34-6" href="#__codelineno-34-6"></a><span class="w">  </span><span class="nt">"theme"</span><span class="p">:</span><span class="w"> </span><span class="s2">"system"</span><span class="p">,</span>
+<a id="__codelineno-34-7" name="__codelineno-34-7" href="#__codelineno-34-7"></a><span class="w">  </span><span class="nt">"tuiMode"</span><span class="p">:</span><span class="w"> </span><span class="s2">"fullscreen"</span><span class="p">,</span>
+<a id="__codelineno-34-8" name="__codelineno-34-8" href="#__codelineno-34-8"></a><span class="w">  </span><span class="nt">"defaultTools"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"read"</span><span class="p">,</span><span class="w"> </span><span class="s2">"bash"</span><span class="p">,</span><span class="w"> </span><span class="s2">"edit"</span><span class="p">,</span><span class="w"> </span><span class="s2">"write"</span><span class="p">,</span><span class="w"> </span><span class="s2">"+codemode"</span><span class="p">],</span>
+<a id="__codelineno-34-9" name="__codelineno-34-9" href="#__codelineno-34-9"></a><span class="w">  </span><span class="nt">"externalEditor"</span><span class="p">:</span><span class="w"> </span><span class="s2">"code --wait"</span><span class="p">,</span>
+<a id="__codelineno-34-10" name="__codelineno-34-10" href="#__codelineno-34-10"></a><span class="w">  </span><span class="nt">"sessionDir"</span><span class="p">:</span><span class="w"> </span><span class="s2">"~/.pi/sessions"</span><span class="p">,</span>
+<a id="__codelineno-34-11" name="__codelineno-34-11" href="#__codelineno-34-11"></a><span class="w">  </span><span class="nt">"compaction"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-34-12" name="__codelineno-34-12" href="#__codelineno-34-12"></a><span class="w">    </span><span class="nt">"enabled"</span><span class="p">:</span><span class="w"> </span><span class="kc">true</span><span class="p">,</span>
+<a id="__codelineno-34-13" name="__codelineno-34-13" href="#__codelineno-34-13"></a><span class="w">    </span><span class="nt">"reserveTokens"</span><span class="p">:</span><span class="w"> </span><span class="mi">16384</span><span class="p">,</span>
+<a id="__codelineno-34-14" name="__codelineno-34-14" href="#__codelineno-34-14"></a><span class="w">    </span><span class="nt">"keepRecentTokens"</span><span class="p">:</span><span class="w"> </span><span class="mi">20000</span>
+<a id="__codelineno-34-15" name="__codelineno-34-15" href="#__codelineno-34-15"></a><span class="w">  </span><span class="p">}</span>
+<a id="__codelineno-34-16" name="__codelineno-34-16" href="#__codelineno-34-16"></a><span class="p">}</span>
+</code></pre></div>
+<h3 id="121-settings">12.1 Settings ที่ใช้บ่อย<a class="headerlink" href="#121-settings" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>ค่าเริ่มต้น</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>defaultProvider</code></td>
+<td>Automatic</td>
+<td>provider เริ่มต้น</td>
+</tr>
+<tr>
+<td><code>defaultModel</code></td>
+<td>Automatic</td>
+<td>โมเดลเริ่มต้น</td>
+</tr>
+<tr>
+<td><code>defaultThinkingLevel</code></td>
+<td><code>"medium"</code></td>
+<td>ระดับ thinking เริ่มต้น</td>
+</tr>
+<tr>
+<td><code>theme</code></td>
+<td><code>"system"</code></td>
+<td>ธีม</td>
+</tr>
+<tr>
+<td><code>tuiMode</code></td>
+<td><code>"fullscreen"</code></td>
+<td>โหมด TUI</td>
+</tr>
+<tr>
+<td><code>defaultTools</code></td>
+<td><code>read,bash,edit,write</code></td>
+<td>tools เปิดใช้ตั้งแต่เริ่ม</td>
+</tr>
+<tr>
+<td><code>sessionDir</code></td>
+<td>agent session dir</td>
+<td>โฟลเดอร์เก็บ session</td>
+</tr>
+<tr>
+<td><code>externalEditor</code></td>
+<td><code>$VISUAL</code>/<code>$EDITOR</code></td>
+<td>ตัว editor ภายนอก</td>
+</tr>
+<tr>
+<td><code>compaction</code></td>
+<td>enabled</td>
+<td>ตั้งค่าการบีบอัด context อัตโนมัติ</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="13-environment-variables">13. Environment Variables ที่สำคัญ<a class="headerlink" href="#13-environment-variables" title="Permanent link">&para;</a></h2>
+<h3 id="131-pi"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z"/></svg></span> 13.1 ตั้งค่าการทำงานของ Pi<a class="headerlink" href="#131-pi" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ตัวแปร</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PI_CODING_AGENT_DIR</code></td>
+<td>เปลี่ยนตำแหน่ง agent directory</td>
+</tr>
+<tr>
+<td><code>PI_CODING_AGENT_SESSION_DIR</code></td>
+<td>เปลี่ยนตำแหน่งเก็บ session</td>
+</tr>
+<tr>
+<td><code>PI_OFFLINE</code></td>
+<td>ปิดกิจกรรมเครือข่าย</td>
+</tr>
+<tr>
+<td><code>PI_SKIP_VERSION_CHECK</code></td>
+<td>ข้ามการเช็คเวอร์ชันล่าสุด</td>
+</tr>
+<tr>
+<td><code>PI_SELF_UPDATE_COMMAND</code></td>
+<td>คำสั่งอัปเดต Pi เอง</td>
+</tr>
+<tr>
+<td><code>PI_TELEMETRY</code></td>
+<td>เปิด/ปิด telemetry</td>
+</tr>
+<tr>
+<td><code>PI_CODEMODE_MAX_WORKERS</code></td>
+<td>จำนวน codemode workers สูงสุด</td>
+</tr>
+</tbody>
+</table>
+<h3 id="132-provider-api-keys"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21.33 12.91c.09 1.55-.62 3.04-1.89 3.95l.77 1.49c.23.45.26.98.06 1.45-.19.47-.58.84-1.06 1l-.79.25a1.687 1.687 0 0 1-1.86-.55L14.44 18c-.89-.15-1.73-.53-2.44-1.1-.5.15-1 .23-1.5.23-.88 0-1.76-.27-2.5-.79-.53.16-1.07.23-1.62.22-.79.01-1.57-.15-2.3-.45a4.1 4.1 0 0 1-2.43-3.61c-.08-.72.04-1.45.35-2.11-.29-.75-.32-1.57-.07-2.33C2.3 7.11 3 6.32 3.87 5.82c.58-1.69 2.21-2.82 4-2.7 1.6-1.5 4.05-1.66 5.83-.37.42-.11.86-.17 1.3-.17 1.36-.03 2.65.57 3.5 1.64 2.04.53 3.5 2.35 3.58 4.47.05 1.11-.25 2.2-.86 3.13.07.36.11.72.11 1.09m-5-1.41c.57.07 1.02.5 1.02 1.07a1 1 0 0 1-1 1h-.63c-.32.9-.88 1.69-1.62 2.29.25.09.51.14.77.21 5.13-.07 4.53-3.2 4.53-3.25a2.59 2.59 0 0 0-2.69-2.49 1 1 0 0 1-1-1 1 1 0 0 1 1-1c1.23.03 2.41.49 3.33 1.3.05-.29.08-.59.08-.89-.06-1.24-.62-2.32-2.87-2.53-1.25-2.96-4.4-1.32-4.4-.4-.03.23.21.72.25.75a1 1 0 0 1 1 1c0 .55-.45 1-1 1-.53-.02-1.03-.22-1.43-.56-.48.31-1.03.5-1.6.56-.57.05-1.04-.35-1.07-.9a.97.97 0 0 1 .88-1.1c.16-.02.94-.14.94-.77 0-.66.25-1.29.68-1.79-.92-.25-1.91.08-2.91 1.29C6.75 5 6 5.25 5.45 7.2 4.5 7.67 4 8 3.78 9c1.08-.22 2.19-.13 3.22.25.5.19.78.75.59 1.29-.19.52-.77.78-1.29.59-.73-.32-1.55-.34-2.3-.06-.32.27-.32.83-.32 1.27 0 .74.37 1.43 1 1.83.53.27 1.12.41 1.71.4q-.225-.39-.39-.81a1.038 1.038 0 0 1 1.96-.68c.4 1.14 1.42 1.92 2.62 2.05 1.37-.07 2.59-.88 3.19-2.13.23-1.38 1.34-1.5 2.56-1.5m2 7.47-.62-1.3-.71.16 1 1.25zm-4.65-8.61a1 1 0 0 0-.91-1.03c-.71-.04-1.4.2-1.93.67-.57.58-.87 1.38-.84 2.19a1 1 0 0 0 1 1c.57 0 1-.45 1-1 0-.27.07-.54.23-.76.12-.1.27-.15.43-.15.55.03 1.02-.38 1.02-.92"/></svg></span> 13.2 Provider API Keys<a class="headerlink" href="#132-provider-api-keys" title="Permanent link">&para;</a></h3>
+<p>ตัวอย่าง: <code>ANTHROPIC_API_KEY</code>, <code>OPENAI_API_KEY</code>, <code>OPENROUTER_API_KEY</code>, <code>CLOUDFLARE_API_KEY</code>, <code>COPILOT_GITHUB_TOKEN</code>, <code>TYPESAFE_API_KEY</code></p>
+<h3 id="133-session-environment-shell-tools"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"/></svg></span> 13.3 Session Environment สำหรับ shell tools<a class="headerlink" href="#133-session-environment-shell-tools" title="Permanent link">&para;</a></h3>
+<p>คำสั่งที่รันผ่าน <code>bash</code>/<code>powershell</code> จะได้รับตัวแปรเหล่านี้โดยอัตโนมัติ:</p>
+<table>
+<thead>
+<tr>
+<th>ตัวแปร</th>
+<th>คำอธิบาย</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PI_SESSION_ID</code></td>
+<td>ID ของ session ปัจจุบัน</td>
+</tr>
+<tr>
+<td><code>PI_SESSION_FILE</code></td>
+<td>path ของไฟล์ session</td>
+</tr>
+<tr>
+<td><code>PI_PROVIDER</code></td>
+<td>provider ที่เลือก</td>
+</tr>
+<tr>
+<td><code>PI_MODEL</code></td>
+<td>โมเดลที่เลือก</td>
+</tr>
+<tr>
+<td><code>PI_REASONING_LEVEL</code></td>
+<td>ระดับ reasoning ปัจจุบัน</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="14-pi">14. การปรับแต่ง Pi และความปลอดภัย<a class="headerlink" href="#14-pi" title="Permanent link">&para;</a></h2>
+<h3 id="141">14.1 การปรับแต่งกลไกการทำงาน<a class="headerlink" href="#141" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>ความต้องการ</th>
+<th>กลไก</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>คำสั่งถาวรสำหรับโฟลเดอร์</td>
+<td><code>AGENTS.md</code> / <code>CLAUDE.md</code></td>
+</tr>
+<tr>
+<td>Reuse prompt จาก <code>/</code> menu</td>
+<td>Prompt template</td>
+</tr>
+<tr>
+<td>เพิ่มคำสั่งเฉพาะงาน + ไฟล์ประกอบ</td>
+<td>Skill</td>
+</tr>
+<tr>
+<td>เครื่องมือที่รันได้ / event handlers</td>
+<td>Extension</td>
+</tr>
+<tr>
+<td>ส่วนประกอบ terminal แบบกำหนดเอง</td>
+<td>Terminal UI</td>
+</tr>
+<tr>
+<td>เชื่อมต่อบริการโมเดลที่ไม่รองรับ</td>
+<td>Custom provider</td>
+</tr>
+<tr>
+<td>ติดตั้ง/แจกจ่ายหลายทรัพยากร</td>
+<td>Pi package</td>
+</tr>
+</tbody>
+</table>
+<h3 id="142"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m10 17-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9m-6-8L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></svg></span> 14.2 ความปลอดภัย<a class="headerlink" href="#142" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Pi รันคำสั่งและแก้ไขไฟล์ด้วยสิทธิ์ของ process ที่รัน Pi</li>
+<li><strong>Project trust</strong> ควบคุมว่า Pi จะโหลด resources ระดับโปรเจกต์หรือไม่</li>
+<li>Project trust <strong>ไม่ใช่ sandbox</strong> — ควรใช้ container สำหรับงานที่ไม่น่าเชื่อถือหรือ unattended</li>
+<li>ตรวจสอบคำสั่งและไฟล์ที่เปลี่ยนแปลงก่อนยอมรับ</li>
+<li>อย่าแชร์ session ที่มี credentials หรือข้อมูลลับ</li>
+</ul>
+<hr />
+<h2 id="15-troubleshooting">15. การแก้ไขปัญหาเบื้องต้น (Troubleshooting)<a class="headerlink" href="#15-troubleshooting" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong><code>pi: command not found</code>:</strong> โฟลเดอร์ global npm binary อาจไม่อยู่ใน <code>PATH</code> ให้ตรวจสอบตำแหน่งด้วย <code>npm bin -g</code> แล้วเพิ่มลงใน <code>PATH</code> ของระบบ หรือติดตั้งใหม่อีกครั้ง</li>
+<li><strong>ยืนยันตัวตนไม่ผ่าน:</strong> รัน <code>/login</code> เพื่อเลือกผู้ให้บริการใหม่ หรือตรวจสอบค่าตัวแปรด้วย <code>echo $OPENAI_API_KEY</code> / <code>echo $ANTHROPIC_API_KEY</code></li>
+<li><strong>Pi ใช้โมเดลผิดตัว:</strong> ใช้คำสั่ง <code>/model</code> เพื่อสลับโมเดล หรือตรวจสอบค่าเริ่มต้นใน <code>settings.json</code></li>
+<li><strong>Context เต็มหรือมากเกินไป:</strong> พิมพ์ <code>/compact</code> เพื่อสรุปประวัติการสนทนาเก่าและเพิ่มพื้นที่ให้โค้ดปัจจุบัน</li>
+<li><strong>ไม่ต้องการบันทึกเซสชัน:</strong> เปิดใช้งานด้วย <code>pi --no-session</code></li>
+<li><strong>แก้ไข <code>AGENTS.md</code> แล้วไม่เห็นผล:</strong> รีสตาร์ท Pi หรือพิมพ์ <code>/reload</code></li>
+</ul>
+<hr />
+<h2 id="16">16. การถอนการติดตั้ง<a class="headerlink" href="#16" title="Permanent link">&para;</a></h2>
+<p><strong>ถ้าติดตั้งผ่าน npm:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>npm<span class="w"> </span>uninstall<span class="w"> </span>-g<span class="w"> </span>@earendil-works/pi-coding-agent
+</code></pre></div></p>
+<p><strong>ถ้าติดตั้งด้วยตัวติดตั้ง:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>curl<span class="w"> </span>-fsSL<span class="w"> </span><span class="o">[</span>https://pi.dev/install.sh<span class="o">](</span>https://pi.dev/install.sh<span class="o">)</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sh
+<a id="__codelineno-36-2" name="__codelineno-36-2" href="#__codelineno-36-2"></a><span class="c1"># แล้วเลือก Uninstall Pi</span>
+</code></pre></div></p>
+<p><strong>ถ้าติดตั้งด้วย Nix:</strong>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>nix<span class="w"> </span>profile<span class="w"> </span>remove<span class="w"> </span>pi
+</code></pre></div></p>
+<blockquote>
+<p>การถอนการติดตั้งไม่ลบ config, credentials, sessions หรือ packages ใน <code>~/.pi/agent/</code></p>
+</blockquote>
+<hr />
+<h2 id="17"><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5.59 3.41 7 4.82 3.82 8 7 11.18 5.59 12.6 1 8zm5.82 0L16 8l-4.59 4.6L10 11.18 13.18 8 10 4.82zM22 6v12c0 1.11-.89 2-2 2H4a2 2 0 0 1-2-2v-4h2v4h16V6h-2.97V4H20c1.11 0 2 .89 2 2"/></svg></span> 17. ตัวอย่างการใช้งานทั่วไป<a class="headerlink" href="#17" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a><span class="c1"># เปิด Pi ในโปรเจกต์</span>
+<a id="__codelineno-38-2" name="__codelineno-38-2" href="#__codelineno-38-2"></a><span class="nb">cd</span><span class="w"> </span>my-project
+<a id="__codelineno-38-3" name="__codelineno-38-3" href="#__codelineno-38-3"></a>pi
+<a id="__codelineno-38-4" name="__codelineno-38-4" href="#__codelineno-38-4"></a>
+<a id="__codelineno-38-5" name="__codelineno-38-5" href="#__codelineno-38-5"></a><span class="c1"># รันครั้งเดียวจาก command line</span>
+<a id="__codelineno-38-6" name="__codelineno-38-6" href="#__codelineno-38-6"></a>pi<span class="w"> </span>--print<span class="w"> </span><span class="s2">"Summarize README.md"</span>
+<a id="__codelineno-38-7" name="__codelineno-38-7" href="#__codelineno-38-7"></a>
+<a id="__codelineno-38-8" name="__codelineno-38-8" href="#__codelineno-38-8"></a><span class="c1"># รวมไฟล์ใน prompt</span>
+<a id="__codelineno-38-9" name="__codelineno-38-9" href="#__codelineno-38-9"></a>pi<span class="w"> </span>--print<span class="w"> </span><span class="s2">"Review @src/main.ts and @src/utils.ts"</span>
+<a id="__codelineno-38-10" name="__codelineno-38-10" href="#__codelineno-38-10"></a>
+<a id="__codelineno-38-11" name="__codelineno-38-11" href="#__codelineno-38-11"></a><span class="c1"># เปิดเฉพาะบาง tools</span>
+<a id="__codelineno-38-12" name="__codelineno-38-12" href="#__codelineno-38-12"></a>pi<span class="w"> </span>--tools<span class="w"> </span>read,bash,edit<span class="w"> </span>--print<span class="w"> </span><span class="s2">"Find bugs in src/"</span>
+<a id="__codelineno-38-13" name="__codelineno-38-13" href="#__codelineno-38-13"></a>
+<a id="__codelineno-38-14" name="__codelineno-38-14" href="#__codelineno-38-14"></a><span class="c1"># ทำต่อ session ล่าสุด</span>
+<a id="__codelineno-38-15" name="__codelineno-38-15" href="#__codelineno-38-15"></a>pi<span class="w"> </span>--continue
+<a id="__codelineno-38-16" name="__codelineno-38-16" href="#__codelineno-38-16"></a>
+<a id="__codelineno-38-17" name="__codelineno-38-17" href="#__codelineno-38-17"></a><span class="c1"># อัปเดต Pi และ packages</span>
+<a id="__codelineno-38-18" name="__codelineno-38-18" href="#__codelineno-38-18"></a>pi<span class="w"> </span>update<span class="w"> </span>--all
+</code></pre></div>
+<hr />
+<h2 id="18">18. ทรัพยากรเพิ่มเติม<a class="headerlink" href="#18" title="Permanent link">&para;</a></h2>
+<ul>
+<li>เว็บไซต์: https://pi.dev</li>
+<li>เอกสารทางการ: https://docs.pi.dev/latest</li>
+<li>รายการโมเดล: https://pi.dev/models</li>
+<li>npm package: https://www.npmjs.com/package/@earendil-works/pi-coding-agent</li>
+<li>Discord: https://discord.com/invite/3cU7Bz4UPx</li>
+</ul>
+<hr />
+<p><em>เรียบเรียงและแปลจากเอกสารหลักของ Pi และคู่มือ BestAlternative (2026) สำหรับใช้เป็นคู่มืออ้างอิงภาษาไทย</em></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+          <div class="md-top" data-md-component="top" hidden>
+  <div class="md-top__center">
+    <button type="button" class="md-top__button md-top__button--main" data-md-action="top">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+      <span>กลับไปด้านบนสุด</span>
+    </button>
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--nav" for="__drawer" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></svg>
+      </label>
+    
+    
+      
+      
+      <label class="md-top__button md-top__side md-top__side--toc" for="__toc" >
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-panel-right" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></svg>
+      </label>
+    
+  </div>
+</div>
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Sawangpong muadphet <sawangpong@itbakery.net>
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/itbcodedev/pi-subagent" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+          
+          
+        
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "code": null, "features": ["navigation.tabs", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": {"options": {"baseUrl": ".", "bundleUrl": "search/", "highlight": true, "searchOptions": {}}, "provider": "pagefind"}, "tags": null, "translations": {"clipboard.copied": "\u0e04\u0e31\u0e14\u0e25\u0e2d\u0e01\u0e41\u0e25\u0e49\u0e27", "clipboard.copy": "\u0e04\u0e31\u0e14\u0e25\u0e2d\u0e01", "code.collapse": "Collapse", "code.download": "Download", "code.expand": "Expand remaining # lines", "code.select": "Toggle line selection", "search.offline": "Switch to Lunr for offline search", "search.result.more.one": "\u0e2d\u0e35\u0e01\u0e2b\u0e19\u0e36\u0e48\u0e07\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49", "search.result.more.other": "# \u0e40\u0e1e\u0e34\u0e48\u0e21\u0e40\u0e15\u0e34\u0e21\u0e43\u0e19\u0e2b\u0e19\u0e49\u0e32\u0e19\u0e35\u0e49", "search.result.none": "\u0e44\u0e21\u0e48\u0e1e\u0e1a\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.one": "\u0e1e\u0e1a\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.other": "\u0e1e\u0e1a # \u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23\u0e17\u0e35\u0e48\u0e15\u0e23\u0e07\u0e01\u0e31\u0e19", "search.result.placeholder": "\u0e1e\u0e34\u0e21\u0e1e\u0e4c\u0e40\u0e1e\u0e37\u0e48\u0e2d\u0e40\u0e23\u0e34\u0e48\u0e21\u0e04\u0e49\u0e19\u0e2b\u0e32", "search.result.term.missing": "\u0e44\u0e21\u0e48\u0e1e\u0e1a", "select.version": "\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e40\u0e27\u0e2d\u0e23\u0e4c\u0e0a\u0e31\u0e19"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.50eacf89.min.js"></script>
+      
+    
+  </body>
+</html>
