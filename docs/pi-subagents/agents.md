@@ -1,3 +1,8 @@
+---
+title: การสร้าง Agent Definitions
+description: วิธีสร้างและกำหนดค่า Agent สำหรับ Pi Subagents ด้วย YAML frontmatter
+---
+
 # การสร้าง Agent Definitions
 
 Agent definitions เป็นไฟล์ Markdown ที่มี **YAML frontmatter** กำหนดคุณสมบัติของ agent และเนื้อหาหลัง frontmatter เป็น **system prompt** ของ agent นั้น

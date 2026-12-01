@@ -1,3 +1,8 @@
+---
+title: Workflow Prompts
+description: ใช้งาน workflow prompts เช่น implement scout-and-plan และ implement-and-review กับ Pi Subagents
+---
+
 # Workflow Prompts
 
 Workflow prompts เป็นตัวช่วยให้คุณรันโหมดต่าง ๆ ของ subagent ได้ง่ายขึ้นผ่าน slash commands เช่น `/implement`, `/scout-and-plan`, `/implement-and-review`

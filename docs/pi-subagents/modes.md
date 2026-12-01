@@ -1,3 +1,8 @@
+---
+title: โหมดการทำงานของ Subagent
+description: อธิบายโหมด Single Parallel และ Chain ของ Pi Subagent tool
+---
+
 # โหมดการทำงานของ Subagent
 
 Subagent tool รองรับ 3 โหมด: **Single**, **Parallel**, และ **Chain** แต่ละโหมดเหมาะกับสถานการณ์ที่แตกต่างกัน

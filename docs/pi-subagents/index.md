@@ -1,3 +1,8 @@
+---
+title: การใช้งาน Pi Subagents
+description: ภาพรวม Pi Subagents วิธีมอบหมายงานให้ agent ย่อยด้วย context window แยกกัน
+---
+
 :no_entry_sign: **คำเตือน:** เอกสารนี้อธิบาย extension ตัวอย่าง `subagent` จาก Pi repository ซึ่งไม่ได้ติดตั้งมากับ Pi ตั้งต้น ต้องติดตั้งและโหลด extension เอง
 
 # การใช้งาน Pi Subagents

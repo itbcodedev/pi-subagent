@@ -1,3 +1,8 @@
+---
+title: ความปลอดภัยของ Subagents
+description: แนวทางความปลอดภัยในการใช้ Pi Subagents agent scope และ project trust
+---
+
 # ความปลอดภัยของ Subagents
 
 Subagent extension รัน process ของ Pi แยกออกจาก session หลัก โดยมี system prompt และ tool/model configuration ที่ถูก delegate ไป คุณต้องเข้าใจ security model ก่อนใช้งาน

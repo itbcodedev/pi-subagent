@@ -1,3 +1,8 @@
+---
+title: การติดตั้ง Subagent Extension
+description: วิธีติดตั้งและตั้งค่า Pi Subagent Extension บน macOS Linux และ Windows
+---
+
 # การติดตั้ง Subagent Extension
 
 Extension ตัวอย่าง `subagent` อยู่ใน Pi repository ภายใต้ `packages/coding-agent/examples/extensions/subagent/` คุณต้องคัดลอกหรือ symlink ไฟล์ไปยัง agent directory ของตัวเอง
