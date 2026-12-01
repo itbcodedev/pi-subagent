@@ -11,6 +11,9 @@ description: คู่มือ Pi Dev ภาษาไทยสำหรับ�
 
 ---
 
+![](./images/pi-opencode.avif)
+
+
 ## 1. Pi คืออะไร
 
 

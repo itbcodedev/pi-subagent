@@ -84,6 +84,70 @@ Read `references/formats.md` before converting a document.
 Run scripts relative to this skill directory.
 ```
 
+## :material-code-example: ตัวอย่าง Skill จาก Production: Code Review
+
+นี่คือตัวอย่าง skill จริงจาก production skill collection สำหรับการ review โค้ด:
+
+```
+.pi/skills/code-review/
+└── SKILL.md
+```
+
+`SKILL.md`:
+
+```markdown
+---
+name: code-review
+description: >
+  Review code for correctness, clarity, performance, and maintainability with categorised feedback.
+---
+
+## Procedure
+
+1. **Understand the change:**
+   - Read the PR description and linked ticket first
+   - What problem does this solve? What's the expected behaviour?
+   - Is the approach appropriate for the problem scope?
+
+2. **Correctness:**
+   - Does it do what it claims? Trace logic for happy path and edge cases
+   - Are error cases handled? What happens with nil/null/empty/boundary inputs?
+   - Are there race conditions? (Shared state, concurrent access, async operations)
+
+3. **Clarity:**
+   - Can you understand the code without the author explaining it?
+   - Are names (functions, variables, types) descriptive and consistent?
+   - Are there unnecessary abstractions or premature generalisations?
+
+4. **Performance:**
+   - N+1 queries? Unbounded loops? Missing pagination?
+   - Are expensive operations cached, batched, or deferred where appropriate?
+
+5. **Maintainability:**
+   - If requirements change slightly, how much of this breaks?
+   - Is test coverage adequate for the risk level?
+   - Does this introduce tech debt? If so, is it documented?
+
+6. **Categorise each comment:**
+   - **Blocking:** must fix before merge
+   - **Recommendation:** strongly suggest but won't block
+   - **Nit:** optional improvement
+   - **Question:** need to understand intent
+   - **Praise:** something done well
+
+## Output
+
+Review comments on the PR/MR, each categorised. Summary comment with: overall assessment
+(approve / request changes / needs discussion) and key points.
+```
+
+### จุดเด่นของ skill นี้
+
+- **โครงสร้างชัดเจน**: แบ่งเป็น procedure เป็นขั้นตอน
+- **หมวดหมู่ครอบคลุม**: correctness, clarity, performance, maintainability
+- **ระบบ prioritisation**: ใช้ labels แยกระดับความสำคัญของ comment
+- **Output ที่กำหนดไว้ชัดเจน**: บอก agent ว่าควรตอบอะไร
+
 ## :material-lightbulb: การอ้างอิงไฟล์ภายใน Skill
 
 ใช้ path สัมพัทธ์จากโฟลเดอร์ skill:
