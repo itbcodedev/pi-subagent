@@ -29,7 +29,7 @@ my-project/
 └── ...
 ```
 
-## วิธีสร้าง Project Skill
+## :material-lightbulb: วิธีสร้าง Project Skill
 
 ```bash
 cd /path/to/my-project
@@ -50,7 +50,7 @@ Instructions for the skill go here.
 EOF
 ```
 
-## การโหลด Project Skills
+## :material-lightbulb: การโหลด Project Skills
 
 เมื่อเปิด Pi ในโปรเจกต์ครั้งแรก Pi จะถามว่าคุณไว้ใจโปรเจกต์นี้หรือไม่
 
@@ -66,7 +66,7 @@ Trust project-local resources?
 /trust
 ```
 
-## ตรวจสอบการติดตั้ง
+## :material-download: ตรวจสอบการติดตั้ง
 
 หลัง trust project แล้ว:
 
@@ -80,11 +80,11 @@ Trust project-local resources?
 /skill:my-skill
 ```
 
-## การติดตั้งผ่าน Pi Package แบบ Local
+## :material-download: การติดตั้งผ่าน Pi Package แบบ Local
 
 Skills ส่วนใหญ่ที่แพ็คเกจไว้สามารถติดตั้งในระดับโปรเจกต์ได้
 
-### ติดตั้งจาก npm
+### :material-download: ติดตั้งจาก npm
 
 ```bash
 cd /path/to/my-project
@@ -98,7 +98,7 @@ pi install --local npm:@anthropic/skills
 pi install --local npm:pi-code-review
 ```
 
-### ติดตั้งจาก GitHub
+### :material-download: ติดตั้งจาก GitHub
 
 ```bash
 cd /path/to/my-project
@@ -120,13 +120,13 @@ pi install -l npm:<package-name>
 
 คำสั่งนี้จะบันทึกที่ `.pi/settings.json` ภายในโปรเจกต์
 
-## ข้อดีของ Project Skills
+## :material-lightbulb: ข้อดีของ Project Skills
 
 - แชร์กับทีมผ่าน repo
 - ผูกกับโปรเจกต์โดยเฉพาะ
 - สามารถมี script/reference ที่เกี่ยวข้องกับโปรเจกต์
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - ต้องได้รับ project trust ทุกครั้งใน environment ใหม่
 - ควรตรวจสอบ skill จากแหล่งที่ไม่น่าเชื่อถือก่อน trust

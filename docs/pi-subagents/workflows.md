@@ -7,7 +7,7 @@ description: ใช้งาน workflow prompts เช่น implement scout-an
 
 Workflow prompts เป็นตัวช่วยให้คุณรันโหมดต่าง ๆ ของ subagent ได้ง่ายขึ้นผ่าน slash commands เช่น `/implement`, `/scout-and-plan`, `/implement-and-review`
 
-## Workflow ที่มีให้
+## :material-sitemap: Workflow ที่มีให้
 
 | คำสั่ง | ลำดับงาน | ใช้เมื่อ |
 |---|---|---|
@@ -15,7 +15,7 @@ Workflow prompts เป็นตัวช่วยให้คุณรันโ
 | `/scout-and-plan <query>` | scout → planner | ต้องการวางแผนก่อนลงมือ |
 | `/implement-and-review <query>` | worker → reviewer → worker | ต้องการ implement พร้อม review |
 
-## การทำงานของแต่ละ Workflow
+## :material-sitemap: การทำงานของแต่ละ Workflow
 
 ### `/implement`
 
@@ -96,7 +96,7 @@ Execute as a chain.
 
 ---
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - `$@` ใน prompt template จะถูกแทนที่ด้วยข้อความที่ผู้ใช้พิมพ์หลัง slash command
 - ต้องรีโหลด Pi ด้วย `/reload` หลังจากเพิ่มหรือแก้ไข prompt template

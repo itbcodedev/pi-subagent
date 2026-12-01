@@ -36,7 +36,7 @@ pi update --all
 
 ---
 
-## 2. Authentication Commands
+## :material-keyboard: 2. Authentication Commands
 
 ```bash
 # เข้าสู่ระบบ provider
@@ -93,7 +93,7 @@ pi --list-models
 
 ---
 
-## 4. Session Commands
+## :material-keyboard: 4. Session Commands
 
 ```bash
 # เริ่ม Pi ในโฟลเดอร์ปัจจุบัน
@@ -160,7 +160,7 @@ Escape                # หยุดงานปัจจุบัน
 
 ---
 
-## 6. Tool Commands
+## :material-keyboard: 6. Tool Commands
 
 ```bash
 # กำหนด tools
@@ -179,7 +179,7 @@ pi --no-builtin-tools
 pi --no-tools
 ```
 
-### Built-in Tools
+### :material-tools: Built-in Tools
 
 | Tool | หน้าที่ |
 |---|---|
@@ -221,7 +221,7 @@ pi --no-context-files
 
 ---
 
-## 8. Package Commands
+## :material-keyboard: 8. Package Commands
 
 ```bash
 # ติดตั้ง package
@@ -274,9 +274,9 @@ pi mcp logout <server>
 
 ---
 
-## 10. Subagent Commands
+## :material-keyboard: 10. Subagent Commands
 
-### เรียก Subagent
+### :material-robot: เรียก Subagent
 
 ```text
 # Single
@@ -289,7 +289,7 @@ Run 2 scouts in parallel: one for models, one for providers
 Use a chain: scout auth code, then planner design fix, then worker implement
 ```
 
-### Workflow Prompts
+### :material-sitemap: Workflow Prompts
 
 ```text
 /implement <task>
@@ -297,7 +297,7 @@ Use a chain: scout auth code, then planner design fix, then worker implement
 /implement-and-review <task>
 ```
 
-### ติดตั้ง Subagent Extension
+### :material-download: ติดตั้ง Subagent Extension
 
 ```bash
 # ผ่าน Pi package
@@ -307,7 +307,7 @@ pi install npm:pi-sub-agent
 pi install --local npm:pi-sub-agent
 ```
 
-### สร้าง Custom Agent
+### :material-robot: สร้าง Custom Agent
 
 ```
 ~/.pi/agent/agents/
@@ -416,7 +416,7 @@ pi --export <input> [output]
 
 ---
 
-## 16. Quick Daily Workflow
+## :material-sitemap: 16. Quick Daily Workflow
 
 ```bash
 # 1. เข้าไปในโปรเจกต์

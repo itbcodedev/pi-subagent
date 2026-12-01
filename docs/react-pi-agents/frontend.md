@@ -13,7 +13,7 @@ Frontend รับ input จากผู้ใช้ ส่งไป backend แ
 npm create vite@latest frontend -- --template react-ts
 ```
 
-## API Client
+## :material-keyboard: API Client
 
 ไฟล์ `src/api.ts`:
 
@@ -71,7 +71,7 @@ export async function sendPrompt(
 }
 ```
 
-## React Component
+## :material-web: React Component
 
 ```tsx
 import { useState } from 'react';
@@ -172,7 +172,7 @@ export default defineConfig({
 | `done` | เราส่งเองจาก backend |
 | `error` | เกิด error |
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - จัดการ state การ stream ให้ดี
 - รองรับกรณี error

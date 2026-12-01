@@ -127,7 +127,7 @@ Copy-Item "$PiRepo\packages\coding-agent\examples\extensions\subagent\prompts\*.
 
 ---
 
-## โครงสร้างหลังติดตั้งแบบ manual
+## :material-download: โครงสร้างหลังติดตั้งแบบ manual
 
 ```
 ~/.pi/agent/
@@ -146,7 +146,7 @@ Copy-Item "$PiRepo\packages\coding-agent\examples\extensions\subagent\prompts\*.
     └── implement-and-review.md
 ```
 
-## ตรวจสอบการติดตั้ง
+## :material-download: ตรวจสอบการติดตั้ง
 
 เปิด Pi ใหม่ แล้วรันคำสั่ง:
 
@@ -158,7 +158,7 @@ Copy-Item "$PiRepo\packages\coding-agent\examples\extensions\subagent\prompts\*.
 
 ## การอัปเดต
 
-### หากติดตั้งผ่าน Pi package manager
+### :material-download: หากติดตั้งผ่าน Pi package manager
 
 ```bash
 pi update npm:pi-sub-agent
@@ -175,7 +175,7 @@ git pull
 
 ให้ทำตามขั้นตอนคัดลอกอีกครั้ง
 
-## การติดตั้งในโปรเจกต์ (Project-local manual)
+## :material-download: การติดตั้งในโปรเจกต์ (Project-local manual)
 
 หากต้องการให้ extension นี้ใช้ได้เฉพาะโปรเจกต์ ให้คัดลอกไฟล์ไปยัง `.pi/` ของโปรเจกต์:
 

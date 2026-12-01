@@ -7,7 +7,7 @@ description: วิธีจัดการสถานะการสนทน�
 
 Responses API รองรับการสนทนาแบบ stateful โดยใช้ `previous_response_id` เพื่อเชื่อมต่อ responses เข้าด้วยกัน
 
-## ใช้ previous_response_id
+## :material-api: ใช้ previous_response_id
 
 ```python
 # Response แรก
@@ -27,7 +27,7 @@ print(response2.output_text)
 # Output: Your name is Alice.
 ```
 
-## ข้อดีของ Stateful Responses
+## :material-api: ข้อดีของ Stateful Responses
 
 - ไม่ต้องส่งประวัติการสนทนาทั้งหมดทุกครั้ง
 - OpenAI จัดการ context ให้
@@ -46,7 +46,7 @@ response = client.responses.create(
 )
 ```
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - `previous_response_id` มีอายุการใช้งาน
 - ไม่สามารถผสม `previous_response_id` กับการส่ง messages history เต็มรูปแบบได้

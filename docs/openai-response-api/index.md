@@ -7,7 +7,7 @@ description: ภาพรวม OpenAI Responses API สำหรับสร้
 
 OpenAI Responses API คืออินเทอร์เฟซขั้นสูงสุดสำหรับสร้าง responses จากโมเดล รองรับทั้ง text และ image inputs พร้อมสร้าง text outputs
 
-## จุดเด่นหลัก
+## :material-star: จุดเด่นหลัก
 
 - **Stateful interactions**: ใช้ output จาก responses ก่อนหน้าเป็น input ของรอบถัดไป
 - **Multimodal inputs**: รองรับทั้งข้อความและรูปภาพ
@@ -25,7 +25,7 @@ OpenAI Responses API คืออินเทอร์เฟซขั้นส�
 - [Conversation State](conversation-state.md)
 - [Extend Models with Tools](tools.md)
 
-## ตัวอย่างพื้นฐาน
+## :material-code-example: ตัวอย่างพื้นฐาน
 
 ```python
 from openai import OpenAI

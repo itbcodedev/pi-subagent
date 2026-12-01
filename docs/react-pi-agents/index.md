@@ -9,7 +9,7 @@ description: ภาพรวมการสร้าง React TypeScript applica
 
 Pi SDK ทำงานบน **Node.js หรือ Bun** เท่านั้น ดังนั้น React app ที่รันบน browser ไม่สามารถเรียก Pi SDK โดยตรงได้ เราจึงต้องสร้าง **backend** เป็นตัวกลาง
 
-## Architecture ที่แนะนำ
+## :material-sitemap: Architecture ที่แนะนำ
 
 ![](./images/pi-embeded.jpg)
 
@@ -21,7 +21,7 @@ Pi SDK ทำงานบน **Node.js หรือ Bun** เท่านั้�
 | Backend API | Express + TypeScript | รับ request จาก frontend, เรียก Pi SDK |
 | Pi SDK | `@earendil-works/pi-coding-agent` | สร้าง agent session, prompt, stream events |
 
-## ขั้นตอนโดยสรุป
+## :material-book-open: ขั้นตอนโดยสรุป
 
 1. [ตั้งค่าโปรเจกต์](setup.md) — สร้าง React app และ backend
 2. [สร้าง Backend](backend.md) — เชื่อมต่อ Pi SDK และ expose API

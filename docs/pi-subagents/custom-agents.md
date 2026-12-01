@@ -38,7 +38,7 @@ my-project/
 
 ---
 
-## รูปแบบไฟล์ Agent
+## :material-robot: รูปแบบไฟล์ Agent
 
 ทุกไฟล์ agent ประกอบด้วย 2 ส่วน:
 
@@ -70,7 +70,7 @@ Output format:
 ## Key Code
 Critical types, interfaces, or functions.
 
-## Architecture
+## :material-sitemap: Architecture
 Brief explanation of how the pieces connect.
 
 ## Start Here
@@ -92,9 +92,9 @@ Which file to look at first and why.
 
 ---
 
-## ตัวอย่าง Custom Agents
+## :material-code-example: ตัวอย่าง Custom Agents
 
-### 1. Scout Agent
+### :material-robot: 1. Scout Agent
 
 ไฟล์: `agents/scout.md`
 
@@ -128,7 +128,7 @@ Output format:
 ## Key Code
 Critical types, interfaces, or functions with actual code snippets.
 
-## Architecture
+## :material-sitemap: Architecture
 Brief explanation of how the pieces connect.
 
 ## Start Here
@@ -181,7 +181,7 @@ What couldn't be answered. Suggested next steps.
 
 ---
 
-### 3. Worker Agent
+### :material-robot: 3. Worker Agent
 
 ไฟล์: `agents/worker.md`
 
@@ -205,7 +205,7 @@ Guidelines:
 - Use safe_bash for running commands
 - If something fails, diagnose and fix it
 
-## Delegation — protecting your context window
+## :material-database: Delegation — protecting your context window
 
 Your context is finite. You have a `subagent` tool that spawns disposable child agents whose context is separate from yours.
 
@@ -213,7 +213,7 @@ You can dispatch:
 - **scout** — read-only recon. Use for exploring unfamiliar territory.
 - **researcher** — web research. Use for external knowledge.
 
-### When to dispatch a scout vs. read directly
+### :material-robot: When to dispatch a scout vs. read directly
 
 Dispatch a scout when:
 - The task brief names a feature/area but not specific files
@@ -230,7 +230,7 @@ A good rhythm: **scout to find, read to edit.**
 
 If you need two independent investigations, emit multiple `subagent` tool calls in the same turn.
 
-## Output format when done
+## :material-text: Output format when done
 
 ## Changes Made
 - `path/to/file.ts` — what changed and why
@@ -238,7 +238,7 @@ If you need two independent investigations, emit multiple `subagent` tool calls 
 ## Verification
 How you verified the changes work.
 
-## Notes
+## :material-alert: Notes
 Any caveats, follow-up items, or decisions made.
 ```
 
@@ -273,7 +273,7 @@ Dispatch scout to map the auth flow and researcher to look up the library's sess
 
 ---
 
-## ขั้นตอนสร้าง Custom Agent ของตัวเอง
+## :material-robot: ขั้นตอนสร้าง Custom Agent ของตัวเอง
 
 ### 1. เลือกว่าจะสร้าง Global หรือ Project
 
@@ -286,7 +286,7 @@ cd my-project
 mkdir -p .pi/agents/my-agent
 ```
 
-### 2. สร้างไฟล์ `my-agent.md`
+### :material-robot: 2. สร้างไฟล์ `my-agent.md`
 
 ```bash
 cat > ~/.pi/agent/agents/my-agent.md << 'EOF'

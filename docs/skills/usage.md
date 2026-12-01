@@ -19,7 +19,7 @@ Extract text from this PDF file
 
 หากมี skill `pdf-tools` ด้วย description ที่บอกว่าใช้กับ PDF Pi อาจโหลด skill นั้นโดยอัตโนมัติ
 
-## การบังคับโหลด Skill
+## :material-lightbulb: การบังคับโหลด Skill
 
 ใช้ slash command:
 
@@ -41,7 +41,7 @@ disable-model-invocation: true
 ---
 ```
 
-## การควบคุม Skill Commands
+## :material-keyboard: การควบคุม Skill Commands
 
 การตั้งค่า `enableSkillCommands` ใน `settings.json` ควบคุมว่า `/skill:name` จะปรากฏใน command discovery หรือไม่
 
@@ -57,7 +57,7 @@ disable-model-invocation: true
 
 หากมี skill ชื่อซ้ำกัน Pi จะเก็บ skill ที่ค้นพบก่อนและแสดง warning ตัวที่ซ้ำจะถูกข้าม
 
-## การ Reload Skills
+## :material-lightbulb: การ Reload Skills
 
 หลังจากแก้ไข skill ให้รัน:
 
@@ -65,7 +65,7 @@ disable-model-invocation: true
 /reload
 ```
 
-## ตัวอย่างการใช้งาน
+## :material-code-example: ตัวอย่างการใช้งาน
 
 ```text
 /skill:pdf-tools extract tables from report.pdf

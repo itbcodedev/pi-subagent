@@ -11,7 +11,7 @@ description: โครงสร้างและตัวอย่างโค�
 
 > ลิงก์นี้จะใช้งานได้หลังจาก push repo ขึ้น GitHub
 
-## โครงสร้างโปรเจกต์
+## :material-sitemap: โครงสร้างโปรเจกต์
 
 ```
 react-pi-agents/
@@ -54,7 +54,7 @@ npm run dev
 - Frontend: http://localhost:5173
 - Backend: http://localhost:3001
 
-## Backend ที่สำคัญ
+## :material-web: Backend ที่สำคัญ
 
 ไฟล์ `backend/src/server.ts`:
 
@@ -68,7 +68,7 @@ const { session } = await createAgentSession({
 await session.prompt(prompt);
 ```
 
-## Frontend ที่สำคัญ
+## :material-web: Frontend ที่สำคัญ
 
 ไฟล์ `frontend/src/api.ts`:
 
@@ -97,7 +97,7 @@ export async function sendPrompt(
 4. **Custom tools**: เพิ่ม tools เฉพาะของแอป
 5. **Project resources**: ตั้ง `cwd` เพื่อโหลด context ของโปรเจกต์
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - อย่า expose API key ไปยัง frontend
 - ควรมี rate limiting บน backend

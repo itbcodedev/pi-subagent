@@ -7,7 +7,7 @@ description: วิธีใช้ function calling เพื่อให้โ�
 
 Function calling ช่วยให้โมเดลสามารถเรียกใช้ฟังก์ชันที่คุณกำหนด เพื่อเข้าถึงระบบหรือข้อมูลภายนอก
 
-## กำหนด Functions
+## :material-tools: กำหนด Functions
 
 ```python
 response = client.responses.create(
@@ -34,7 +34,7 @@ response = client.responses.create(
 )
 ```
 
-## จัดการ Function Calls
+## :material-tools: จัดการ Function Calls
 
 ```python
 for output in response.output:
@@ -62,7 +62,7 @@ for output in response.output:
             print(second_response.output_text)
 ```
 
-## ฟังก์ชันตัวอย่าง
+## :material-code-example: ฟังก์ชันตัวอย่าง
 
 ```python
 def get_weather(location: str, unit: str = "celsius"):

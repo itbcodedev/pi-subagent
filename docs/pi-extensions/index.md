@@ -65,7 +65,7 @@ pi install --local git:github.com/<user>/<repo>
 
 ---
 
-## อัปเดตและถอนการติดตั้ง
+## :material-download: อัปเดตและถอนการติดตั้ง
 
 ```bash
 # อัปเดตทุก extension
@@ -92,7 +92,7 @@ pi remove npm:<package-name>
 
 ---
 
-## ตรวจสอบ Extensions ที่ติดตั้ง
+## :material-download: ตรวจสอบ Extensions ที่ติดตั้ง
 
 ```bash
 # แสดงรายการ package ที่ติดตั้ง

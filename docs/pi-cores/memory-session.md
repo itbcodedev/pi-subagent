@@ -52,7 +52,7 @@ Pi บันทึก session เป็นไฟล์ **JSONL** (JSON Lines) �
 
 ---
 
-## Session Tree
+## :material-database: Session Tree
 
 Pi ไม่ได้เก็บ session เป็นเส้นตรงธรรมดา แต่เป็น **ต้นไม้ (tree)**:
 
@@ -241,7 +241,7 @@ Agent: Compacted conversation history.
 
 ---
 
-## CLI Commands สำหรับ Session
+## :material-keyboard: CLI Commands สำหรับ Session
 
 ```bash
 # ทำต่อ session ล่าสุดในโฟลเดอร์นี้
@@ -316,7 +316,7 @@ You: Now implement password reset
 
 ---
 
-## สรุปคำสั่ง Session Memory
+## :material-keyboard: สรุปคำสั่ง Session Memory
 
 | คำสั่ง | หน้าที่ |
 |---|---|

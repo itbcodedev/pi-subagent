@@ -24,17 +24,17 @@ description: เอกสารสรุปสถาปัตยกรรมแ�
 
 ---
 
-## 2. Memory & Session Architecture (ระบบความจำและ Session)
+## :material-database: 2. Memory & Session Architecture (ระบบความจำและ Session)
 
 Pi ออกแบบให้ประวัติการสนทนาไม่ใช่แค่ข้อความเรียงต่อกันแบบเส้นตรง (Flat Transcript) แต่เป็น **โครงสร้างแบบต้นไม้ (Tree Structure)** ที่บันทึกแบบต่อท้าย (Append-only) ลงในไฟล์เดียว
 
-### โครงสร้างการจัดเก็บ (Storage & JSONL Format)
+### :material-sitemap: โครงสร้างการจัดเก็บ (Storage & JSONL Format)
 
 * **ตำแหน่งไฟล์:** บันทึกอัตโนมัติแยกตาม Working Directory ของแต่ละโปรเจกต์ที่:
 `~/.pi/agent/sessions/<encoded-working-directory>/<session_id>.jsonl`
 * **รูปแบบ JSONL:** แต่ละบรรทัดคือ 1 Entry (ข้อความผู้ใช้, คำตอบ AI, ผลลัพธ์ Tool หรือสรุป Branch) โดยแต่ละ Entry จะมี `id` และ `parentId` อ้างอิงถึงกัน ทำให้สามารถแตกแขนง (Branch) หรือย้อนกลับไปจุดใดก็ได้โดยไม่ลบประวัติเดิมทิ้ง
 
-### กลไกจัดการความจำ (Memory Layers)
+### :material-database: กลไกจัดการความจำ (Memory Layers)
 
 * **Short-term / Working Context:** ประวัติข้อความบนเส้นทาง (Branch) ปัจจุบันตั้งแต่ Root จนถึง Node ล่าสุด (`leafId`) ที่ถูกดึงมาสร้างเป็น Context ส่งให้ LLM
 * **Auto & Manual Compaction:** เมื่อขนาด Token ใกล้ถึงขีดจำกัดของโมเดล Pi จะสรุปบทสนทนาช่วงเก่าให้สั้นลง (เก็บเฉพาะเป้าหมาย, การตัดสินใจ และข้อจำกัดสำคัญ) เพื่อไม่ให้ Context ล้น
@@ -92,17 +92,17 @@ Pi ออกแบบให้ประวัติการสนทนาไ�
 
 ---
 
-## 2. Memory & Session Architecture (ระบบความจำและ Session)
+## :material-database: 2. Memory & Session Architecture (ระบบความจำและ Session)
 
 Pi ออกแบบให้ประวัติการสนทนาไม่ใช่แค่ข้อความเรียงต่อกันแบบเส้นตรง (Flat Transcript) แต่เป็น **โครงสร้างแบบต้นไม้ (Tree Structure)** ที่บันทึกแบบต่อท้าย (Append-only) ลงในไฟล์เดียว
 
-### โครงสร้างการจัดเก็บ (Storage & JSONL Format)
+### :material-sitemap: โครงสร้างการจัดเก็บ (Storage & JSONL Format)
 
 * **ตำแหน่งไฟล์:** บันทึกอัตโนมัติแยกตาม Working Directory ของแต่ละโปรเจกต์ที่:
 `~/.pi/agent/sessions/<encoded-working-directory>/<session_id>.jsonl`
 * **รูปแบบ JSONL:** แต่ละบรรทัดคือ 1 Entry (ข้อความผู้ใช้, คำตอบ AI, ผลลัพธ์ Tool หรือสรุป Branch) โดยแต่ละ Entry จะมี `id` และ `parentId` อ้างอิงถึงกัน ทำให้สามารถแตกแขนง (Branch) หรือย้อนกลับไปจุดใดก็ได้โดยไม่ลบประวัติเดิมทิ้ง
 
-### กลไกจัดการความจำ (Memory Layers)
+### :material-database: กลไกจัดการความจำ (Memory Layers)
 
 * **Short-term / Working Context:** ประวัติข้อความบนเส้นทาง (Branch) ปัจจุบันตั้งแต่ Root จนถึง Node ล่าสุด (`leafId`) ที่ถูกดึงมาสร้างเป็น Context ส่งให้ LLM
 * **Auto & Manual Compaction:** เมื่อขนาด Token ใกล้ถึงขีดจำกัดของโมเดล Pi จะสรุปบทสนทนาช่วงเก่าให้สั้นลง (เก็บเฉพาะเป้าหมาย, การตัดสินใจ และข้อจำกัดสำคัญ) เพื่อไม่ให้ Context ล้น

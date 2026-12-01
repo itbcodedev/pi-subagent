@@ -69,7 +69,7 @@ response = client.responses.create(
 )
 ```
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - โมเดลที่รองรับ vision เท่านั้น (เช่น gpt-4o, gpt-4o-mini)
 - ขนาดรูปภาพมีผลต่อ token count

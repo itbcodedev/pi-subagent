@@ -186,7 +186,7 @@ pi --continue
 
 ---
 
-## Project Trust คืออะไร
+## :material-shield-check: Project Trust คืออะไร
 
 เมื่อ Pi พบว่าโฟลเดอร์ปัจจุบันมี `.pi/` หรือ `.agents/` Pi จะถามว่า:
 

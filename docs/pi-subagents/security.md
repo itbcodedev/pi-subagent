@@ -7,13 +7,13 @@ description: แนวทางความปลอดภัยในการ�
 
 Subagent extension รัน process ของ Pi แยกออกจาก session หลัก โดยมี system prompt และ tool/model configuration ที่ถูก delegate ไป คุณต้องเข้าใจ security model ก่อนใช้งาน
 
-## ข้อควรระวังหลัก
+## :material-alert: ข้อควรระวังหลัก
 
 1. **Subagent เป็น process แยก** - แต่ยังคงทำงานด้วยสิทธิ์ของ user ที่รัน Pi
 2. **Project-local agents เป็น repo-controlled prompts** - ใครก็ตามที่ควบคุม repo สามารถสั่งให้ agent อ่านไฟล์ รันคำสั่ง หรือแก้ไขไฟล์ได้
 3. **Agent system prompts มีอำนาจสูง** - สามารถเปลี่ยนพฤติกรรมของ subagent ได้มาก
 
-## Agent Scope
+## :material-robot: Agent Scope
 
 | Scope | โหลด agent จาก | ความปลอดภัย |
 |---|---|---|
@@ -23,7 +23,7 @@ Subagent extension รัน process ของ Pi แยกออกจาก se
 
 > ค่าเริ่มต้นคือ `"user"` เพื่อความปลอดภัย
 
-## การยืนยันก่อนรัน Project Agents
+## :material-robot: การยืนยันก่อนรัน Project Agents
 
 เมื่อใช้ `agentScope: "both"` หรือ `"project"` ระบบจะถามก่อนรัน project-local agents เสมอ (เมื่อ `confirmProjectAgents: true`)
 
@@ -51,7 +51,7 @@ Pi จะไม่ถามในกรณีเหล่านี้:
 4. **ใช้ user-level agents เป็นค่าเริ่มต้น**
 5. **Review ผลลัพธ์จาก subagent ก่อนนำไปใช้**
 
-## การจำกัดสิทธิ์ของ Agent
+## :material-robot: การจำกัดสิทธิ์ของ Agent
 
 คุณสามารถจำกัด tools ที่ agent ใช้ได้ผ่าน frontmatter:
 
@@ -72,7 +72,7 @@ tools: read, grep, find, ls
 - หากไม่หยุดภายใน 5 วินาที จะส่ง SIGKILL
 - เก็บรักษา partial details และ usage ไว้
 
-## สรุป
+## :material-book-open: สรุป
 
 - ใช้ `agentScope: "user"` เป็นค่าเริ่มต้น
 - เปิด `agentScope: "both"` เฉพาะกับ repo ที่ไว้ใจได้

@@ -23,7 +23,7 @@ Global Skills อยู่ใน agent directory ของคุณ และใ
     └── SKILL.md
 ```
 
-## วิธีที่ 1: คัดลอก Skill ด้วยตัวเอง
+## :material-lightbulb: วิธีที่ 1: คัดลอก Skill ด้วยตัวเอง
 
 ```bash
 # สร้างโฟลเดอร์สำหรับ skill
@@ -33,11 +33,11 @@ mkdir -p ~/.pi/agent/skills/my-skill
 cp -r /path/to/my-skill/* ~/.pi/agent/skills/my-skill/
 ```
 
-## วิธีที่ 2: ติดตั้งผ่าน Pi Package (แนะนำ)
+## :material-download: วิธีที่ 2: ติดตั้งผ่าน Pi Package (แนะนำ)
 
 Skills ส่วนใหญ่ที่แพ็คเกจไว้สามารถติดตั้งได้โดยตรงผ่าน Pi package manager
 
-### ติดตั้งจาก npm
+### :material-download: ติดตั้งจาก npm
 
 ```bash
 pi install npm:<package-name>
@@ -50,7 +50,7 @@ pi install npm:@anthropic/skills
 pi install npm:pi-code-review
 ```
 
-### ติดตั้งจาก GitHub
+### :material-download: ติดตั้งจาก GitHub
 
 ```bash
 pi install git:github.com/<user>/<repo>
@@ -65,7 +65,7 @@ pi install git:github.com/badlogic/pi-skills
 
 Package จะถูกติดตั้งเป็น global โดยอัตโนมัติ และ skill จะถูกโหลดจาก conventional path ของ package
 
-## วิธีที่ 3: ระบุ path ใน settings.json
+## :material-tune: วิธีที่ 3: ระบุ path ใน settings.json
 
 เปิดหรือสร้างไฟล์ `~/.pi/agent/settings.json`:
 
@@ -81,7 +81,7 @@ Package จะถูกติดตั้งเป็น global โดยอั�
 
 Path สัมพัทธ์จะอ้างอิงจาก `~/.pi/agent/`
 
-## ตรวจสอบการติดตั้ง
+## :material-download: ตรวจสอบการติดตั้ง
 
 เปิด Pi ใหม่แล้วรัน:
 
@@ -95,17 +95,17 @@ Path สัมพัทธ์จะอ้างอิงจาก `~/.pi/agent/`
 /skill:my-skill
 ```
 
-## ข้อดีของ Global Skills
+## :material-lightbulb: ข้อดีของ Global Skills
 
 - ใช้ได้ทุกโปรเจกต์ทันที
 - ไม่ต้อง trust project
 - ไม่ปนเปื้อนใน repo
 
-## ตัวอย่าง Global Skills ที่ใช้บ่อย
+## :material-code-example: ตัวอย่าง Global Skills ที่ใช้บ่อย
 
 ต่อไปนี้เป็นตัวอย่าง skills ที่เหมาะกับการติดตั้งเป็น global เพราะใช้ได้กับหลายโปรเจกต์
 
-### ตัวอย่าง 1: Coding Style Helper
+### :material-code-example: ตัวอย่าง 1: Coding Style Helper
 
 ไฟล์: `~/.pi/agent/skills/coding-style/SKILL.md`
 
@@ -172,7 +172,7 @@ Guidelines:
 
 ---
 
-### ตัวอย่าง 3: Git Commit Helper
+### :material-code-example: ตัวอย่าง 3: Git Commit Helper
 
 ไฟล์: `~/.pi/agent/skills/git-commit/SKILL.md`
 
@@ -247,7 +247,7 @@ For each test, explain what is being verified.
 
 ---
 
-### ตัวอย่าง 5: Code Reviewer
+### :material-code-example: ตัวอย่าง 5: Code Reviewer
 
 ไฟล์: `~/.pi/agent/skills/code-reviewer/SKILL.md`
 
@@ -273,13 +273,13 @@ Output format:
 ## Critical
 - `file.ts:42` — issue and suggested fix
 
-## Warnings
+## :material-alert: Warnings
 - `file.ts:100` — issue and suggested fix
 
 ## Suggestions
 - `file.ts:150` — improvement idea
 
-## Summary
+## :material-book-open: Summary
 Overall assessment in 2-3 sentences.
 ```
 
@@ -328,7 +328,7 @@ For each endpoint include:
 
 ---
 
-## สรุปตำแหน่งไฟล์ Global Skills
+## :material-lightbulb: สรุปตำแหน่งไฟล์ Global Skills
 
 ```
 ~/.pi/agent/skills/
@@ -346,7 +346,7 @@ For each endpoint include:
     └── SKILL.md
 ```
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - Global skills ไม่ถูกแชร์ผ่าน repo ของโปรเจกต์
 - ต้องสำรองเองหรือ sync ระหว่างเครื่อง

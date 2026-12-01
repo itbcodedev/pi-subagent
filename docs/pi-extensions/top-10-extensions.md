@@ -55,7 +55,7 @@ pi --tools +tool_search
 
 ---
 
-## 4. OpenRouter Provider
+## :material-brain: 4. OpenRouter Provider
 
 เชื่อมต่อ Pi กับ OpenRouter เพื่อใช้งานโมเดลหลากหลายผ่าน OpenRouter API
 
@@ -115,7 +115,7 @@ pi install npm:pi-custom-tui
 
 ---
 
-## 10. LLM Router / Local Models
+## :material-brain: 10. LLM Router / Local Models
 
 เชื่อมต่อ Pi กับ local models ผ่าน llama.cpp หรือ Ollama
 
@@ -144,7 +144,7 @@ pi install npm:pi-custom-tui
 
 ---
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - Extensions สามารถรันโค้ดได้ ตรวจสอบแหล่งที่มาก่อนติดตั้ง
 - Project-local extensions ต้องได้รับ trust ก่อนใช้งาน

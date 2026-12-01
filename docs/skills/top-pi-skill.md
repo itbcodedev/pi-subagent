@@ -9,7 +9,7 @@ description: รวบรวม Pi Agent Skills ยอดนิยมจาก c
 > 
 > **หมายเหตุ:** Skills คือคำสั่ง/วิธีการทำงานที่สอน agent ให้ทำงานตามรูปแบบที่กำหนด ต่างจาก extensions ที่เพิ่มเครื่องมือใหม่ให้ agent
 
-## Top 11 Pi Agent Skills Every Developer Must Use
+## :material-lightbulb: Top 11 Pi Agent Skills Every Developer Must Use
 
 A few days ago, I wrote a full post on the [top 10 Pi Agent extensions](https://composio.dev/content/top-pi-extensions), so this is the follow-up.
 
@@ -57,7 +57,7 @@ One thing before you start installing stuff.
 
 You definitely do not need all of these. Pick the general-purpose ones that fit how you work, then add the stack-specific stuff when you actually need it.
 
-## How Pi Agent Skills Work?
+## :material-lightbulb: How Pi Agent Skills Work?
 
 Pi follows the Agent Skills format used across other coding agents. A skill is basically a folder containing a `SKILL.md` file with its name, description, and instructions.
 
@@ -117,7 +117,7 @@ It has around **217K stars**, making it the largest methodology-style repo on th
 
 > 💡 If you want one opinionated skill pack to shape how your agent approaches software development, this is probably the first one to look at.
 
-### Install
+### :material-download: Install
 
 Superpowers has native Pi support, so installation is just one command.
 
@@ -161,7 +161,7 @@ This one feels less like a single prompt and more like giving the agent a proper
 
 > 💡 I really like this one right after superpowers. Superpowers changes how the agent approaches logic. Impeccable changes how the frontend it ships actually looks.
 
-### Install
+### :material-download: Install
 
 Impeccable has its own installer and supports Pi directly.
 
@@ -185,7 +185,7 @@ After that, you can use the individual workflows as needed.
 
 *   Website [impeccable.style](https://impeccable.style/)
 
-## 3. Anthropic Agent Skills
+## :material-lightbulb: 3. Anthropic Agent Skills
 
 > ℹ️ Official skills for MCP development, web app testing, frontend work, skill creation, and more.
 
@@ -211,7 +211,7 @@ The repository has around **170K stars**.
 
 > 💡 You do not need the whole repo either. Just install the individual skills that are actually useful to you.
 
-### Install
+### :material-download: Install
 
 The easiest way to install Anthropic's skills for Pi is with the open skills installer.
 
@@ -229,7 +229,7 @@ If you only want something like `mcp-builder`, you can install it directly.
 
 *   Agent Skills standard [agentskills.io](https://agentskills.io/)
 
-## 4. mattpocock/skills
+## :material-lightbulb: 4. mattpocock/skills
 
 > ℹ️ Developer-focused skills for things like TDD from the TypeScript guy.
 
@@ -253,7 +253,7 @@ The repo is sitting around **116K stars**, with roughly 101K of those coming in 
 
 That is some insane growth.
 
-### Install
+### :material-download: Install
 
 Install the repo and select the skills you want for Pi.
 
@@ -301,7 +301,7 @@ It also has different intensity levels.
 
 It has around **100K stars**, and this is one of the skills here with proper Pi packaging.
 
-### Install
+### :material-download: Install
 
 `pi install npm:@dietrichgebert/ponytail`
 
@@ -317,7 +317,7 @@ Or
 
 *   Website [ponytail.dev](https://ponytail.dev/)
 
-## 6. addyosmani/agent-skills
+## :material-lightbulb: 6. addyosmani/agent-skills
 
 > ℹ️ Twenty-four engineering skills covering pretty much the whole software development lifecycle.
 
@@ -343,7 +343,7 @@ The repo has around 8**7K stars**.
 
 If something like Superpowers feels too opinionated, I really like this approach. Just pick the workflows you need and leave the rest.
 
-### Install
+### :material-download: Install
 
 Install the collection for Pi with
 
@@ -397,7 +397,7 @@ You also get different modes.
 
 > 💡 If you constantly tell your coding agent to "be concise", you can probably stop doing that after installing this.
 
-### Install
+### :material-download: Install
 
 Install Caveman directly for Pi with
 
@@ -443,7 +443,7 @@ It has around **59K stars**.
 
 > 💡 This one gets way more interesting once your repo becomes large enough that the agent spends half its time searching around for context.
 
-### Install
+### :material-download: Install
 
 Graphify has its own CLI, so install it first.
 
@@ -463,7 +463,7 @@ Then you can start using Graphify from the agent.
 
 *   GitHub [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
 
-## 9. vercel-labs/agent-skills
+## :material-lightbulb: 9. vercel-labs/agent-skills
 
 > ℹ️ React best practices and web design guidelines straight from Vercel.
 
@@ -489,7 +489,7 @@ The repo has around **27.5K stars**.
 
 > 💡 Framework and vendor skills are probably the easiest ones to choose. If you use the stack, install them. If you do not, skip them.
 
-### Install
+### :material-download: Install
 
 Install the Vercel skill collection for Pi with
 
@@ -507,7 +507,7 @@ Or just the web design guidelines
 
 *   GitHub [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
 
-## 10. trailofbits/skills
+## :material-lightbulb: 10. trailofbits/skills
 
 > ℹ️ Security auditing skills from an actual security firm.
 
@@ -535,7 +535,7 @@ That number is obviously smaller than some of the massive repos above, but for s
 
 > ⚠️ Security skills can still miss things. Treat them as another review layer, not a replacement for an actual security audit.
 
-### Install
+### :material-download: Install
 
 There are a lot of skills in this repo, so first see what is available.
 
@@ -553,7 +553,7 @@ For example
 
 *   GitHub [trailofbits/skills](https://github.com/trailofbits/skills)
 
-## 11. remotion-dev/skills
+## :material-lightbulb: 11. remotion-dev/skills
 
 > ℹ️ Teaches the agent how to build programmatic videos using React and Remotion.
 
@@ -579,7 +579,7 @@ The repo has around **3.4K stars**.
 
 If you never touch video, obviously skip it. But if you make demos, product videos, social clips, or automated video pipelines, it is genuinely useful.
 
-### Install
+### :material-download: Install
 
 Install the Remotion skills directly for Pi with
 

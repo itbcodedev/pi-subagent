@@ -43,9 +43,9 @@ description: สรุปคำสั่ง Pi สำหรับควบคุ
 
 ---
 
-## 2. Slash Commands
+## :material-keyboard: 2. Slash Commands
 
-### โมเดลและการตั้งค่า
+### :material-cog: โมเดลและการตั้งค่า
 
 | คำสั่ง | ผลลัพธ์ |
 |---|---|
@@ -55,7 +55,7 @@ description: สรุปคำสั่ง Pi สำหรับควบคุ
 | `/logout` | ออกจากระบบ provider |
 | `/settings` | เปิดการตั้งค่า |
 
-### Session
+### :material-database: Session
 
 | คำสั่ง | ผลลัพธ์ |
 |---|---|
@@ -109,9 +109,9 @@ description: สรุปคำสั่ง Pi สำหรับควบคุ
 
 ---
 
-## 4. Subagent Commands
+## :material-keyboard: 4. Subagent Commands
 
-### เรียก Subagent
+### :material-robot: เรียก Subagent
 
 | คำสั่ง | โหมด |
 |---|---|
@@ -119,7 +119,7 @@ description: สรุปคำสั่ง Pi สำหรับควบคุ
 | `Run 2 scouts in parallel: find models and find providers` | Parallel |
 | `Use a chain: scout then planner then worker` | Chain |
 
-### Workflow Prompts
+### :material-sitemap: Workflow Prompts
 
 | คำสั่ง | ผลลัพธ์ |
 |---|---|
@@ -203,7 +203,7 @@ description: สรุปคำสั่ง Pi สำหรับควบคุ
 
 ---
 
-## 10. Quick Reference การควบคุม Agent
+## :material-robot: 10. Quick Reference การควบคุม Agent
 
 ```text
 # เริ่มต้น

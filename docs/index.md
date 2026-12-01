@@ -14,7 +14,9 @@ description: คู่มือ Pi Dev ภาษาไทยสำหรับ�
 ## 1. Pi คืออะไร
 
 
-[https://pi.dev/](https://pi.dev/)
+- [https://pi.dev/](https://pi.dev/)
+- [https://docs.pi.dev/latest](https://docs.pi.dev/latest)
+
 Pi คือ **AI coding agent harness** ที่ทำงานบนเทอร์มินัล ช่วยให้คุณสั่งงาน AI ให้ตรวจสอบไฟล์ รันคำสั่ง แก้ไขโค้ด และทำงานหลายขั้นตอนในโปรเจกต์ของคุณได้
 
 จุดเด่นของ Pi:
@@ -85,7 +87,7 @@ pi --version
 
 ---
 
-## 4. เริ่มต้นใช้งานอย่างรวดเร็ว
+## :material-rocket-launch: 4. เริ่มต้นใช้งานอย่างรวดเร็ว
 
 ### 4.1 เปิด Pi ในโฟลเดอร์โปรเจกต์
 
@@ -341,7 +343,7 @@ pi auth check --provider <provider>
 
 > บน Windows/WSL อาจใช้ `Ctrl+Q` แทน `Alt+Enter` และ `Alt+Q` แทน `Alt+Up`
 
-### 6.4 รันคำสั่งเทอร์มินัลภายใน Pi
+### :material-keyboard: 6.4 รันคำสั่งเทอร์มินัลภายใน Pi
 
 ```text
 !git status
@@ -470,7 +472,7 @@ pi auth check --provider <provider>
 | `Shift+Tab` | cycle ระดับ thinking |
 | `Ctrl+T` | ซ่อน/แสดง thinking blocks |
 
-### 8.6 Sessions
+### :material-database: 8.6 Sessions
 
 | ปุ่ม | การทำงาน |
 |---|---|
@@ -545,7 +547,7 @@ Pi จะค้นหา `AGENTS.md` หรือ `CLAUDE.md` จาก:
 
 ---
 
-## 10. การเลือกโมเดลและ Provider
+## :material-brain: 10. การเลือกโมเดลและ Provider
 
 ### 10.1 วิธียืนยันตัวตน
 
@@ -557,7 +559,7 @@ Pi จะค้นหา `AGENTS.md` หรือ `CLAUDE.md` จาก:
 | Endpoint ที่เข้ากันได้ | ตั้งค่าใน `models.json` |
 | Provider ที่ไม่รองรับ | สร้าง provider extension |
 
-### 10.2 ตัวอย่างการตั้งค่า `models.json` สำหรับ Ollama
+### :material-cog: 10.2 ตัวอย่างการตั้งค่า `models.json` สำหรับ Ollama
 
 ```json
 {
@@ -619,7 +621,7 @@ Pi ใช้ credentials ตามลำดับนี้:
 
 ## 12. Environment Variables ที่สำคัญ
 
-### 12.1 ตั้งค่าการทำงานของ Pi
+### :material-cog: 12.1 ตั้งค่าการทำงานของ Pi
 
 | ตัวแปร | คำอธิบาย |
 |---|---|
@@ -631,7 +633,7 @@ Pi ใช้ credentials ตามลำดับนี้:
 | `PI_TELEMETRY` | เปิด/ปิด telemetry |
 | `PI_CODEMODE_MAX_WORKERS` | จำนวน codemode workers สูงสุด |
 
-### 12.2 Provider API Keys
+### :material-brain: 12.2 Provider API Keys
 
 ตัวอย่าง:
 - `ANTHROPIC_API_KEY`
@@ -641,7 +643,7 @@ Pi ใช้ credentials ตามลำดับนี้:
 - `COPILOT_GITHUB_TOKEN`
 - `TYPESAFE_API_KEY`
 
-### 12.3 Session Environment สำหรับ shell tools
+### :material-database: 12.3 Session Environment สำหรับ shell tools
 
 คำสั่งที่รันผ่าน `bash`/`powershell` จะได้รับ:
 
@@ -671,7 +673,7 @@ Pi ใช้ credentials ตามลำดับนี้:
 
 ---
 
-## 14. ความปลอดภัย
+## :material-shield-check: 14. ความปลอดภัย
 
 - Pi รันคำสั่งและแก้ไขไฟล์ด้วยสิทธิ์ของ process ที่รัน Pi
 - **Project trust** ควบคุมว่า Pi จะโหลด resources ระดับโปรเจกต์หรือไม่
@@ -703,7 +705,7 @@ nix profile remove pi
 
 ---
 
-## 16. ตัวอย่างการใช้งานทั่วไป
+## :material-code-example: 16. ตัวอย่างการใช้งานทั่วไป
 
 ```bash
 # เปิด Pi ในโปรเจกต์

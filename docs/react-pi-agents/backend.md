@@ -33,7 +33,7 @@ app.use(cors());
 app.use(express.json());
 ```
 
-## สร้าง Session
+## :material-database: สร้าง Session
 
 ```typescript
 const sessions = new Map<string, AgentSession>();
@@ -91,7 +91,7 @@ app.post('/api/sessions/:sessionId/prompt', async (req, res) => {
 });
 ```
 
-## เลือก Model
+## :material-brain: เลือก Model
 
 ```typescript
 const { session } = await createAgentSession({
@@ -101,7 +101,7 @@ const { session } = await createAgentSession({
 });
 ```
 
-## ใช้ Persistent Session
+## :material-database: ใช้ Persistent Session
 
 ```typescript
 import { createAgentSession } from '@earendil-works/pi-coding-agent';
@@ -110,7 +110,7 @@ import { createAgentSession } from '@earendil-works/pi-coding-agent';
 const { session } = await createAgentSession();
 ```
 
-## ตั้งค่า Working Directory
+## :material-cog: ตั้งค่า Working Directory
 
 ```typescript
 const { session } = await createAgentSession({
@@ -120,7 +120,7 @@ const { session } = await createAgentSession({
 
 ทำให้ Pi โหลด context files, settings, และ project resources จากโปรเจกต์นั้น
 
-## ปิด Session อย่างถูกต้อง
+## :material-database: ปิด Session อย่างถูกต้อง
 
 ```typescript
 process.on('SIGINT', async () => {
@@ -131,7 +131,7 @@ process.on('SIGINT', async () => {
 });
 ```
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - อย่า expose credentials ไปยัง frontend
 - ควร validate sessionId และ prompt

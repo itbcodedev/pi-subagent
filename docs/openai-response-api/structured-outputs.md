@@ -36,7 +36,7 @@ print(data)
 # {"name": "John", "age": 30}
 ```
 
-## ใช้ Pydantic Model
+## :material-brain: ใช้ Pydantic Model
 
 ```python
 from pydantic import BaseModel
@@ -61,7 +61,7 @@ person = Person.model_validate_json(response.output_text)
 print(person)
 ```
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - ต้องระบุ `"additionalProperties": false` ใน schema
 - ต้องระบุ `required` สำหรับทุก property

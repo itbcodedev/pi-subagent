@@ -62,7 +62,7 @@ Use worker to implement input validation for the API endpoints
 }
 ```
 
-### ตัวอย่างการใช้งานภายใน Pi
+### :material-code-example: ตัวอย่างการใช้งานภายใน Pi
 
 ```text
 Run 2 scouts in parallel: one to find models, one to find providers
@@ -72,7 +72,7 @@ Run 2 scouts in parallel: one to find models, one to find providers
 Run parallel review: review auth.ts, review api.ts, and review utils.ts
 ```
 
-### Output
+### :material-text: Output
 
 Pi จะแสดงสถานะของแต่ละ task แบบ real-time:
 
@@ -128,7 +128,7 @@ Chain: scout the auth module, then planner designs OAuth support, then worker im
 | `confirmProjectAgents` | `true` | ถามก่อนรัน project-local agents |
 | `cwd` | `.` | working directory สำหรับ single mode |
 
-### ตัวอย่างการใช้งานร่วมกับ Project Agents
+### :material-code-example: ตัวอย่างการใช้งานร่วมกับ Project Agents
 
 ```text
 Use project agents to audit this codebase (agentScope: both, confirmProjectAgents: true)

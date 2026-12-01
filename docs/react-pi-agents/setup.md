@@ -5,7 +5,7 @@ description: ขั้นตอนการสร้างโปรเจกต�
 
 # ตั้งค่าโปรเจกต์ React + Pi Agent
 
-## โครงสร้างโปรเจกต์
+## :material-sitemap: โครงสร้างโปรเจกต์
 
 ```
 my-pi-react-app/
@@ -31,7 +31,7 @@ cd my-pi-react-app
 npm init -y
 ```
 
-## 2. สร้าง React Frontend
+## :material-web: 2. สร้าง React Frontend
 
 ```bash
 npm create vite@latest frontend -- --template react-ts
@@ -43,7 +43,7 @@ npm create vite@latest frontend -- --template react-ts
 npx create-react-app frontend --template typescript
 ```
 
-## 3. สร้าง Node.js Backend
+## :material-web: 3. สร้าง Node.js Backend
 
 ```bash
 mkdir backend
@@ -115,7 +115,7 @@ npm install -D concurrently
 }
 ```
 
-## 5. ตั้งค่า Proxy (สำหรับ Development)
+## :material-cog: 5. ตั้งค่า Proxy (สำหรับ Development)
 
 ใน `frontend/vite.config.ts` เพิ่ม proxy:
 
@@ -136,7 +136,7 @@ export default defineConfig({
 });
 ```
 
-## 6. ตั้งค่า Credentials
+## :material-cog: 6. ตั้งค่า Credentials
 
 Pi SDK จะใช้ credentials จาก:
 - `~/.pi/agent/auth.json` (ถ้ามี)

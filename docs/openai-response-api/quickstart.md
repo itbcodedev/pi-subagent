@@ -11,13 +11,13 @@ description: เริ่มต้นใช้งาน OpenAI Responses API ด
 - มี API key ที่ใช้งานได้
 - ติดตั้ง Python และ `openai` package
 
-## 1. ติดตั้ง OpenAI SDK
+## :material-download: 1. ติดตั้ง OpenAI SDK
 
 ```bash
 pip install openai
 ```
 
-## 2. ตั้งค่า API Key
+## :material-cog: 2. ตั้งค่า API Key
 
 ```bash
 export OPENAI_API_KEY="your-api-key"
@@ -29,7 +29,7 @@ export OPENAI_API_KEY="your-api-key"
 OPENAI_API_KEY=your-api-key
 ```
 
-## 3. สร้าง Response แรก
+## :material-api: 3. สร้าง Response แรก
 
 ```python
 from openai import OpenAI
@@ -44,7 +44,7 @@ response = client.responses.create(
 print(response.output_text)
 ```
 
-## 4. ดูโครงสร้าง Response
+## :material-api: 4. ดูโครงสร้าง Response
 
 ```python
 print(response.id)

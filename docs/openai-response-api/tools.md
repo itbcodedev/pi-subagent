@@ -7,7 +7,7 @@ description: วิธีขยายความสามารถของโ�
 
 OpenAI Responses API รองรับทั้ง built-in tools และ custom tools ผ่าน function calling
 
-## Built-in Tools
+## :material-tools: Built-in Tools
 
 ### Web Search
 
@@ -44,7 +44,7 @@ response = client.responses.create(
 )
 ```
 
-## Custom Tools
+## :material-tools: Custom Tools
 
 นอกจาก built-in tools แล้ว คุณยังสร้าง custom tools ด้วย function calling ได้:
 
@@ -72,7 +72,7 @@ response = client.responses.create(
 )
 ```
 
-## เลือก Tools ตาม Use Case
+## :material-tools: เลือก Tools ตาม Use Case
 
 | Use Case | Tool |
 |---|---|
@@ -81,7 +81,7 @@ response = client.responses.create(
 | ควบคุมคอมพิวเตอร์ | `computer_use` |
 | เชื่อมต่อระบบภายนอก | custom `function` |
 
-## ข้อควรระวัง
+## :material-alert: ข้อควรระวัง
 
 - Built-in tools อาจมีค่าใช้จ่ายเพิ่มเติม
 - ตรวจสอบการเข้าถึงข้อมูลของ custom tools

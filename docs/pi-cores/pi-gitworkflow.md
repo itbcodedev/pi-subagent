@@ -82,7 +82,7 @@ git checkout -b pi/feature-x
 
 ---
 
-## 4. Commit การเปลี่ยนแปลงที่ Pi ทำ
+## :material-source-branch: 4. Commit การเปลี่ยนแปลงที่ Pi ทำ
 
 หลังจาก Pi ทำงานเสร็จ ตรวจสอบและ commit:
 
@@ -155,7 +155,7 @@ git reset --hard abc1234
 
 ---
 
-## 6. ดู Diff ระหว่าง Commit
+## :material-source-branch: 6. ดู Diff ระหว่าง Commit
 
 ```bash
 # Diff ระหว่าง commit กับปัจจุบัน
@@ -192,7 +192,7 @@ git stash pop
 
 ---
 
-## 8. ใช้ Pi ร่วมกับ Pull Request Workflow
+## :material-sitemap: 8. ใช้ Pi ร่วมกับ Pull Request Workflow
 
 ### ขั้นตอนทั่วไป
 
@@ -260,7 +260,7 @@ You: Try approach B instead
 
 ---
 
-## 10. Rollback Code + Session Memory
+## :material-database: 10. Rollback Code + Session Memory
 
 หากต้องการ rollback code และเริ่ม session ใหม่:
 
@@ -357,7 +357,7 @@ pi
 
 ---
 
-## 12. คำสั่ง Git ที่ใช้บ่อยกับ Pi
+## :material-keyboard: 12. คำสั่ง Git ที่ใช้บ่อยกับ Pi
 
 | คำสั่ง | ใช้เมื่อ |
 |---|---|
@@ -386,7 +386,7 @@ pi
 
 ---
 
-## 14. สรุป
+## :material-book-open: 14. สรุป
 
 การใช้ Pi ร่วมกับ Git workflow ทำให้คุณ:
 

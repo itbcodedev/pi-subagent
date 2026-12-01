@@ -52,7 +52,7 @@ response = client.responses.create(
 | `frequency_penalty` | ลดการซ้ำ |
 | `presence_penalty` | ส่งเสริมหัวข้อใหม่ |
 
-## รับ Output แบบ Stream
+## :material-text: รับ Output แบบ Stream
 
 ```python
 stream = client.responses.create(
@@ -66,7 +66,7 @@ for event in stream:
         print(event.delta, end="")
 ```
 
-## Output Structure
+## :material-text: Output Structure
 
 ```python
 print(response.output)

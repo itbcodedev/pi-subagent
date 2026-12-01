@@ -7,7 +7,7 @@ description: วิธีสร้าง Pi Skill ตั้งแต่โคร
 
 Skill เป็นโฟลเดอร์ที่มีไฟล์ `SKILL.md` เป็นหลัก สามารถมีไฟล์ประกอบเช่น scripts, references, assets
 
-## โครงสร้างพื้นฐาน
+## :material-sitemap: โครงสร้างพื้นฐาน
 
 ```
 my-skill/
@@ -20,7 +20,7 @@ my-skill/
     └── template.json
 ```
 
-## รูปแบบไฟล์ SKILL.md
+## :material-lightbulb: รูปแบบไฟล์ SKILL.md
 
 ```markdown
 ---
@@ -59,7 +59,7 @@ Run `scripts/helper.sh` when needed.
 - ความยาวสูงสุด 64 ตัวอักษร
 - ควรให้ชื่อโฟลเดอร์ตรงกับชื่อ skill
 
-## ตัวอย่าง Skill: PDF Tools
+## :material-code-example: ตัวอย่าง Skill: PDF Tools
 
 ```
 pdf-tools/
@@ -84,7 +84,7 @@ Read `references/formats.md` before converting a document.
 Run scripts relative to this skill directory.
 ```
 
-## การอ้างอิงไฟล์ภายใน Skill
+## :material-lightbulb: การอ้างอิงไฟล์ภายใน Skill
 
 ใช้ path สัมพัทธ์จากโฟลเดอร์ skill:
 
@@ -95,14 +95,14 @@ Run `scripts/extract.sh input.pdf`.
 
 Pi จะบอก model ว่า skill อยู่ที่ไหน เพื่อให้ resolve path ได้ถูกต้อง
 
-## การทดสอบ Skill
+## :material-lightbulb: การทดสอบ Skill
 
 1. วาง skill ใน `~/.pi/agent/skills/` หรือ `.pi/skills/`
 2. เปิด Pi แล้วรัน `/reload`
 3. ทดสอบด้วย `/skill:my-skill <task>`
 4. ตรวจสอบ startup diagnostics ว่า skill ถูกโหลดหรือไม่
 
-## การแชร์ Skill
+## :material-lightbulb: การแชร์ Skill
 
 - ผ่าน **Pi Package**: บรรจุ skill ใน package แล้วติดตั้งผ่าน `pi install`
 - ผ่าน **Git repo**: ให้คนอื่นคัดลอกไปยัง skills directory

@@ -38,9 +38,9 @@ Be specific about output format and strategy.
 | `tools` | string หรือ array | รายการ tools ที่ agent นี้ใช้ได้ |
 | `model` | string | โมเดลที่ใช้ หากไม่ระบุจะสืบทอดจาก session หลัก |
 
-## ตัวอย่าง Agent Definitions
+## :material-code-example: ตัวอย่าง Agent Definitions
 
-### Scout Agent
+### :material-robot: Scout Agent
 
 ```markdown
 ---
@@ -66,14 +66,14 @@ List with exact line ranges:
 ## Key Code
 Critical types, interfaces, or functions
 
-## Architecture
+## :material-sitemap: Architecture
 Brief explanation of how pieces connect
 
 ## Start Here
 Which file to look at first and why
 ```
 
-### Planner Agent
+### :material-robot: Planner Agent
 
 ```markdown
 ---
@@ -105,7 +105,7 @@ Numbered steps, small and actionable.
 Anything to watch out for.
 ```
 
-### Reviewer Agent
+### :material-robot: Reviewer Agent
 
 ```markdown
 ---
@@ -127,17 +127,17 @@ Output format:
 ## Critical (must fix)
 - `file.ts:42` - Issue description
 
-## Warnings (should fix)
+## :material-alert: Warnings (should fix)
 - `file.ts:100` - Issue description
 
 ## Suggestions (consider)
 - `file.ts:150` - Improvement idea
 
-## Summary
+## :material-book-open: Summary
 Overall assessment in 2-3 sentences.
 ```
 
-### Worker Agent
+### :material-robot: Worker Agent
 
 ```markdown
 ---
@@ -158,11 +158,11 @@ What was done.
 ## Files Changed
 - `path/to/file.ts` - what changed
 
-## Notes (if any)
+## :material-alert: Notes (if any)
 Anything the main agent should know.
 ```
 
-## การระบุ Tools
+## :material-tools: การระบุ Tools
 
 Tools สามารถระบุได้ 2 รูปแบบ:
 
@@ -178,6 +178,6 @@ tools:
   - write
 ```
 
-## การ Override Agent
+## :material-robot: การ Override Agent
 
 หากใช้ `agentScope: "both"` แล้วมี agent ชื่อซ้ำกันใน user-level และ project-level จะใช้ project-level agent ทับ user-level agent

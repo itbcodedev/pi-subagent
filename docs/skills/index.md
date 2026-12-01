@@ -9,7 +9,7 @@ description: ภาพรวมการใช้งาน Pi Skills ควา�
 
 **Skills** ให้คำสั่งเฉพาะทางและไฟล์ประกอบแก่ Pi สำหรับงานประเภทต่าง ๆ Skill จะถูกโหลดเฉพาะเมื่องานนั้น ๆ ต้องใช้ ทำให้ context หลักไม่รก
 
-## Global vs Project Skills
+## :material-lightbulb: Global vs Project Skills
 
 | ระดับ | ตำแหน่งที่เก็บ | ใช้เมื่อ | ต้อง Project Trust ไหม |
 |---|---|---|---|
