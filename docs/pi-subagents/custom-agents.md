@@ -92,7 +92,7 @@ Which file to look at first and why.
 
 ---
 
-## :material-code-example: ตัวอย่าง Custom Agents
+## :material-code-block-tags: ตัวอย่าง Custom Agents
 
 ### :material-robot: 1. Scout Agent
 

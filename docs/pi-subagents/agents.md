@@ -38,7 +38,7 @@ Be specific about output format and strategy.
 | `tools` | string หรือ array | รายการ tools ที่ agent นี้ใช้ได้ |
 | `model` | string | โมเดลที่ใช้ หากไม่ระบุจะสืบทอดจาก session หลัก |
 
-## :material-code-example: ตัวอย่าง Agent Definitions
+## :material-code-block-tags: ตัวอย่าง Agent Definitions
 
 ### :material-robot: Scout Agent
 

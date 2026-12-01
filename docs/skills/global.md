@@ -101,11 +101,11 @@ Path สัมพัทธ์จะอ้างอิงจาก `~/.pi/agent/`
 - ไม่ต้อง trust project
 - ไม่ปนเปื้อนใน repo
 
-## :material-code-example: ตัวอย่าง Global Skills ที่ใช้บ่อย
+## :material-code-block-tags: ตัวอย่าง Global Skills ที่ใช้บ่อย
 
 ต่อไปนี้เป็นตัวอย่าง skills ที่เหมาะกับการติดตั้งเป็น global เพราะใช้ได้กับหลายโปรเจกต์
 
-### :material-code-example: ตัวอย่าง 1: Coding Style Helper
+### :material-code-block-tags: ตัวอย่าง 1: Coding Style Helper
 
 ไฟล์: `~/.pi/agent/skills/coding-style/SKILL.md`
 
@@ -172,7 +172,7 @@ Guidelines:
 
 ---
 
-### :material-code-example: ตัวอย่าง 3: Git Commit Helper
+### :material-code-block-tags: ตัวอย่าง 3: Git Commit Helper
 
 ไฟล์: `~/.pi/agent/skills/git-commit/SKILL.md`
 
@@ -247,7 +247,7 @@ For each test, explain what is being verified.
 
 ---
 
-### :material-code-example: ตัวอย่าง 5: Code Reviewer
+### :material-code-block-tags: ตัวอย่าง 5: Code Reviewer
 
 ไฟล์: `~/.pi/agent/skills/code-reviewer/SKILL.md`
 

@@ -15,7 +15,7 @@ OpenAI Responses API คืออินเทอร์เฟซขั้นส�
 - **Function calling**: เชื่อมต่อโมเดลกับระบบและข้อมูลภายนอก
 - **Extensible**: ขยายความสามารถของโมเดลได้ด้วย custom tools
 
-## หัวข้อที่ครอบคลุม
+## หัวข้อที่ครอบคลุม ตาม API
 
 - [Quickstart](quickstart.md)
 - [Text Inputs and Outputs](text-inputs.md)
@@ -25,7 +25,14 @@ OpenAI Responses API คืออินเทอร์เฟซขั้นส�
 - [Conversation State](conversation-state.md)
 - [Extend Models with Tools](tools.md)
 
-## :material-code-example: ตัวอย่างพื้นฐาน
+
+## เรียนรู้เพิ่ม
+
+- [Function Calling: Advance](advance-patterns.md)
+- [Open SDK](agent-sdk.md)
+- [Open SDK Advance](agent-sdk-advance.md)
+
+## :material-code-block-tags: ตัวอย่างพื้นฐาน
 
 ```python
 from openai import OpenAI

@@ -62,7 +62,7 @@ Use worker to implement input validation for the API endpoints
 }
 ```
 
-### :material-code-example: ตัวอย่างการใช้งานภายใน Pi
+### :material-code-block-tags: ตัวอย่างการใช้งานภายใน Pi
 
 ```text
 Run 2 scouts in parallel: one to find models, one to find providers
@@ -128,7 +128,7 @@ Chain: scout the auth module, then planner designs OAuth support, then worker im
 | `confirmProjectAgents` | `true` | ถามก่อนรัน project-local agents |
 | `cwd` | `.` | working directory สำหรับ single mode |
 
-### :material-code-example: ตัวอย่างการใช้งานร่วมกับ Project Agents
+### :material-code-block-tags: ตัวอย่างการใช้งานร่วมกับ Project Agents
 
 ```text
 Use project agents to audit this codebase (agentScope: both, confirmProjectAgents: true)

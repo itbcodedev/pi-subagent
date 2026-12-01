@@ -708,7 +708,7 @@ nix profile remove pi
 
 ---
 
-## :material-code-example: 16. ตัวอย่างการใช้งานทั่วไป
+## :material-code-block-tags: 16. ตัวอย่างการใช้งานทั่วไป
 
 ```bash
 # เปิด Pi ในโปรเจกต์

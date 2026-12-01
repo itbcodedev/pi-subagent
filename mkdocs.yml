@@ -9,6 +9,9 @@ edit_uri: edit/main/docs/
 theme:
   name: materialx
   language: th
+  font:
+    text: Sarabun
+    code: Fira Code
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -101,6 +104,9 @@ nav:
       - openai-response-api/image-inputs.md
       - openai-response-api/structured-outputs.md
       - openai-response-api/function-calling.md
+      - openai-response-api/advance-patterns.md
+      - openai-response-api/agent-sdk.md
+      - openai-response-api/agent-sdk-advance.md
       - openai-response-api/conversation-state.md
       - openai-response-api/tools.md
   - React + Pi Agent:

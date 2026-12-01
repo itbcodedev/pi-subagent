@@ -59,7 +59,7 @@ Run `scripts/helper.sh` when needed.
 - ความยาวสูงสุด 64 ตัวอักษร
 - ควรให้ชื่อโฟลเดอร์ตรงกับชื่อ skill
 
-## :material-code-example: ตัวอย่าง Skill: PDF Tools
+## :material-code-block-tags: ตัวอย่าง Skill: PDF Tools
 
 ```
 pdf-tools/
@@ -84,7 +84,7 @@ Read `references/formats.md` before converting a document.
 Run scripts relative to this skill directory.
 ```
 
-## :material-code-example: ตัวอย่าง Skill จาก Production: Code Review
+## :material-code-block-tags: ตัวอย่าง Skill จาก Production: Code Review
 
 นี่คือตัวอย่าง skill จริงจาก production skill collection สำหรับการ review โค้ด:
 

@@ -65,7 +65,7 @@ disable-model-invocation: true
 /reload
 ```
 
-## :material-code-example: ตัวอย่างการใช้งาน
+## :material-code-block-tags: ตัวอย่างการใช้งาน
 
 ```text
 /skill:pdf-tools extract tables from report.pdf
