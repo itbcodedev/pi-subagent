@@ -69,6 +69,7 @@ nav:
       - skills/project.md
       - skills/creating.md
       - skills/usage.md
+      - skills/top-pi-skill.md
   - Pi Subagents:
       - pi-subagents/index.md
       - pi-subagents/installation.md
