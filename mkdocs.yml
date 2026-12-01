@@ -62,6 +62,12 @@ extra:
 
 nav:
   - หน้าหลัก: index.md
+  - Pi Skills:
+      - skills/index.md
+      - skills/global.md
+      - skills/project.md
+      - skills/creating.md
+      - skills/usage.md
   - Pi Subagents:
       - pi-subagents/index.md
       - pi-subagents/installation.md
