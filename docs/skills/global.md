@@ -33,12 +33,34 @@ mkdir -p ~/.pi/agent/skills/my-skill
 cp -r /path/to/my-skill/* ~/.pi/agent/skills/my-skill/
 ```
 
-## วิธีที่ 2: ติดตั้งผ่าน Pi Package
+## วิธีที่ 2: ติดตั้งผ่าน Pi Package (แนะนำ)
 
-หาก skill มาในรูปแบบ Pi package:
+Skills ส่วนใหญ่ที่แพ็คเกจไว้สามารถติดตั้งได้โดยตรงผ่าน Pi package manager
+
+### ติดตั้งจาก npm
 
 ```bash
-pi install npm:@example/pi-skills
+pi install npm:<package-name>
+```
+
+ตัวอย่าง:
+
+```bash
+pi install npm:@anthropic/skills
+pi install npm:pi-code-review
+```
+
+### ติดตั้งจาก GitHub
+
+```bash
+pi install git:github.com/<user>/<repo>
+```
+
+ตัวอย่าง:
+
+```bash
+pi install git:github.com/anthropics/skills
+pi install git:github.com/badlogic/pi-skills
 ```
 
 Package จะถูกติดตั้งเป็น global โดยอัตโนมัติ และ skill จะถูกโหลดจาก conventional path ของ package

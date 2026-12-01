@@ -41,7 +41,10 @@ description: ภาพรวมการใช้งาน Pi Skills ควา�
 
 ## ขั้นตอนด่วน
 
-1. [ติดตั้ง Skill แบบ Global](global.md)
-2. [ติดตั้ง Skill แบบ Project](project.md)
-3. [สร้าง Skill เอง](creating.md)
-4. [ใช้งาน Skills](usage.md)
+1. **ติดตั้งจาก package ที่มีอยู่** (ง่ายที่สุด)
+   - Global: `pi install npm:<package-name>`
+   - Project: `pi install --local npm:<package-name>`
+2. [ติดตั้ง Skill แบบ Global ด้วยตนเอง](global.md)
+3. [ติดตั้ง Skill แบบ Project ด้วยตนเอง](project.md)
+4. [สร้าง Skill เอง](creating.md)
+5. [ใช้งาน Skills](usage.md)

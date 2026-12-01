@@ -82,15 +82,40 @@ Trust project-local resources?
 
 ## การติดตั้งผ่าน Pi Package แบบ Local
 
+Skills ส่วนใหญ่ที่แพ็คเกจไว้สามารถติดตั้งในระดับโปรเจกต์ได้
+
+### ติดตั้งจาก npm
+
 ```bash
 cd /path/to/my-project
-pi install --local npm:@example/pi-skills
+pi install --local npm:<package-name>
 ```
 
-หรือ:
+ตัวอย่าง:
 
 ```bash
-pi install -l npm:@example/pi-skills
+pi install --local npm:@anthropic/skills
+pi install --local npm:pi-code-review
+```
+
+### ติดตั้งจาก GitHub
+
+```bash
+cd /path/to/my-project
+pi install --local git:github.com/<user>/<repo>
+```
+
+ตัวอย่าง:
+
+```bash
+pi install --local git:github.com/anthropics/skills
+pi install --local git:github.com/badlogic/pi-skills
+```
+
+หรือใช้ shorthand:
+
+```bash
+pi install -l npm:<package-name>
 ```
 
 คำสั่งนี้จะบันทึกที่ `.pi/settings.json` ภายในโปรเจกต์
