@@ -35,7 +35,7 @@ Pi SDK ทำงานบน **Node.js หรือ Bun** เท่านั้�
 1. [ตั้งค่าโปรเจกต์](setup.md) — สร้าง React app และ backend
 2. [สร้าง Backend](backend.md) — เชื่อมต่อ Pi SDK และ expose API
 3. [สร้าง Frontend](frontend.md) — สร้าง UI และเรียก API
-4. [ตัวอย่างเต็ม](full-example.md) — ดูโค้ดตัวอย่างทั้งหมด
+4. [ตัวอย่างเต็ม](full-example.md) — ดูโค้ดตัวอย่างทั้งหมด หรือ [ดูโค้ดต้นฉบับบน GitHub](https://github.com/YOUR_USERNAME/pi-subagent/tree/main/react-pi-agents)
 
 ## สิ่งที่ต้องรู้ก่อน
 
