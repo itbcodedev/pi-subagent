@@ -1,0 +1,7 @@
+docs: update homepage and guides with images, add embedded app screenshot
+
+- Add Pi Dev and OpenRouter images to homepage
+- Explain @ file reference syntax in homepage
+- Add architecture diagram image to React + Pi Agent guide
+- Add workflow diagram image to Git workflow guide
+- Include additional embedded app screenshot

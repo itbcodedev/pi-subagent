@@ -1,5 +1,7 @@
 :newspaper: **สรุปสั้น ๆ:** ใช้ Pi คู่กับ Git workflow โดยให้ Pi ทำงานบน working directory ที่มี Git repo Pi จะเห็นการเปลี่ยนแปลงไฟล์และสามารถ rollback ไปยัง commit ใดก็ได้ผ่านคำสั่ง Git ทำให้ session memory และ code history ทำงานร่วมกันได้อย่างปลอดภัย
 
+![](./images/pi-git.jpg)
+
 # ใช้งาน Pi ร่วมกับ Git Workflow
 
 Pi ทำงานได้ดีที่สุดเมื่อรันใน Git repository ที่มีการ version control เพราะ:

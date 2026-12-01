@@ -11,18 +11,7 @@ Pi SDK ทำงานบน **Node.js หรือ Bun** เท่านั้�
 
 ## Architecture ที่แนะนำ
 
-```
-┌─────────────────┐      HTTP/WebSocket       ┌─────────────────────┐
-│  React Frontend │  ◀────────────────────▶   │  Node.js Backend    │
-│  (TypeScript)   │                           │  (Pi SDK)           │
-└─────────────────┘                           └─────────────────────┘
-                                                        │
-                                                        ▼
-                                               ┌─────────────────┐
-                                               │  Pi Agent       │
-                                               │  (models/tools) │
-                                               └─────────────────┘
-```
+![](./images/pi-embeded.jpg)
 
 ## ส่วนประกอบหลัก
 

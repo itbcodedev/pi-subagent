@@ -3,6 +3,8 @@ title: คู่มือการใช้งาน Pi Dev
 description: คู่มือ Pi Dev ภาษาไทยสำหรับนักพัฒนา ครอบคลุมการติดตั้ง คำสั่ง CLI การใช้งาน interactive และการตั้งค่า
 ---
 
+![](./images/pidev.png)
+
 # คู่มือการใช้งาน Pi Dev
 
 > เอกสารนี้รวบรวมคำสั่งและวิธีติดตั้ง Pi agent harness สำหรับนักพัฒนา แปล/เรียบเรียงจากเอกสารหลักของ Pi ภาษาอังกฤษ
@@ -11,6 +13,8 @@ description: คู่มือ Pi Dev ภาษาไทยสำหรับ�
 
 ## 1. Pi คืออะไร
 
+
+[https://pi.dev/](https://pi.dev/)
 Pi คือ **AI coding agent harness** ที่ทำงานบนเทอร์มินัล ช่วยให้คุณสั่งงาน AI ให้ตรวจสอบไฟล์ รันคำสั่ง แก้ไขโค้ด และทำงานหลายขั้นตอนในโปรเจกต์ของคุณได้
 
 จุดเด่นของ Pi:
@@ -111,12 +115,26 @@ Pi จะใช้โฟลเดอร์นี้เป็น working director
 /model
 ```
 
+![](./images/openrouter.png)
+[https://openrouter.ai/](https://openrouter.ai/)
+
+
 ### 4.3 สั่งงาน Pi
 
 ตัวอย่างคำสั่ง:
 ```text
 Summarize @meeting-notes.md and save the action items to action-items.md
 ```
+
+สัญลักษณ์ **`@`** ในคำสั่งของ AI Coding Agent (เช่น Pi, Claude Code, Cursor) ทำหน้าที่เป็น **File Reference / Context Inclusion (การอ้างอิงและแนบไฟล์เข้าสู่บริบททันที)**
+
+การทำงานของ `@meeting-notes.md` ในคำสั่งนี้ แบ่งออกเป็น 3 ส่วนหลัก:
+
+* **Auto-complete / Fuzzy File Search:** เมื่อพิมพ์ `@` ตามด้วยชื่อไฟล์ ระบบจะค้นหาไฟล์ใน Working Directory ปัจจุบันขึ้นมาให้เลือกอย่างรวดเร็วโดยไม่ต้องพิมพ์ Path เต็มด้วยตัวเอง
+* **Direct Context Injection (ดึงเนื้อหาแนบเข้า Prompt ทันที):** ก่อนส่งคำสั่งไปยัง LLM ตัว Agent จะอ่านเนื้อหาทั้งหมดของ `meeting-notes.md` แล้วแทรกเข้าไปใน Prompt รอบแรกเลย ทำให้โมเดลเห็นข้อมูลทันทีโดย **ไม่ต้องเสียรอบ (Turn) เรียกใช้ Tool `read` เอง**
+* **แยกแยะไฟล์อินพุตกับเอาต์พุต:**
+* `@meeting-notes.md` = **ไฟล์ต้นทางที่มีอยู่แล้ว** (สั่งให้อ่านและแนบเนื้อหามาทันที)
+* `action-items.md` (ไม่มี `@`) = **ชื่อไฟล์ปลายทางที่ยังไม่มีอยู่** (ระบุเป็นข้อความปกติเพื่อให้ Agent ใช้ Tool `write` สร้างไฟล์ใหม่ขึ้นมาภายหลัง)
 
 ```text
 Explain how this repository is structured and how to run its checks
