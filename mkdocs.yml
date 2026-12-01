@@ -65,6 +65,7 @@ nav:
   - ความหมายของ Project: project-scope.md
   - Pi Core:
       - pi-cores/pi-core.md
+      - pi-cores/memory-session.md
   - Pi Skills:
       - skills/index.md
       - skills/global.md
