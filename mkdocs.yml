@@ -70,6 +70,7 @@ nav:
       - skills/creating.md
       - skills/usage.md
       - skills/top-pi-skill.md
+      - skills/cheat-sheet.md
   - Pi Subagents:
       - pi-subagents/index.md
       - pi-subagents/installation.md
