@@ -62,12 +62,6 @@ extra:
 
 nav:
   - หน้าหลัก: index.md
-  - Pi Skills:
-      - skills/index.md
-      - skills/global.md
-      - skills/project.md
-      - skills/creating.md
-      - skills/usage.md
   - Pi Subagents:
       - pi-subagents/index.md
       - pi-subagents/installation.md
@@ -76,4 +70,4 @@ nav:
       - pi-subagents/workflows.md
       - pi-subagents/security.md
 
-copyright: Copyright &copy; 2024 Pi Dev Manual
+copyright: Copyright &copy; 2026 Sawangpong muadphet
