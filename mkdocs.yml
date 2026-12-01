@@ -66,6 +66,7 @@ nav:
   - Pi Core:
       - pi-cores/pi-core.md
       - pi-cores/memory-session.md
+      - pi-cores/pi-gitworkflow.md
   - Pi Skills:
       - skills/index.md
       - skills/global.md
