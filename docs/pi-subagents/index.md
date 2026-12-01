@@ -5,6 +5,9 @@ description: ภาพรวม Pi Subagents วิธีมอบหมาย�
 
 :white_check_mark: **ติดตั้งได้แล้ว:** Pi Subagent มีให้ใช้งานในรูปแบบ package ที่ [https://pi.dev/packages/pi-sub-agent](https://pi.dev/packages/pi-sub-agent) สามารถติดตั้งได้ทั้งแบบ global และ local ตามโปรเจกต์
 
+# github   
+- [https://github.com/nicobailon/pi-subagents](https://github.com/nicobailon/pi-subagents)
+
 # การใช้งาน Pi Subagents
 
 Pi Subagents ช่วยให้คุณ **มอบหมายงานให้กับ agent ย่อย (subagent)** ที่มี context window แยกออกจากกัน แต่ละ subagent ทำงานใน process ของ Pi เอง ทำให้สามารถทำงานหลายอย่างพร้อมกัน หรือแบ่งงานซับซ้อนออกเป็นขั้นตอนได้

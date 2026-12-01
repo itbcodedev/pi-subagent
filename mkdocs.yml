@@ -73,6 +73,7 @@ nav:
       - pi-subagents/index.md
       - pi-subagents/installation.md
       - pi-subagents/agents.md
+      - pi-subagents/custom-agents.md
       - pi-subagents/modes.md
       - pi-subagents/workflows.md
       - pi-subagents/security.md
