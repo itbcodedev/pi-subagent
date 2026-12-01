@@ -3,6 +3,8 @@ title: คู่มือการใช้งาน Pi Extensions
 description: วิธีติดตั้ง ใช้งาน และสร้าง Pi Extensions เพื่อเพิ่มความสามารถให้กับ Pi agent
 ---
 
+![](./images/pi-extension1.jpg)
+
 # คู่มือการใช้งาน Pi Extensions
 
 Pi Extensions คือ **TypeScript modules** ที่เพิ่มความสามารถให้กับ Pi agent เช่น:

@@ -3,6 +3,8 @@ title: การใช้งาน Pi Agent ใน React + TypeScript App
 description: ภาพรวมการสร้าง React TypeScript application ที่เชื่อมต่อกับ Pi agent ผ่าน Node.js backend
 ---
 
+![](./images/react-app-agent.jpg)
+
 # การใช้งาน Pi Agent ใน React + TypeScript App
 
 Pi SDK ทำงานบน **Node.js หรือ Bun** เท่านั้น ดังนั้น React app ที่รันบน browser ไม่สามารถเรียก Pi SDK โดยตรงได้ เราจึงต้องสร้าง **backend** เป็นตัวกลาง

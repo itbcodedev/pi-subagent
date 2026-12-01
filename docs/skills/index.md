@@ -3,6 +3,8 @@ title: การใช้งาน Skills ใน Pi
 description: ภาพรวมการใช้งาน Pi Skills ความแตกต่างระหว่าง Global Skills และ Project Skills
 ---
 
+![](./images/pi-agent1.jpg)
+
 # การใช้งาน Skills ใน Pi
 
 **Skills** ให้คำสั่งเฉพาะทางและไฟล์ประกอบแก่ Pi สำหรับงานประเภทต่าง ๆ Skill จะถูกโหลดเฉพาะเมื่องานนั้น ๆ ต้องใช้ ทำให้ context หลักไม่รก
