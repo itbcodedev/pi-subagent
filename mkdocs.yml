@@ -62,5 +62,12 @@ extra:
 
 nav:
   - หน้าหลัก: index.md
+  - Pi Subagents:
+      - pi-subagents/index.md
+      - pi-subagents/installation.md
+      - pi-subagents/agents.md
+      - pi-subagents/modes.md
+      - pi-subagents/workflows.md
+      - pi-subagents/security.md
 
 copyright: Copyright &copy; 2024 Pi Dev Manual
