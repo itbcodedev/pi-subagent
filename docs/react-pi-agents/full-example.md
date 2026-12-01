@@ -7,9 +7,9 @@ description: โครงสร้างและตัวอย่างโค�
 
 เราได้สร้างโปรเจกต์ตัวอย่างไว้ที่ `react-pi-agents/` ใน repo นี้แล้ว
 
-📁 **ดูโค้ดต้นฉบับทั้งหมด:** [react-pi-agents/](https://github.com/YOUR_USERNAME/pi-subagent/tree/main/react-pi-agents)
+📁 **ดูโค้ดต้นฉบับทั้งหมด:** [react-pi-agents/](https://github.com/itbcodedev/pi-subagent/tree/main/react-pi-agents)
 
-> เปลี่ยน `YOUR_USERNAME` เป็นชื่อ GitHub ของคุณก่อน deploy
+> ลิงก์นี้จะใช้งานได้หลังจาก push repo ขึ้น GitHub
 
 ## โครงสร้างโปรเจกต์
 

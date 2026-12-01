@@ -1,9 +1,9 @@
 site_name: Pi Dev Manual
 site_description: คู่มือการใช้งาน Pi Dev ภาษาไทย
 site_author: Pi Dev Community
-site_url: https://YOUR_USERNAME.github.io/pi-subagent
+site_url: https://itbcodedev.github.io/pi-subagent
 repo_name: pi-subagent
-repo_url: https://github.com/YOUR_USERNAME/pi-subagent
+repo_url: https://github.com/itbcodedev/pi-subagent
 edit_uri: edit/main/docs/
 
 theme:
@@ -57,7 +57,7 @@ markdown_extensions:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/YOUR_USERNAME/pi-subagent
+      link: https://github.com/itbcodedev/pi-subagent
   generator: false
 
 nav:
