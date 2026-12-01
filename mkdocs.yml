@@ -79,6 +79,7 @@ nav:
       - pi-subagents/modes.md
       - pi-subagents/workflows.md
       - pi-subagents/security.md
+      - pi-subagents/cheat-sheet.md
   - React + Pi Agent:
       - react-pi-agents/index.md
       - react-pi-agents/setup.md
