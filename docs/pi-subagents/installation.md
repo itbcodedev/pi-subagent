@@ -1,13 +1,73 @@
 ---
 title: การติดตั้ง Subagent Extension
-description: วิธีติดตั้งและตั้งค่า Pi Subagent Extension บน macOS Linux และ Windows
+description: วิธีติดตั้งและตั้งค่า Pi Subagent Extension ทั้งแบบ global local และด้วย Pi package manager
 ---
 
 # การติดตั้ง Subagent Extension
 
-Extension ตัวอย่าง `subagent` อยู่ใน Pi repository ภายใต้ `packages/coding-agent/examples/extensions/subagent/` คุณต้องคัดลอกหรือ symlink ไฟล์ไปยัง agent directory ของตัวเอง
+มี 3 วิธีหลักในการติดตั้ง Pi Subagent Extension วิธีที่ง่ายที่สุดคือติดตั้งผ่าน **Pi package manager**
 
-## วิธีที่ 1: Clone Pi repository แล้ว symlink (แนะนำสำหรับ macOS/Linux)
+---
+
+## วิธีที่ 1: ติดตั้งผ่าน Pi Package Manager (แนะนำ)
+
+Package `pi-sub-agent` มีให้ใช้งานที่ [https://pi.dev/packages/pi-sub-agent](https://pi.dev/packages/pi-sub-agent)
+
+### ติดตั้งแบบ Global (ค่าเริ่มต้น)
+
+```bash
+pi install npm:pi-sub-agent
+```
+
+คำสั่งนี้จะ:
+- ติดตั้ง package ลงใน Pi npm directory
+- บันทึกการตั้งค่าไว้ที่ `~/.pi/agent/settings.json`
+- ทำให้ใช้งานได้ในทุกโปรเจกต์ที่คุณเปิด Pi
+
+### ติดตั้งแบบ Local (เฉพาะโปรเจกต์)
+
+```bash
+cd /path/to/your/project
+pi install --local npm:pi-sub-agent
+```
+
+หรือใช้ shorthand:
+
+```bash
+pi install -l npm:pi-sub-agent
+```
+
+คำสั่งนี้จะ:
+- บันทึกการตั้งค่าไว้ที่ `.pi/settings.json` ภายในโปรเจกต์
+- ใช้งานได้เฉพาะเมื่อเปิด Pi ในโปรเจกต์นี้
+- ต้องได้รับ **project trust** ก่อนจึงจะโหลด
+
+### ตรวจสอบและอัปเดต
+
+```bash
+# แสดงรายการ package ที่ติดตั้ง
+pi list
+
+# อัปเดต package
+pi update npm:pi-sub-agent
+
+# ถอนการติดตั้ง
+pi remove npm:pi-sub-agent
+```
+
+### ทดลองใช้โดยไม่บันทึกลง settings
+
+```bash
+pi -e npm:pi-sub-agent
+```
+
+> วิธีนี้จะโหลด package ชั่วคราวสำหรับ session นี้เท่านั้น
+
+---
+
+## วิธีที่ 2: Clone Pi repository แล้ว symlink (สำหรับ macOS/Linux)
+
+หากต้องการใช้ extension ต้นฉบับจาก Pi repository โดยตรง:
 
 ```bash
 # 1. Clone Pi repository
@@ -36,7 +96,9 @@ for f in packages/coding-agent/examples/extensions/subagent/prompts/*.md; do
 done
 ```
 
-## วิธีที่ 2: คัดลอกไฟล์ไปยัง agent directory (แนะนำสำหรับ Windows)
+---
+
+## วิธีที่ 3: คัดลอกไฟล์ไปยัง agent directory (สำหรับ Windows)
 
 ```powershell
 # ตั้งค่าตัวแปร
@@ -63,7 +125,9 @@ Copy-Item "$PiRepo\packages\coding-agent\examples\extensions\subagent\prompts\*.
   "$AgentDir\prompts\" -Force
 ```
 
-## โครงสร้างหลังติดตั้ง
+---
+
+## โครงสร้างหลังติดตั้งแบบ manual
 
 ```
 ~/.pi/agent/
@@ -94,15 +158,24 @@ Copy-Item "$PiRepo\packages\coding-agent\examples\extensions\subagent\prompts\*.
 
 ## การอัปเดต
 
-หากใช้ symlink:
+### หากติดตั้งผ่าน Pi package manager
+
+```bash
+pi update npm:pi-sub-agent
+```
+
+### หากใช้ symlink
+
 ```bash
 cd /path/to/pi
 git pull
 ```
 
-หากคัดลอกไฟล์ ให้ทำตามขั้นตอนคัดลอกอีกครั้ง
+### หากคัดลอกไฟล์
 
-## การติดตั้งในโปรเจกต์ (Project-local)
+ให้ทำตามขั้นตอนคัดลอกอีกครั้ง
+
+## การติดตั้งในโปรเจกต์ (Project-local manual)
 
 หากต้องการให้ extension นี้ใช้ได้เฉพาะโปรเจกต์ ให้คัดลอกไฟล์ไปยัง `.pi/` ของโปรเจกต์:
 
