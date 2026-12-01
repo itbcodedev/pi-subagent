@@ -54,6 +54,9 @@ markdown_extensions:
   - toc:
       permalink: true
 
+extra_css:
+  - stylesheets/extra.css
+
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -62,6 +65,13 @@ extra:
 
 nav:
   - หน้าหลัก: index.md
+  - ความหมายของ Project: project-scope.md
+  - Pi Skills:
+      - skills/index.md
+      - skills/global.md
+      - skills/project.md
+      - skills/creating.md
+      - skills/usage.md
   - Pi Subagents:
       - pi-subagents/index.md
       - pi-subagents/installation.md
@@ -70,4 +80,4 @@ nav:
       - pi-subagents/workflows.md
       - pi-subagents/security.md
 
-copyright: Copyright &copy; 2026 Sawangpong muadphet
+copyright: Copyright &copy; 2026 Sawangpong muadphet <sawangpong@itbakery.net> 

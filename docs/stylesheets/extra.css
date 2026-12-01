@@ -1,0 +1,20 @@
+/* Google Fonts: Noto Sans Thai */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap');
+
+:root {
+  --md-text-font: 'Noto Sans Thai', 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: var(--md-text-font);
+}
+
+/* Ensure Thai characters render with Noto Sans Thai */
+h1, h2, h3, h4, h5, h6, p, li, td, th, span, div, a, button, input, textarea {
+  font-family: var(--md-text-font);
+}
+
+/* Preserve monospace font for code blocks */
+code, pre, kbd, samp {
+  font-family: 'Roboto Mono', 'Noto Sans Thai', monospace;
+}
